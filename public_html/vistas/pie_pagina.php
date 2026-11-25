@@ -63,7 +63,7 @@
                     
                     <!-- SEDE CABA Y GBA -->
                     <div class="footer-art-item">
-                        <a href="<?= BASE_URL ?>abogados-art-accidentes">Abogados ART en CABA y GBA</a>
+                        <a href="<?= BASE_URL ?>abogados-art-caba-y-gba">Abogados ART en CABA y GBA</a>
                         <a href="https://www.google.com.ar/maps/place/Derechos+ART+Abogados+-+Accidentes+de+trabajo/@-34.6061376,-58.3975977,17z/data=!3m1!4b1!4m6!3m5!1s0x95bccbcdd64fb57f:0x905c231692a97c49!8m2!3d-34.6061376!4d-58.3950228!16s%2Fg%2F11w8jvhmkp" target="_blank" class="mt-5 display-block">
                             <?= render_icon('location-dot', '', '', '#FFCC00') ?> <span>Ayacucho 283</span>
                         </a>

@@ -24,8 +24,8 @@ $FuentesNormativasBlog = 'CSJN, "Oliva, Fabio Omar c/ COMA S.A." (29/02/2024); C
                 <h1 class="articulo-titulo">Fallo Oliva y la Ley 27.802: cómo se actualizan hoy los intereses de una indemnización laboral</h1>
 
                 <section class="articulo-meta mt-20 py-15 border-top border-bottom flex-start gap-30 fs-08 txt-gris-medio">
-                    <span>👩‍⚖️ Revisado por: Dra. Romina Koñiuch</span>
                     <span>📅 Actualizado: noviembre de 2026</span>
+                    <span>⏱️ Lectura: 10 min</span>
                     <span class="pointer" data-print-page><?= render_icon('bookmark-solid', 'mr-5') ?> Guardá esta guía</span>
                 </section>
             </header>
@@ -305,17 +305,22 @@ $FuentesNormativasBlog = 'CSJN, "Oliva, Fabio Omar c/ COMA S.A." (29/02/2024); C
                         include __DIR__ . '/../componentes/cta-whatsapp.php';
                     ?>
 
-                    <!-- AUTORIA Y FUENTES -->
-                    <?php
-                        $AutorBlogSlug = 'romina-koniuch';
-                        include __DIR__ . '/../componentes/bloque-autor.php';
-                    ?>
+                    <footer class="articulo-footer-meta mt-50 flex-between fs-08 txt-gris-medio">
+                        <span>✅ Solo cobramos si vos cobrás.</span>
+                        <span class="italic">⚖️ DerechosART · Estudio Jurídico Laboral · derechosart.com.ar · Guía 2026</span>
+                    </footer>
 
                     <a href="#que-es-guia" class="link-volver-indice mt-30">&#8593; Volver al índice</a>
                 </section>
 
             </section>
         </article>
+
+        <!-- AUTORIA Y FUENTES (E-E-A-T) -->
+        <?php
+            $AutorBlogSlug = 'romina-koniuch';
+            include __DIR__ . '/../componentes/bloque-autor.php';
+        ?>
 
     </section>
 </main>

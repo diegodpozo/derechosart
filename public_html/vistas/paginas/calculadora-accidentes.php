@@ -6,6 +6,8 @@
 
 // 1. INICIALIZACION DE VARIABLES Y LOGICA DE CALCULO
 $Resultado = "";
+$PisoMinimoTexto = "";
+$AplicaPisoMinimo = false;
 $Sueldo = "";
 $Incapacidad = "";
 $Edad = "";
@@ -34,18 +36,24 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
         $Errores[] = "DEBE SELECCIONAR UNA OPCION VALIDA EN EL LUGAR DEL HECHO.";
     }
 
-    // 3. FORMULA DE CALCULO (LEY DE RIESGOS DEL TRABAJO)
+    // 3. FORMULA DE CALCULO (LEY DE RIESGOS DEL TRABAJO) Y PISO MINIMO RES. SRT 39/2026
     if (empty($Errores)) {
         // FORMULA: (53 * % INCAPACIDAD * SUELDO * (65 / EDAD)) / 100
         $ValorBase = (53 * $Incapacidad * $Sueldo * (65 / $Edad)) / 100;
+        $PisoMinimoValor = (114354110 * $Incapacidad) / 100;
         
         // ADICIONAL DEL 20% SI FUE EN EL LUGAR DE TRABAJO (NO IN ITINERE)
         if ($EnTrabajo === "trabajo") {
             $ValorBase *= 1.20;
+            $PisoMinimoValor *= 1.20;
         }
         
         // FORMATEO FINAL
         $Resultado = "$" . number_format($ValorBase, 0, ",", "'");
+        if ($Incapacidad > 0) {
+            $PisoMinimoTexto = "$" . number_format($PisoMinimoValor, 0, ",", "'");
+            $AplicaPisoMinimo = ($ValorBase < $PisoMinimoValor);
+        }
     }
 }
 ?>
@@ -93,6 +101,7 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
                             <input type="number" name="incapacidad" class="input-fiel" 
                                    value="<?php echo htmlspecialchars($Incapacidad); ?>" 
                                    placeholder="Ej: 15" required min="0" max="100">
+                            <small class="display-block mt-5 fs-08 txt-gris">¿No sabés tu porcentaje? Consultá el <a href="<?= BASE_URL ?>tabla-incapacidad" class="fw-700">Baremo SRT 2026 por lesión</a>.</small>
                         </article>
 
                         <article class="form-group" style="padding: 0.5rem 0;">
@@ -120,12 +129,23 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
                 <article>
                     <?php if ($Resultado !== ""): ?>
                         <article class="info-bloque b-none bl-8-amarillo" id="resultado-final">
-                            <h3 class="txt-amarillo mb-10">RESULTADO ESTIMADO:</h3>
+                            <h3 class="txt-amarillo mb-10">RESULTADO ESTIMADO (FÓRMULA):</h3>
                             <p class="fs-30 fw-800 txt-negro"><?php echo $Resultado; ?> *</p>
+                            <?php if ($PisoMinimoTexto !== ""): ?>
+                                <div class="mt-15 p-15 border-radius-15 bg-blanco fs-085 txt-gris">
+                                    <?php if ($Incapacidad > 50): ?>
+                                        <strong>⚠️ Incapacidad superior al 50%:</strong> La fórmula simple <code>53 × IBM × % × (65 / edad)</code> aplica por Ley 24.557 (art. 14 ap. 2 inc. a) hasta el 50%. Para incapacidades mayores al 50% o totales (&ge; 66%) rigen los arts. 14.2.b y 15.2 LRT más compensaciones adicionales de pago único (art. 11 ap. 4). Consultanos para liquidar tu caso completo.<br><br>
+                                    <?php endif; ?>
+                                    <?php if ($AplicaPisoMinimo): ?>
+                                        <strong>⚖️ Aplica el Piso Mínimo Legal (Res. SRT 39/2026): <?php echo $PisoMinimoTexto; ?></strong><br>
+                                        Tu cálculo por fórmula quedó por debajo del piso vigente ($114.354.110 × %<?= $EnTrabajo === "trabajo" ? " + 20% Ley 26.773" : "" ?>). Por ley, la ART nunca puede pagarte menos de ese piso mínimo.
+                                    <?php else: ?>
+                                        <strong>⚖️ Supera el Piso Mínimo Legal (<?php echo $PisoMinimoTexto; ?>):</strong> La fórmula con tu sueldo da un monto mayor al piso vigente de la Res. SRT 39/2026 ($114.354.110 por punto), por lo que corresponde aplicar el valor más alto.
+                                    <?php endif; ?>
+                                    <a href="<?= BASE_URL ?>baremo/pisos-minimos-indemnizacion" class="txt-amarillo fw-700">Ver pisos mínimos vigentes</a>.
+                                </div>
+                            <?php endif; ?>
                             <p class="mt-20 fs-09 txt-gris"><i>* Este cálculo es una liquidación orientativa basada en los valores ingresados. No garantiza el cobro efectivo de dicho monto, ya que depende de la pericia médica y legal.</i></p>
-                            <div class="mt-15 p-15 border-radius-15 bg-blanco fs-085 txt-gris">
-                                <strong>⚖️ Piso mínimo de ley:</strong> Si la fórmula matemática da un valor inferior al piso legal fijado por la SRT y la Secretaría de Seguridad Social para tu porcentaje de incapacidad, la ART debe abonar el piso mínimo actualizado por RIPTE. <a href="<?= BASE_URL ?>baremo/pisos-minimos-indemnizacion" class="txt-amarillo fw-700">Ver pisos mínimos vigentes</a>.
-                            </div>
                             
                             <article class="mt-40 p-30 border-radius-20 bg-gris">
                                 <h4 class="mb-15">¿Querés cobrar este monto?</h4>
@@ -143,7 +163,8 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
                                 <li><?= render_icon('check', 'mr-10') ?> <b>El IBM (Ingreso Base Mensual):</b> Es el promedio de tus sueldos del último año, ajustado por RIPTE para que no pierda valor frente a la inflación.</li>
                                 <li><?= render_icon('check', 'mr-10') ?> <b>El Porcentaje de Incapacidad:</b> Determinado por el <b>Nuevo Baremo Laboral (Decreto 549/2025)</b>. Lesiones como <b>hernias de disco</b>, meniscos o fracturas tienen porcentajes oficiales específicos.</li>
                                 <li><?= render_icon('check', 'mr-10') ?> <b>Factor Edad:</b> La fórmula (65 dividido tu edad) beneficia a los trabajadores más jóvenes, otorgándoles un coeficiente mayor.</li>
-                                <li><?= render_icon('check', 'mr-10') ?> <b>Pago Adicional del 20%:</b> Si el accidente ocurrió en tu lugar de trabajo o por el cumplimiento de tus tareas, se suma una compensación extra por "daño moral".</li>
+                                <li><?= render_icon('check', 'mr-10') ?> <b>Pago Adicional del 20% (Ley 26.773, art. 3):</b> Si el accidente ocurrió en tu lugar de trabajo o mientras estabas a disposición del empleador (no <em>in itinere</em>), se suma un 20% adicional en compensación por cualquier otro daño no reparado por las fórmulas.</li>
+                                <li><?= render_icon('check', 'mr-10') ?> <b>Piso Mínimo Garantizado (Res. SRT 39/2026):</b> Del 01/09/2026 al 28/02/2027, ningún reclamo puede liquidarse por debajo de <b>$114.354.110 por cada punto de incapacidad</b> ($1.143.541 por cada 1%), <a href="<?= BASE_URL ?>baremo/pisos-minimos-indemnizacion">ver detalle de pisos mínimos</a>.</li>
                             </ul>
 
                         </article>

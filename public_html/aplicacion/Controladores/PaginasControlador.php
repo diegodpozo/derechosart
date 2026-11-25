@@ -219,30 +219,74 @@ class PaginasControlador {
         ]);
     }
 
-    public function LandingEspecialDespidos() {
-        if (!defined("ZONA_TIPO")) define("ZONA_TIPO", "despidos");
+    /**
+     * CONFIGURA LAS CONSTANTES DE UNA ZONA PRINCIPAL CON OFICINA PROPIA
+     * SEGREGANDO CONTENIDO ENTRE LANDINGS DE ART Y DE DESPIDOS SIN DUPLICAR LOGICA.
+     */
+    private function configurarZonaPrincipal(string $slugPuro, string $tipoLanding, array $contenidoZonas): void {
+        $datosBase = isset($contenidoZonas[$slugPuro]) && is_array($contenidoZonas[$slugPuro])
+            ? $contenidoZonas[$slugPuro]
+            : [];
+        $datosTipo = ($tipoLanding === 'despidos' && isset($datosBase['despidos']) && is_array($datosBase['despidos']))
+            ? $datosBase['despidos']
+            : $datosBase;
+
+        if (!defined("ZONA_ES_PRINCIPAL")) define("ZONA_ES_PRINCIPAL", true);
+        if (!defined("ZONA_DIRECCION")) define("ZONA_DIRECCION", $datosBase['direccion'] ?? '');
+        if (!defined("ZONA_TELEFONO")) define("ZONA_TELEFONO", $datosBase['telefono'] ?? '');
+        if (!defined("ZONA_MAPS_URL")) define("ZONA_MAPS_URL", $datosBase['maps_url'] ?? '');
+        if (!defined("ZONA_HORARIOS")) define("ZONA_HORARIOS", $datosBase['horarios'] ?? '');
+        if (!defined("ZONA_SERVICIOS")) define("ZONA_SERVICIOS", $datosTipo['servicios'] ?? ($datosBase['servicios'] ?? []));
+        if (!defined("ZONA_FAQS")) define("ZONA_FAQS", $datosTipo['faqs'] ?? ($datosBase['faqs'] ?? []));
+
+        // RESENAS DE GOOGLE DE ESTA SUCURSAL (SOLO 4.5 ESTRELLAS O MAS)
+        if (!defined("ZONA_RESENAS_DATOS")) define("ZONA_RESENAS_DATOS", $datosBase['resenas'] ?? []);
+        if (!defined("ZONA_RESENAS_MAPS_URL")) define("ZONA_RESENAS_MAPS_URL", $datosBase['maps_url'] ?? '');
+        // CARPETA DE FOTOS DE RESENAS DE ESTA SUCURSAL (EJ: 'rosario' -> publico/img/rosario/)
+        // SE PUEDE SOBREESCRIBIR POR ZONA DESDE EL JSON CON LA CLAVE 'resenas_directorio_fotos' (EJ: 'rionegro')
+        $resenasDirectorioFotos = ($datosBase['resenas_directorio_fotos'] ?? '') !== '' ? $datosBase['resenas_directorio_fotos'] : $slugPuro;
+        if (!defined("ZONA_RESENAS_DIRECTORIO_FOTOS")) define("ZONA_RESENAS_DIRECTORIO_FOTOS", $resenasDirectorioFotos !== '' ? $resenasDirectorioFotos : '');
+    }
+
+    /**
+     * RENDERIZA LOS ALIAS HISTORICOS DE CABA Y GBA CON CANONICAL Y NOINDEX
+     * HACIA LAS LANDINGS REGIONALES PRINCIPALES PARA EVITAR CONTENIDO DUPLICADO.
+     */
+    private function renderLandingEspecialCabaGba(string $tipoLanding): void {
+        $contenidoZonas = cargarZonasContenido();
+        $slugPuro = 'caba-y-gba';
+        $seoSlug = ($tipoLanding === 'despidos') ? 'abogados-despidos-caba-y-gba' : 'abogados-art-caba-y-gba';
+
+        if (!defined("ZONA_TIPO")) define("ZONA_TIPO", $tipoLanding);
         if (!defined("ZONA_NOMBRE_SEO")) define("ZONA_NOMBRE_SEO", "<strong>CABA</strong><span style=\"font-weight: normal;\"> y </span><strong>GBA</strong>");
         if (!defined("ZONA_NOMBRE_BUSQUEDA")) define("ZONA_NOMBRE_BUSQUEDA", "CABA y GBA");
         if (!defined("ZONA_ES_CABA_GBA")) define("ZONA_ES_CABA_GBA", true);
         if (!defined("ZONA_TEXTO_DINAMICO")) define("ZONA_TEXTO_DINAMICO", "");
+        if (!defined("ZONA_SLUG")) define("ZONA_SLUG", $slugPuro);
 
-        $this->renderPagina('abogados-art-despidos', 'abogados-art-despidos', 'inicio', 'home zona-land');
+        $datosBase = $contenidoZonas[$slugPuro] ?? [];
+        $zonaContenidoUnico = ($tipoLanding === 'despidos')
+            ? ($datosBase['despidos']['parrafo_local'] ?? ($datosBase['parrafo_local'] ?? ''))
+            : ($datosBase['parrafo_local'] ?? '');
+        if (!defined("ZONA_CONTENIDO_UNICO")) define("ZONA_CONTENIDO_UNICO", $zonaContenidoUnico);
+
+        $this->configurarZonaPrincipal($slugPuro, $tipoLanding, $contenidoZonas);
+
+        $this->renderPagina($seoSlug, $seoSlug, 'landing-zona', 'home zona-land', [
+            'MetaRobots' => 'noindex, follow',
+        ]);
+    }
+
+    public function LandingEspecialDespidos() {
+        $this->renderLandingEspecialCabaGba('despidos');
     }
 
     public function LandingEspecialAccidentes() {
-        if (!defined("ZONA_TIPO")) define("ZONA_TIPO", "accidentes");
-        if (!defined("ZONA_NOMBRE_SEO")) define("ZONA_NOMBRE_SEO", "<strong>CABA</strong><span style=\"font-weight: normal;\"> y </span><strong>GBA</strong>");
-        if (!defined("ZONA_NOMBRE_BUSQUEDA")) define("ZONA_NOMBRE_BUSQUEDA", "CABA y GBA");
-        if (!defined("ZONA_ES_CABA_GBA")) define("ZONA_ES_CABA_GBA", true);
-        if (!defined("ZONA_TEXTO_DINAMICO")) define("ZONA_TEXTO_DINAMICO", "");
-
-        $this->renderPagina('abogados-art-accidentes', 'abogados-art-accidentes', 'inicio', 'home zona-land');
+        $this->renderLandingEspecialCabaGba('accidentes');
     }
 
     public function LandingZona($slug) {
         $slug = trim($slug);
-        require_once __DIR__ . '/../Modelos/UbicacionModel.php';
-        $modeloUbicacion = new UbicacionModel();
         
         // 1. DETERMINAR TIPO DE LANDING Y LIMPIAR SLUG
         $tipo_landing = "accidentes"; // DEFAULT
@@ -281,12 +325,32 @@ class PaginasControlador {
             exit();
         }
 
+        // REGLA COMERCIAL: SOLO SE ATIENDEN DESPIDOS EN CABA Y GBA.
+        // CUALQUIER LANDING DE DESPIDOS DEL INTERIOR REDIRIGE 301 A SU LANDING DE ART.
+        if ($tipo_landing === 'despidos' && $slug_puro !== 'caba-y-gba' && $slug_puro !== 'caba-o-gba') {
+            header("Location: " . BASE_URL . "abogados-art-" . $slug_puro, true, 301);
+            exit();
+        }
+
         // --- NOINDEX: NO APLICA PORQUE LAS 6 ZONAS PRINCIPALES SIEMPRE INDEXAN ---
         $es_zona_indexable = true;
         // --- FIN VALIDACION ---
 
-        // DETECTAR SI ES CABA/GBA (para cambiar H1 y contenido)
-        $es_caba_gba = ($nombre_zona_plano === "CABA y GBA") || $modeloUbicacion->esCABAoGBA($nombre_zona_plano);
+        // DETECTAR SI ES CABA/GBA (EVITAR CONSULTA A BD EN LAS 6 ZONAS PRINCIPALES)
+        $zonasInteriorPrincipales = ['rosario', 'neuquen-y-rio-negro', 'salta', 'cordoba', 'mendoza'];
+        if ($nombre_zona_plano === "CABA y GBA" || $slug_puro === 'caba-y-gba') {
+            $es_caba_gba = true;
+        } elseif (in_array($slug_puro, $zonasInteriorPrincipales, true)) {
+            $es_caba_gba = false;
+        } else {
+            try {
+                require_once __DIR__ . '/../Modelos/UbicacionModel.php';
+                $modeloUbicacion = new UbicacionModel();
+                $es_caba_gba = $modeloUbicacion->esCABAoGBA($nombre_zona_plano);
+            } catch (Throwable $e) {
+                $es_caba_gba = false;
+            }
+        }
 
         // CONSTRUIR TEXTO DINAMICO CON EL NOMBRE DE LA ZONA
         $texto_dinamico = "";
@@ -302,6 +366,8 @@ class PaginasControlador {
             
             if ($es_caba_gba) {
                 $texto_dinamico = "Somos abogados especialistas en accidentes de trabajo y despidos en " . $zona_nombre_resaltado . ", CABA y GBA.";
+            } elseif ($tipo_landing === 'despidos') {
+                $texto_dinamico = "Somos abogados especialistas en despidos laborales en " . $zona_nombre_resaltado . ".";
             } else {
                 $texto_dinamico = "Somos abogados especialistas en accidentes de trabajo en " . $zona_nombre_resaltado . ".";
             }
@@ -329,8 +395,9 @@ class PaginasControlador {
         // AHORA TODAS LAS LANDINGS SE ENCUENTRAN DIRECTAMENTE EN LA RAIZ DEL SITIO
         $MetaCanonical = $this->baseUrl . $slug;
 
-        // SEO DINAMICO POR ZONA
-        $seoData = getSEOData('abogados-art-' . $slug_puro);
+        // SEO DINAMICO POR ZONA Y TIPO DE LANDING (ART O DESPIDOS)
+        $seoSlugZona = ($tipo_landing === 'despidos' ? 'abogados-despidos-' : 'abogados-art-') . $slug_puro;
+        $seoData = getSEOData($seoSlugZona);
         if ($seoData) {
             $MetaTitulo = $seoData['titulo'];
             $MetaDescripcion = $seoData['descripcion'];
@@ -357,11 +424,13 @@ class PaginasControlador {
         if (!defined("ZONA_TEXTO_DINAMICO")) define("ZONA_TEXTO_DINAMICO", $texto_dinamico);
         if (!defined("ZONA_SLUG")) define("ZONA_SLUG", $slug_puro);
 
-        // CARGAR CONTENIDO UNICO POR ZONA DESDE JSON (PARA EVITAR DUPLICATE CONTENT)
+        // CARGAR CONTENIDO UNICO POR ZONA Y TIPO DESDE JSON (PARA EVITAR DUPLICATE CONTENT)
         $ContenidoZonas = cargarZonasContenido();
         $ZonaContenidoUnico = '';
         if (isset($ContenidoZonas[$slug_puro])) {
-            $ZonaContenidoUnico = $ContenidoZonas[$slug_puro]['parrafo_local'] ?? '';
+            $ZonaContenidoUnico = ($tipo_landing === 'despidos' && isset($ContenidoZonas[$slug_puro]['despidos']['parrafo_local']))
+                ? $ContenidoZonas[$slug_puro]['despidos']['parrafo_local']
+                : ($ContenidoZonas[$slug_puro]['parrafo_local'] ?? '');
         }
 
         // FALLBACK: FRASE GENERICA SI NO HAY CONTENIDO PERSONALIZADO
@@ -385,33 +454,17 @@ class PaginasControlador {
         if (!defined("ZONA_CONTENIDO_UNICO")) define("ZONA_CONTENIDO_UNICO", $ZonaContenidoUnico);
 
         // DETECTAR ZONAS PRINCIPALES (CON OFICINA PROPIA) PARA USAR TEMPLATE DEDICADO
-        $zonas_principales = ['rosario', 'neuquen-y-rio-negro', 'salta', 'cordoba', 'mendoza'];
+        $zonas_principales = ['caba-y-gba', 'rosario', 'neuquen-y-rio-negro', 'salta', 'cordoba', 'mendoza'];
         $es_zona_principal = in_array($slug_puro, $zonas_principales);
 
         if ($es_zona_principal) {
-            $DatosZonaPrincipal = isset($ContenidoZonas[$slug_puro]) ? $ContenidoZonas[$slug_puro] : [];
-            if (!defined("ZONA_ES_PRINCIPAL")) define("ZONA_ES_PRINCIPAL", true);
-            if (!defined("ZONA_DIRECCION")) define("ZONA_DIRECCION", $DatosZonaPrincipal['direccion'] ?? '');
-            if (!defined("ZONA_TELEFONO")) define("ZONA_TELEFONO", $DatosZonaPrincipal['telefono'] ?? '');
-            if (!defined("ZONA_MAPS_URL")) define("ZONA_MAPS_URL", $DatosZonaPrincipal['maps_url'] ?? '');
-            if (!defined("ZONA_HORARIOS")) define("ZONA_HORARIOS", $DatosZonaPrincipal['horarios'] ?? '');
-            if (!defined("ZONA_SERVICIOS")) define("ZONA_SERVICIOS", $DatosZonaPrincipal['servicios'] ?? []);
-            if (!defined("ZONA_FAQS")) define("ZONA_FAQS", $DatosZonaPrincipal['faqs'] ?? []);
-
-            // RESEÑAS DE GOOGLE DE ESTA SUCURSAL (SOLO 4.5 ESTRELLAS O MAS)
-            if (!defined("ZONA_RESENAS_DATOS")) define("ZONA_RESENAS_DATOS", $DatosZonaPrincipal['resenas'] ?? []);
-            if (!defined("ZONA_RESENAS_MAPS_URL")) define("ZONA_RESENAS_MAPS_URL", $DatosZonaPrincipal['maps_url'] ?? '');
-            // CARPETA DE FOTOS DE RESEÑAS DE ESTA SUCURSAL (EJ: 'rosario' -> publico/img/rosario/)
-            // SE PUEDE SOBREESCRIBIR POR ZONA DESDE EL JSON CON LA CLAVE 'resenas_directorio_fotos' (EJ: 'rionegro')
-            $resenasDirectorioFotos = ($DatosZonaPrincipal['resenas_directorio_fotos'] ?? '') !== '' ? $DatosZonaPrincipal['resenas_directorio_fotos'] : $slug_puro;
-            if (!defined("ZONA_RESENAS_DIRECTORIO_FOTOS")) define("ZONA_RESENAS_DIRECTORIO_FOTOS", $resenasDirectorioFotos !== '' ? $resenasDirectorioFotos : '');
-
+            $this->configurarZonaPrincipal($slug_puro, $tipo_landing, $ContenidoZonas);
             $vistaLanding = 'landing-zona';
         } else {
             $vistaLanding = 'inicio';
         }
 
-        $this->renderPagina('abogados-art-' . $slug_puro, $slug, $vistaLanding, 'home zona-land', [
+        $this->renderPagina($seoSlugZona, $slug, $vistaLanding, 'home zona-land', [
             'MetaTitulo' => $MetaTitulo,
             'MetaDescripcion' => $MetaDescripcion,
             'MetaKeywords' => $MetaKeywords,
@@ -1105,8 +1158,6 @@ class PaginasControlador {
             ['loc' => '/blog', 'priority' => '0.90'],
             ['loc' => '/preguntas-frecuentes', 'priority' => '0.90'],
             ['loc' => '/faq', 'priority' => '0.80'],
-            ['loc' => '/abogados-art-despidos', 'priority' => '0.80'],
-            ['loc' => '/abogados-art-accidentes', 'priority' => '0.80'],
             ['loc' => '/rechazo-del-siniestro', 'priority' => '0.70'],
             ['loc' => '/rechazo-de-enfermedad-no-listada', 'priority' => '0.70'],
             ['loc' => '/divergencia-en-el-alta-medica', 'priority' => '0.70'],
@@ -1233,11 +1284,14 @@ class PaginasControlador {
             $xml .= "    <priority>0.60</priority>\n";
             $xml .= "  </url>\n";
 
-            $xml .= "  <url>\n";
-            $xml .= "    <loc>{$siteUrl}/abogados-despidos-{$slug}</loc>\n";
-            $xml .= "    <lastmod>{$hoy}</lastmod>\n";
-            $xml .= "    <priority>0.60</priority>\n";
-            $xml .= "  </url>\n";
+            // SOLO EMITIR LANDING DE DESPIDOS PARA CABA Y GBA (REGLA DEL ESTUDIO)
+            if ($slug === 'caba-y-gba') {
+                $xml .= "  <url>\n";
+                $xml .= "    <loc>{$siteUrl}/abogados-despidos-{$slug}</loc>\n";
+                $xml .= "    <lastmod>{$hoy}</lastmod>\n";
+                $xml .= "    <priority>0.60</priority>\n";
+                $xml .= "  </url>\n";
+            }
         }
 
         $xml .= '</urlset>';

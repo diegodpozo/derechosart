@@ -24,7 +24,7 @@
                 echo '</a>';
             }
             ?>
-            <?php $zona_tipo_h1 = (defined('ZONA_TIPO') && ZONA_TIPO === 'despidos') ? 'Despidos' : 'Accidentes de Trabajo'; ?>
+            <?php $esDespidosZona = (defined('ZONA_TIPO') && ZONA_TIPO === 'despidos'); $zona_tipo_h1 = $esDespidosZona ? 'Despidos' : 'Accidentes de Trabajo'; ?>
             <h1 class="titulo-hero">Abogados Especialistas en <?= $zona_tipo_h1 ?> <span class="subrayado-amarillo">en <?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span></h1>
             <p><strong>Estudio Jurídico Laboral en Argentina</strong><br><?= defined('ZONA_CONTENIDO_UNICO') ? ZONA_CONTENIDO_UNICO : '' ?></p>
 
@@ -72,7 +72,7 @@
     <section class="py-40 centro bg-gris-claro">
         <div class="contenedor max-w-800">
             <h2 class="fs-24 lh-14 mb-20" style="color: var(--text) !important; font-weight: 400;">
-                Abogados de ART en <span class="subrayado-amarillo" style="font-weight: 400;"><?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span>
+                <?= $esDespidosZona ? 'Abogados de Despidos en ' : 'Abogados de ART en ' ?><span class="subrayado-amarillo" style="font-weight: 400;"><?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span>
             </h2>
             <p class="txt-gris mt-20"><?= ZONA_CONTENIDO_UNICO ?></p>
         </div>
@@ -137,7 +137,7 @@
     <?php if (defined('ZONA_SERVICIOS') && !empty(ZONA_SERVICIOS)): $servicios = ZONA_SERVICIOS; ?>
     <section class="seccion-iconos py-40">
         <section class="contenedor">
-            <h2 class="titulo-seccion">Servicios Legales en <span class="subrayado-amarillo"><?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span></h2>
+            <h2 class="titulo-seccion">Servicios Legales <?= $esDespidosZona ? 'por Despidos' : 'por Accidentes de Trabajo' ?> en <span class="subrayado-amarillo"><?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span></h2>
             <section class="grid-iconos mt-30">
                 <?php foreach ($servicios as $servicio): ?>
                 <article class="icono-item">
@@ -181,7 +181,7 @@
                         <?= render_icon('user-check', '', 'transform: scale(1.3);', 'var(--amarillo)') ?>
                     </article>
                     <span class="fw-800 display-block mb-5">4. Te acompañamos</span>
-                    <p class="txt-gris fs-09">Hasta el cobro final</p>
+                    <p class="txt-gris fs-09"><?= $esDespidosZona ? 'Hasta que cobres tu liquidación' : 'Hasta el cobro de tu indemnización ART' ?></p>
                 </article>
             </section>
             <section class="centro mt-40">
@@ -196,7 +196,7 @@
     <?php if (defined('ZONA_FAQS') && !empty(ZONA_FAQS)): $faqs = ZONA_FAQS; ?>
     <section class="py-40 bg-gris-claro">
         <section class="contenedor max-w-800">
-            <h2 class="centro mb-30">Preguntas Frecuentes sobre <span class="subrayado-amarillo">Accidentes de Trabajo en <?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span></h2>
+            <h2 class="centro mb-30">Preguntas Frecuentes sobre <span class="subrayado-amarillo"><?= $esDespidosZona ? 'Despidos Laborales' : 'Accidentes de Trabajo' ?> en <?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span></h2>
             <section class="flex-column gap-10">
                 <?php foreach ($faqs as $i => $faq): ?>
                 <details class="faq-item" <?= $i === 0 ? 'open' : '' ?>>

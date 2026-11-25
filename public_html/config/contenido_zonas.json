@@ -1,4 +1,57 @@
 {
+    "caba_y_gba": {
+        "parrafo_local": "Nuestra sede central en Balvanera, CABA (Ayacucho 283), coordinada por las Dras. Romina Koñiuch y Athina B. Pereyra, asiste a trabajadores de toda la Ciudad Autónoma de Buenos Aires y el Conurbano Bonaerense (GBA Norte, Oeste y Sur). Gestionamos reclamos por accidentes de trabajo, accidentes in itinere y enfermedades profesionales ante la Comisión Médica N° 10 de CABA (Moreno 401 y sede Villa Urquiza) y delegaciones SRT del GBA (Lomas de Zamora, Quilmes, Morón, San Martín, Pilar, Ezeiza y La Matanza), con patrocinio letrado obligatorio y continuación judicial en el Fuero del Trabajo nacional o bonaerense.",
+        "es_zona_principal": true,
+        "direccion": "Ayacucho 283, Balvanera, CABA",
+        "telefono": "011-2478-6144",
+        "maps_url": "https://www.google.com.ar/maps/place/Derechos+ART+Abogados+-+Accidentes+de+trabajo/@-34.6061376,-58.3975977,17z/data=!3m1!4b1!4m6!3m5!1s0x95bccbcdd64fb57f:0x905c231692a97c49!8m2!3d-34.6061376!4d-58.3950228!16s%2Fg%2F11w8jvhmkp",
+        "horarios": "Lunes a viernes de 9:00 a 18:00 hs. Consulta previa por WhatsApp.",
+        "servicios": [
+            "Representación ante Comisión Médica N° 10 (Moreno 401 / Villa Urquiza) y sedes SRT del GBA",
+            "Reclamos por accidentes en el lugar de trabajo y trayecto in itinere en CABA y Conurbano",
+            "Divergencia por alta médica prematura y rechazo de siniestros o enfermedades profesionales",
+            "Determinación de incapacidad y control de liquidación sobre Baremo Decreto 549/2025",
+            "Continuación judicial por diferencias de incapacidad ante tribunales de CABA y Provincia de Buenos Aires"
+        ],
+        "faqs": [
+            {
+                "pregunta": "¿Qué Comisión Médica me corresponde si trabajo o vivo en CABA o GBA?",
+                "respuesta": "Podés optar por la Comisión Médica correspondiente a tu domicilio real (el de tu DNI) o a tu lugar habitual de prestación de servicios (art. 1, Ley 27.348). En CABA interviene la CM N° 10 (Moreno 401 o Villa Urquiza), mientras que en el Conurbano existen sedes en Lomas de Zamora, Quilmes, San Martín, Morón, Pilar y Ezeiza."
+            },
+            {
+                "pregunta": "¿Cómo se evalúa la incapacidad si tuve un accidente en CABA o Provincia de Buenos Aires?",
+                "respuesta": "Se aplica el Baremo Laboral vigente (Decreto 549/2025) más los factores de ponderación, y la ART no puede liquidar por debajo del piso mínimo actualizado por la SRT. Si la aseguradora dictamina 0% o un porcentaje inferior a tus secuelas reales, se impulsa la revisión judicial en el fuero correspondiente."
+            },
+            {
+                "pregunta": "¿Tengo que adelantar dinero para iniciar el reclamo ante Comisión Médica en CABA o GBA?",
+                "respuesta": "No. Conforme al artículo 1 de la Ley 27.348, cuando tenés empleo registrado y ART vigente, el patrocinio letrado obligatorio en Comisión Médica está a cargo de la aseguradora, y nuestro estudio solo percibe honorarios sobre el resultado favorable."
+            }
+        ],
+        "despidos": {
+            "parrafo_local": "Desde nuestra sede de Ayacucho 283 (CABA), la Dra. Athina B. Pereyra y equipo asisten a trabajadores despedidos en Capital Federal y todo el Gran Buenos Aires. Analizamos liquidaciones finales conforme a la Ley 20.744 (LCT) y la reforma de la Ley 27.802, redactamos telegramas laborales gratuitos (Ley 23.789), representamos audiencias de conciliación obligatoria ante el SECLO en CABA (Ley 24.635) o delegaciones del Ministerio de Trabajo de la Provincia de Buenos Aires, e iniciamos acciones judiciales cuando no hay oferta justa.",
+            "servicios": [
+                "Auditoría de liquidación final e indemnización por antigüedad (art. 245 LCT y Ley 27.802)",
+                "Redacción urgente de telegramas laborales gratuitos por despido sin causa, falsa causa o en negro",
+                "Representación obligatoria en audiencias del SECLO (CABA) y Ministerio de Trabajo PBA (GBA)",
+                "Reclamos por despido indirecto, diferencias salariales, comisiones impagas y horas extras",
+                "Acciones judiciales por despido discriminatorio (art. 245 bis LCT) o durante licencia médica"
+            ],
+            "faqs": [
+                {
+                    "pregunta": "¿Es obligatorio pasar por el SECLO antes de hacer juicio por despido en CABA?",
+                    "respuesta": "Sí. En el ámbito de la Ciudad Autónoma de Buenos Aires la Ley 24.635 exige una instancia previa de conciliación laboral obligatoria ante el SECLO antes de presentar demanda judicial. Muchas causas se resuelven en esta etapa mediante un acuerdo homologado con control letrado. En Provincia de Buenos Aires la vía administrativa conciliatoria es optativa ante el Ministerio de Trabajo provincial."
+                },
+                {
+                    "pregunta": "¿Cómo se calcula hoy la indemnización por despido sin causa tras la Ley 27.802?",
+                    "respuesta": "El artículo 245 de la LCT mantiene un mes de sueldo por cada año de servicio o fracción mayor de tres meses, sobre la mejor remuneración mensual, normal y habitual devengada en el último año, con las reglas de habitualidad, conceptos computables y tope con piso del 67% introducidas por la Ley 27.802. También corresponden preaviso, integración si aplica, SAC y vacaciones no gozadas."
+                },
+                {
+                    "pregunta": "¿Qué hago si me despidieron por WhatsApp o de palabra en CABA o GBA?",
+                    "respuesta": "El despido verbal o por WhatsApp carece de validez formal para extinguir con causa ni relevarte de tus obligaciones sin respaldo escrito. Debés consultar de inmediato para enviar un telegrama laboral gratuito (Ley 23.789) intimando a que aclaren tu situación laboral y te asignen tareas, evitando que la empresa invoque abandono de trabajo."
+                }
+            ]
+        }
+    },
     "rosario": {
         "parrafo_local": "Rosario y el Gran Rosario conforman uno de los polos productivos e industriales más importantes del país. Nuestro equipo en Rosario (oficina en Rioja 644) asiste a trabajadores de toda la región: cordón industrial, San Lorenzo, Puerto General San Martín, Capitán Bermúdez, Granadero Baigorria, Villa Gobernador Gálvez, Pérez, Funes y Roldán. Especialistas en reclamos por accidentes laborales y enfermedades profesionales en sectores aceiteros, portuarios, metalúrgicos, automotrices (Alvear), frigoríficos, construcción y comercio. Gestionamos tu trámite ante la Comisión Médica N° 7 de Rosario (Sarmiento 656) y, de ser necesario, en el fuero laboral de los Tribunales Provinciales de Santa Fe.",
         "es_zona_principal": true,

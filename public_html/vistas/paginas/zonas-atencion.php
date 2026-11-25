@@ -25,6 +25,11 @@
                     </h2>
                     <p class="txt-gris fs-08 mb-10"><?= htmlspecialchars($region['direccion']) ?></p>
                     <div class="zona-botones">
+                        <?php if ($region['slug_base'] === 'caba-y-gba'): ?>
+                        <a href="<?= BASE_URL ?>abogados-despidos-<?= $region['slug_base'] ?>" class="btn btn-ubicacion">
+                            <?= render_icon('scale-balanced') ?> DESPIDOS EN <?= htmlspecialchars(mb_strtoupper($region['titulo'], 'UTF-8')) ?>
+                        </a>
+                        <?php endif; ?>
                         <a href="<?= $region['maps_url'] ?>" target="_blank" class="btn btn-ubicacion">
                             <?= render_icon('location-dot') ?> VER UBICACIÓN
                         </a>

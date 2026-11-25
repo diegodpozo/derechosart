@@ -119,9 +119,9 @@ $SEO_PAGES = [
         'keywords' => 'enfermedades profesionales, enfermedades ocupacionales, reclamo enfermedad del trabajo'
     ],
     'calculadora-accidentes' => [
-        'titulo' => 'Calculadora ART 2026 | Calculá tu Indemnización Gratis',
-        'descripcion' => '¿Cuánto te corresponde cobrar por tu accidente o enfermedad laboral? Calculá tu indemnización según la Ley 24.557 y el Baremo SRT. Rápido y gratis.',
-        'keywords' => 'calculadora indemnización ART, cálculo incapacidad laboral, baremo SRT'
+        'titulo' => 'Calculadora ART 2026 | Calculá tu Indemnización Online',
+        'descripcion' => 'Calculá online tu indemnización ART 2026 según tu sueldo, edad y % de incapacidad (fórmula Ley 24.557 + 20% y pisos mínimos SRT). Estimación gratis.',
+        'keywords' => 'calculadora indemnización ART, calculadora art 2026, cálculo incapacidad laboral, baremo SRT, cuanto paga la art por punto de incapacidad'
     ],
     'calculadora-despidos' => [
         'titulo' => 'Calculadora de Despidos 2026 | Calculá tu Liquidación Final',
@@ -129,18 +129,18 @@ $SEO_PAGES = [
         'keywords' => 'calculadora despido, cálculo indemnización despido, liquidación despido'
     ],
     'comisiones-medicas' => [
-        'titulo' => 'Comisiones Médicas SRT: Cuál te Corresponde y Sedes 2026',
-        'descripcion' => '¿No sabés qué Comisión Médica te corresponde? Encontrá tu sede SRT más cercana, requisitos del trámite obligatorio y cómo reclamar a la ART sin cargo.',
-        'keywords' => 'comisiones médicas, SRT, superintendencia riesgos del trabajo, cual es mi comision medica, que comision medica me corresponde, sedes comisiones medicas, reclamo comisión médica, porcentaje incapacidad'
+        'titulo' => 'Comisiones Médicas SRT: Sedes y Direcciones 2026',
+        'descripcion' => 'Consultá direcciones actualizadas, horarios y ubicación en Maps de las Comisiones Médicas SRT: Moreno 401 (CABA), GBA, La Plata, Rosario, Neuquén y más.',
+        'keywords' => 'comisiones médicas, SRT, moreno 401 caba, comision medica lomas de zamora, comision medica quilmes, comision medica pilar, sedes comisiones medicas, que comision medica me corresponde'
     ],
     'abogados-art-rosario' => [
-        'titulo' => 'Abogados de ART en Rosario | Accidentes y Despidos 2026',
-        'descripcion' => '¿Sufriste un accidente laboral en Rosario? Especialistas en accidentes de trabajo y despidos. Reclamá tu indemnización máxima ante la ART. Consulta gratuita.',
+        'titulo' => 'Abogados de ART en Rosario | Accidentes de Trabajo 2026',
+        'descripcion' => '¿Sufriste un accidente laboral en Rosario? Abogados especialistas en reclamos a la ART y Comisiones Médicas. Reclamá la indemnización máxima. Consulta gratuita.',
         'keywords' => 'abogados art rosario, abogados laboralistas rosario, accidente de trabajo rosario, indemnización art rosario'
     ],
     'abogados-art-neuquen-y-rio-negro' => [
-        'titulo' => 'Abogados de ART en Neuquén y Río Negro | Accidentes de Trabajo 2026',
-        'descripcion' => '¿Sufriste un accidente laboral en Neuquén y Río Negro? Abogados especialistas en reclamos a la ART. Te ayudamos a cobrar tu indemnización. Consulta gratuita.',
+        'titulo' => 'Abogados de ART en Neuquén y Río Negro | DerechosART',
+        'descripcion' => '¿Sufriste un accidente laboral en Neuquén y Río Negro? Abogados especialistas en ART y Comisiones Médicas. Consulta gratuita en Fotheringham 516 y online.',
         'keywords' => 'abogados art neuquén, abogados art río negro, abogados art cipolletti, accidente de trabajo neuquén, abogado laboralista neuquén'
     ],
     'abogados-art-salta' => [
@@ -150,12 +150,12 @@ $SEO_PAGES = [
     ],
     'abogados-art-cordoba' => [
         'titulo' => 'Abogados de ART en Córdoba | Accidentes de Trabajo 2026',
-        'descripcion' => '¿Sufriste un accidente laboral en Córdoba? Especialistas en accidentes de trabajo y despidos en Córdoba Capital y provincia. Reclamá tu indemnización máxima ante la ART. Consulta gratuita.',
+        'descripcion' => '¿Sufriste un accidente laboral en Córdoba? Abogados especialistas en accidentes de trabajo y reclamos a la ART en 27 de Abril 276. Consulta gratuita.',
         'keywords' => 'abogados art córdoba, abogados laboralistas córdoba, accidente de trabajo córdoba, indemnización art córdoba'
     ],
     'abogados-art-mendoza' => [
         'titulo' => 'Abogados de ART en Mendoza | Accidentes de Trabajo 2026',
-        'descripcion' => '¿Sufriste un accidente laboral en Mendoza? Especialistas en accidentes de trabajo y despidos en Mendoza Capital y provincia. Reclamá tu indemnización máxima ante la ART. Consulta gratuita.',
+        'descripcion' => '¿Sufriste un accidente laboral en Mendoza? Abogados especialistas en accidentes de trabajo y reclamos a la ART en Patricias Mendocinas 539. Consulta gratis.',
         'keywords' => 'abogados art mendoza, abogados laboralistas mendoza, accidente de trabajo mendoza, indemnización art mendoza'
     ],
     'que-hacer' => [
@@ -165,7 +165,7 @@ $SEO_PAGES = [
     ],
     'cual-es-mi-art' => [
         'titulo' => '¿Cuál es mi ART? Consultá tu Aseguradora con DNI o CUIL',
-        'descripcion' => '¿No sabés qué ART tenés? Averigualo gratis al instante con tu DNI, CUIL o CUIT de la empresa. Teléfonos de denuncia y cobertura de cada aseguradora en 2026.',
+        'descripcion' => 'Consultá gratis en el padrón oficial SRT qué ART tenés con tu CUIL o CUIT de la empresa (y cómo sacar tu CUIL con DNI). Teléfonos 0800 de denuncia 2026.',
         'keywords' => 'cual es mi art, que art tengo, mi art, consultar ART por CUIL, consultar ART por DNI, consultar ART por CUIT, aseguradoras de riesgos del trabajo'
     ],
     'tabla-incapacidad' => [
@@ -179,9 +179,9 @@ $SEO_PAGES = [
         'keywords' => 'preguntas frecuentes ART, dudas indemnización, consultas accidente trabajo'
     ],
     'formularios-srt' => [
-        'titulo' => 'Formularios SRT 2026 | Guía para Completarlos y Reclamar ante la ART',
-        'descripcion' => 'Descargá y aprendé a completar los formularios de la SRT para tus trámites de ART: denuncias, comisiones médicas y reclamos. Guía actualizada 2026.',
-        'keywords' => 'formularios SRT, descarga formularios, reclamos SRT, trámites ART, formulario comisión médica'
+        'titulo' => 'Formularios SRT 2026: Carta Poder, Patrocinio y PDF',
+        'descripcion' => 'Descargá gratis los formularios oficiales SRT 2026 en PDF: Carta Poder, Opción de Jurisdicción, Designación de Patrocinio, Anexo I y cómo revocar patrocinio.',
+        'keywords' => 'formularios SRT, formularios srt 2026 editables, carta poder srt, designacion patrocinio srt, revoca patrocinio srt, opcion de jurisdiccion srt'
     ],
     'tramites-srt' => [
         'titulo' => 'Trámites SRT | Guía Completa para Reclamar ante Comisiones Médicas',
@@ -204,14 +204,24 @@ $SEO_PAGES = [
         'keywords' => 'zonas atención, cobertura servicios, abogados por provincia'
     ],
     'abogados-art-despidos' => [
-        'titulo' => 'Abogados de Despidos en CABA y GBA | Liquidación 2026',
-        'descripcion' => '¿Te despidieron en CABA o GBA? Defendemos tus derechos para que cobres la indemnización máxima por despido injustificado. Consulta gratuita.',
+        'titulo' => 'Abogados de Despidos en CABA y GBA | DerechosART',
+        'descripcion' => '¿Te despidieron en CABA o GBA? Defendemos tus derechos para que cobres la indemnización que corresponde por ley (LCT y Ley 27.802). Consulta gratuita.',
         'keywords' => 'abogados despidos caba, abogados despidos gba, indemnización por despido, calcular indemnización despido, abogado laboralista despidos'
     ],
     'abogados-art-accidentes' => [
-        'titulo' => 'Abogados de ART en CABA y GBA | Accidentes de Trabajo',
-        'descripcion' => 'Abogados especialistas en accidentes de trabajo, ART y accidentes laborales en CABA, Capital Federal y GBA. Reclamá tu indemnización. Consulta gratis.',
-        'keywords' => 'abogados art caba, abogados art capital federal, abogados art gba, accidentes art, art accidentes, accidente laboral, accidente de trabajo, abogados accidentes de trabajo, abogado de art, reclamos art caba, estudio jurídico art, indemnización accidente laboral, abogado laboral caba, abogado srt, comisión médica abogado'
+        'titulo' => 'Abogados de ART en CABA y GBA | DerechosART',
+        'descripcion' => 'Abogados especialistas en accidentes de trabajo y ART en CABA y GBA (Ayacucho 283). Defensa ante Comisiones Médicas SRT. Consulta gratuita.',
+        'keywords' => 'abogados art caba, abogados art gba, accidente laboral caba, abogado de art, reclamos art caba, estudio jurídico art, comisión médica abogado'
+    ],
+    'abogados-art-caba-y-gba' => [
+        'titulo' => 'Abogados de ART en CABA y GBA | Sedes y Reclamos SRT',
+        'descripcion' => 'Estudio jurídico especialista en accidentes de trabajo y ART en CABA y GBA (Ayacucho 283). Defendemos tu reclamo ante CM 10 y delegaciones GBA. Consulta gratis.',
+        'keywords' => 'abogados art caba y gba, abogado accidente de trabajo caba, comision medica 10 caba, abogados laborales gba, reclamo art caba'
+    ],
+    'abogados-despidos-caba-y-gba' => [
+        'titulo' => 'Abogados de Despidos en CABA y GBA | Liquidación 2026',
+        'descripcion' => '¿Te despidieron en CABA o GBA? Calculamos tu liquidación final (LCT y Ley 27.802), redactamos tu telegrama gratis y te representamos en SECLO y Provincia.',
+        'keywords' => 'abogados despidos caba y gba, abogado laboral despido caba, seclo despido, despido sin causa gba, liquidacion final caba'
     ],
     'blog-index' => [
         'titulo' => 'Blog de DerechosART | Guías sobre Accidentes Laborales y ART',

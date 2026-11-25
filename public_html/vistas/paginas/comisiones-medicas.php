@@ -545,10 +545,10 @@
     <section class="hero-interna">
         <section class="contenedor">
             <?= renderBadgeResenas(null, 'mb-15') ?>
-            <h1 id="top">Comisiones <span class="subrayado-amarillo"><strong>Médicas SRT</strong></span></h1>
-            <p class="subtitulo-hero"><strong>¿QUÉ SON LAS COMISIONES MÉDICAS?</strong><br>
-            Son los organismos administrativos de la <strong>Superintendencia de Riesgos del Trabajo (SRT)</strong> encargados de resolver las discrepancias entre los trabajadores y las ART. Su función principal es determinar si un accidente o enfermedad es laboral, evaluar el grado de incapacidad física o psíquica y establecer el monto de la indemnización que te corresponde.</p>
-            <p>Es una instancia <strong>obligatoria y gratuita</strong>. Sin embargo, para que tus derechos sean respetados y no te asignen un porcentaje menor al real, es fundamental contar con un abogado especialista desde el inicio del trámite.</p>
+            <h1 id="top">Comisiones <span class="subrayado-amarillo"><strong>Médicas SRT: Sedes y Direcciones</strong></span></h1>
+            <p class="subtitulo-hero"><strong>DIRECCIONES, HORARIOS Y TRÁMITES OBLIGATORIOS 2026</strong><br>
+            Encontrá la sede de la <strong>Superintendencia de Riesgos del Trabajo (SRT)</strong> que corresponde a tu domicilio o lugar de trabajo en CABA (Moreno 401), GBA (Lomas de Zamora, Quilmes, Pilar, San Martín, Ezeiza), La Plata, Rosario, Córdoba, Mendoza, Salta y Neuquén. La instancia ante Comisión Médica es gratuita y requiere patrocinio letrado obligatorio para defender tu porcentaje real (con excepción de trabajadores no registrados del art. 28 ap. 1 Ley 24.557).</p>
+            <p class="mt-15"><a href="<?= BASE_URL ?>buscador-comisiones" class="btn btn-amarillo">🔍 BUSCÁ QUÉ COMISIÓN MÉDICA TE CORRESPONDE</a></p>
 
             <section class="botones-provincias">
                 <a href="#caba" class="btn btn-amarillo">CABA</a>

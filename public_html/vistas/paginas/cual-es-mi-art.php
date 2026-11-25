@@ -23,12 +23,17 @@
                     <p class="mb-20">La forma más directa y oficial de saber qué ART tenés es a través del buscador de la <strong>Superintendencia de Riesgos del Trabajo (SRT)</strong>.</p>
                     <ul class="flex-column gap-15 txt-gris fs-09 mb-30">
                         <li><?= render_icon('check', 'mr-10') ?> Necesitás tu número de <b>CUIL</b> (sin puntos ni guiones).</li>
-                        <li><?= render_icon('check', 'mr-10') ?> No se puede consultar solo con el número de DNI.</li>
-                        <li><?= render_icon('check', 'mr-10') ?> También podés consultar con el <b>CUIT del empleador</b>.</li>
+                        <li><?= render_icon('check', 'mr-10') ?> ¿Solo tenés <b>DNI</b>? Sacá tu CUIL gratis al instante en <a href="https://www.anses.gob.ar/consultas/constancia-de-cuil" target="_blank" rel="noopener">Constancia de CUIL ANSES</a> para hacer la consulta.</li>
+                        <li><?= render_icon('check', 'mr-10') ?> También podés consultar directo con el <b>CUIT del empleador</b>.</li>
                     </ul>
-                    <a href="https://www.srt.gob.ar/arg/art_busqueda_art-08.php" target="_blank" class="btn btn-amarillo">
-                        IR AL BUSCADOR OFICIAL SRT
-                    </a>
+                    <div class="flex-wrap gap-15" style="display: flex;">
+                        <a href="https://www.srt.gob.ar/arg/art_busqueda_art-08.php" target="_blank" rel="noopener" class="btn btn-amarillo">
+                            IR AL BUSCADOR OFICIAL SRT
+                        </a>
+                        <a href="#telefonos-art" class="btn btn-outline">
+                            VER TELÉFONOS 0800 ART
+                        </a>
+                    </div>
                 </article>
 
                 <article class="info-bloque b-none">
@@ -81,7 +86,7 @@
     </section>
 
     <!-- 2. TELEFONOS DE LAS ART -->
-    <section class="py-60 bg-blanco">
+    <section id="telefonos-art" class="py-60 bg-blanco">
         <section class="contenedor">
             <h2 class="titulo-seccion">Teléfonos de las <span class="subrayado-amarillo"><strong>principales ART</strong></span></h2>
             <p class="centro max-w-600 mx-auto txt-gris mb-40">Listado actualizado de números gratuitos para denuncias de siniestros y consultas generales.</p>

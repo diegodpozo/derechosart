@@ -45,7 +45,7 @@
                 </article>
                 <article class="info-bloque">
                     <h3>Despido en período de prueba o licencia médica</h3>
-                    <p>Durante el período de prueba (Art. 92 bis LCT) no corresponde indemnización por antigüedad, pero el empleador está <strong>obligado a preavisar con 15 días</strong> o pagar la sustitución equivalente. Si el despido se produce durante una licencia médica paga (Art. 213 LCT), el empleador debe abonar los salarios completos hasta la fecha del alta médica o fin del plazo legal.</p>
+                    <p>Durante el período de prueba (Art. 92 bis LCT, actualmente de 6 meses —ampliable por convenio colectivo a 8 meses en empresas de 6 a 100 trabajadores o hasta 1 año en empresas de hasta 5 trabajadores—) no corresponde indemnización por antigüedad, pero el empleador sigue <strong>obligado a preavisar con 15 días</strong> o pagar la indemnización sustitutiva. Si el despido se produce durante una licencia médica paga (Art. 213 LCT), debe abonar además los salarios correspondientes hasta el alta médica o fin del plazo legal.</p>
                 </article>
             </section>
         </section>
@@ -114,8 +114,8 @@
                     <p>Si la empresa te despide con una falsa causa o te suspende injustamente, tenés que responder y rechazar la imputación por telegrama laboral dentro de las <strong>48 a 72 horas hábiles</strong> para evitar que tu silencio se interprete como consentimiento tácito.</p>
                 </article>
                 <article class="info-bloque">
-                    <h3><?= render_icon('clock-solid', 'txt-amarillo mr-10', '', 'var(--amarillo)') ?> Certificado de trabajo: 30 días</h3>
-                    <p>Pasados 30 días corridos desde la extinción laboral sin que te entreguen el certificado de trabajo con aportes reales, podés intimar por 2 días hábiles para exigir la indemnización sancionatoria prevista en el artículo 80 de la LCT.</p>
+                    <h3><?= render_icon('clock-solid', 'txt-amarillo mr-10', '', 'var(--amarillo)') ?> Certificado de trabajo: hasta 45 días hábiles</h3>
+                    <p>Conforme la reglamentación vigente del artículo 80 de la LCT, el empleador tiene hasta 45 días hábiles desde la extinción laboral para entregar los certificados de trabajo y constancias de aportes reales. Si vence el plazo sin entrega o contienen datos incorrectos, podés intimar formalmente su emisión correcta.</p>
                 </article>
             </section>
         </section>
@@ -149,7 +149,7 @@
 
             <article class="info-bloque b-none bl-8-amarillo">
                 <h3 class="mb-10">Paso 5: Demanda judicial en caso de falta de acuerdo</h3>
-                <p class="txt-gris">Si el empleador no se presenta o no ofrece un monto justo, se cierra la etapa conciliatoria y se interpone la demanda laboral ante los Juzgados Nacionales del Trabajo o Tribunales del Trabajo provinciales, reclamando la liquidación, intereses y multas legales.</p>
+                <p class="txt-gris">Si el empleador no se presenta o no ofrece un monto justo, se cierra la etapa conciliatoria y se interpone la demanda laboral ante los Juzgados Nacionales del Trabajo o Tribunales del Trabajo provinciales, reclamando la liquidación completa y sus intereses.</p>
             </article>
         </section>
     </section>
@@ -199,6 +199,18 @@
                     </details>
                 </section>
             </section>
+        </section>
+    </section>
+
+    <!-- 8.5 ATENCION DE DESPIDOS EN CABA Y GBA -->
+    <section class="seccion-recursos bg-gris py-60">
+        <section class="contenedor centro">
+            <h2 class="titulo-seccion">Abogados de Despidos en <span class="subrayado-amarillo">CABA y GBA</span></h2>
+            <p class="descripcion-seccion max-w-600 mx-auto">Atendemos reclamos laborales por despido de manera presencial y virtual en CABA y Gran Buenos Aires (SECLO, Juzgados Nacionales del Trabajo y Tribunales de PBA):</p>
+            <section class="centro mt-30 flex-wrap gap-15" style="display:flex;justify-content:center;">
+                <a href="<?= BASE_URL ?>abogados-despidos-caba-y-gba" class="btn-capsula">Abogados de Despidos en CABA y GBA</a>
+            </section>
+            <p class="mt-20 fs-09 txt-gris">En nuestras sedes del interior atendemos exclusivamente reclamos por accidentes de trabajo y ART. <a href="<?= BASE_URL ?>zonas-atencion">Consultá nuestras zonas de atención</a>.</p>
         </section>
     </section>
 

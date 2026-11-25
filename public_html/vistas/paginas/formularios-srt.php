@@ -45,56 +45,83 @@
         }
     }
 </style>
-<main class="fade-in">
     <section class="hero-interna hero-tramite">
         <section class="contenedor">
-            <h1><span class="h1-titulo"><strong class="subrayado-amarillo size-xl">Formularios</strong> SRT:</span><span class="h1-sub">guía completa para trabajadores accidentados 2026</span></h1>
-            <p class="subtitulo-hero centrado" style="font-weight:600;font-size:1.15rem;">¿Conocés cuáles son los formularios que necesitás para tu reclamo? 📋</p>
-            <p class="subtitulo-hero">Cada trámite ante las Comisiones Médicas de la SRT requiere documentos específicos. Tenerlos listos desde el inicio ahorra tiempo y evita demoras.</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Carta Poder SRT</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Opción de Jurisdicción</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Designación de Patrocinio Letrado</p>
-            <p class="subtitulo-hero">No arranques tu reclamo sin la documentación correcta. Una presentación incompleta puede retrasar todo el proceso.</p>
+            <h1><span class="h1-titulo"><strong class="subrayado-amarillo size-xl">Formularios</strong> SRT 2026: </span><span class="h1-sub">descargá Carta Poder, Patrocinio Letrado, Opción de Jurisdicción y Anexos</span></h1>
+            <p class="subtitulo-hero centrado" style="font-weight:600;font-size:1.15rem;">¿Conocés cuáles son los formularios oficiales que necesitás para tu reclamo? 📋</p>
+            <p class="subtitulo-hero">Cada trámite ante las Comisiones Médicas de la SRT requiere documentos específicos. Tener los PDF correctos listos desde el inicio ahorra tiempo y evita demoras en tu expediente.</p>
+            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Carta Poder SRT (gratuita, sin escribano)</p>
+            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Opción de Jurisdicción (domicilio real o laboral)</p>
+            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Designación y Revocación de Patrocinio Letrado</p>
+            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Anexo I SRT para inicio de expediente</p>
+            <p class="subtitulo-hero">No arranques ni cambies de representación en tu reclamo sin la documentación correcta. Una presentación incompleta puede retrasar todo el proceso.</p>
         </section>
     </section>
 
     <!-- FORMULARIOS SRT (MOVIDO DESDE COMISIONES-MEDICAS) -->
     <section class="seccion-texto">
         <section class="contenedor">
-            <h2 class="titulo-seccion al-izq">Formularios <span class="subrayado-amarillo">SRT</span></h2>
-            <p class="txt-gris">Los formularios más utilizados para tus trámites son:</p>
+            <h2 class="titulo-seccion al-izq">Descargá los <span class="subrayado-amarillo">Formularios SRT</span></h2>
+            <p class="txt-gris">Los formularios oficiales más utilizados para tus trámites ante las Comisiones Médicas son:</p>
             <section class="grid-info-doble mt-30">
                 <article class="info-bloque">
                     <h3>📄 CARTA PODER SRT</h3>
-                    <p>Autoriza a tu abogado a actuar ante la Comisión Médica. No necesita certificación notarial.</p>
-                    <a href="https://www.srt.gob.ar/wp-content/uploads/2017/04/Carta_Poder.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
+                    <p>Autoriza a tu abogado a actuar y gestionar en tu nombre ante la Comisión Médica. Es gratuita para el trabajador y no necesita certificación notarial ni escribano.</p>
+                    <a href="https://www.srt.gob.ar/wp-content/uploads/2017/04/Carta_Poder.pdf" target="_blank" rel="noopener" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
                 </article>
                 <article class="info-bloque">
                     <h3>📄 OPCIÓN DE JURISDICCIÓN</h3>
-                    <p>Permite elegir la Comisión Médica según tu domicilio o lugar de trabajo. Una vez elegida no se puede cambiar.</p>
-                    <a href="https://www.srt.gob.ar/wp-content/uploads/2018/06/Formulario-Opci%C3%B3n-Jurisdicci%C3%B3n-RES-298-17.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
+                    <p>Permite elegir la Comisión Médica según tu domicilio real (el de tu DNI) o tu lugar habitual de trabajo. Una vez ejercida la opción en el expediente, no se puede modificar.</p>
+                    <a href="https://www.srt.gob.ar/wp-content/uploads/2018/06/Formulario-Opci%C3%B3n-Jurisdicci%C3%B3n-RES-298-17.pdf" target="_blank" rel="noopener" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
                 </article>
                 <article class="info-bloque">
-                    <h3>📄 DESIGNACIÓN DE PATROCINIO</h3>
-                    <p>Formaliza ante la SRT quién es tu abogado. Sin este formulario, el abogado no puede actuar en el expediente.</p>
-                    <a href="<?= BASE_URL ?>publico/pdf/Designacion_de_patrocinio_letrado.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
+                    <h3>📄 DESIGNACIÓN DE PATROCINIO LETRADO</h3>
+                    <p>Formaliza ante la SRT quién es tu abogado patrocinante obligatorio conforme a la Ley 27.348. Sin este documento presentado, el profesional no puede actuar en el expediente.</p>
+                    <a href="<?= BASE_URL ?>publico/pdf/Designacion_de_patrocinio_letrado.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF →</a>
                 </article>
                 <article class="info-bloque">
                     <h3>📄 ANEXO I SRT</h3>
-                    <p>El Anexo I de la SRT es el formulario oficial obligatorio de la Superintendencia de Riesgos del Trabajo (SRT) para el inicio de expedientes.</p>
-                    <a href="<?= BASE_URL ?>publico/pdf/anexo_incapacidad.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
+                    <p>El Anexo I es el formulario oficial obligatorio de la Superintendencia de Riesgos del Trabajo (SRT) utilizado para el inicio de expedientes por determinación o divergencia de incapacidad.</p>
+                    <a href="<?= BASE_URL ?>publico/pdf/anexo_incapacidad.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF →</a>
                 </article>
             </section>
         </section>
     </section>
 
-
+    <!-- COMO REVOCAR PATROCINIO Y DOCUMENTACION OBLIGATORIA -->
+    <section class="seccion-texto bg-gris">
+        <section class="contenedor">
+            <h2 class="titulo-seccion al-izq">¿Cómo <span class="subrayado-amarillo">revocar patrocinio</span> o cambiar de abogado en la SRT?</h2>
+            <p class="txt-gris">Si ya iniciaste un trámite ante Comisión Médica y necesitás cambiar de representante legal, tenés derecho a hacerlo en cualquier momento sin que se pierda lo actuado:</p>
+            <section class="grid-info-doble mt-30">
+                <article class="info-bloque b-none bl-8-amarillo">
+                    <h3>⚖️ Revocación y sustitución de patrocinio SRT</h3>
+                    <p class="txt-gris fs-09">A diferencia de la Carta Poder, <strong>no existe un formulario PDF preimpreso único</strong> de revocación en la SRT. La revocación se realiza mediante un <strong>escrito presentado en el expediente</strong> (Mesa de Entradas Virtual o presencial) donde indicás:</p>
+                    <ul class="flex-column gap-10 txt-gris fs-09 mt-15">
+                        <li><?= render_icon('check', 'mr-10') ?> Tus datos personales completos (nombre, apellido y DNI).</li>
+                        <li><?= render_icon('check', 'mr-10') ?> La revocación expresa del patrocinio y Carta Poder anterior.</li>
+                        <li><?= render_icon('check', 'mr-10') ?> La nueva <strong>Designación de Patrocinio Letrado</strong> y nueva <strong>Carta Poder SRT</strong> firmadas con tu nuevo abogado.</li>
+                    </ul>
+                </article>
+                <article class="info-bloque b-none bl-8-amarillo">
+                    <h3>📋 Documentación clave para acompañar tus formularios</h3>
+                    <p class="txt-gris fs-09">Para que la SRT dé curso rápido al trámite sin observaciones, reuní junto con los formularios:</p>
+                    <ul class="flex-column gap-10 txt-gris fs-09 mt-15">
+                        <li><?= render_icon('check', 'mr-10') ?> Copia frente y dorso del DNI vigente.</li>
+                        <li><?= render_icon('check', 'mr-10') ?> Constancia de denuncia a la ART, alta médica o rechazo notificado.</li>
+                        <li><?= render_icon('check', 'mr-10') ?> Estudios médicos, historia clínica y últimos recibos de sueldo.</li>
+                    </ul>
+                    <p class="txt-gris fs-09 mt-15">Consultá también <a href="<?= BASE_URL ?>comisiones-medicas">qué Comisión Médica te corresponde</a> y el paso a paso de los <a href="<?= BASE_URL ?>tramites-srt">trámites SRT</a>.</p>
+                </article>
+            </section>
+        </section>
+    </section>
 
     <section class="seccion-texto bg-gris">
         <section class="contenedor centro">
             <aside class="info-bloque">
-                <h3 class="txt-dorado">¿NECESITÁS AYUDA PARA COMPLETARLOS?</h3>
-                <p>Completar mal un formulario puede demorar tu reclamo meses. Nosotros nos encargamos de toda la gestión documental sin costo inicial para vos.</p>
+                <h3 class="txt-dorado">¿NECESITÁS AYUDA PARA COMPLETARLOS O CAMBIAR DE PATROCINIO?</h3>
+                <p>Completar mal un formulario puede demorar tu reclamo meses. Nosotros nos encargamos de toda la gestión documental sin costo inicial para vos: en los trámites ante Comisión Médica con empleador asegurado (Ley 27.348, art. 1), los honorarios están a cargo de la ART.</p>
                 <br>
                 <a href="<?= BASE_URL ?>contacto" class="btn btn-amarillo">DEJANOS TU CONSULTA</a>
             </aside>

@@ -205,6 +205,47 @@
         </section>
     </section>
 
+    <?php if (!defined('ZONA_TIPO')): ?>
+    <!-- 4.5 HERRAMIENTAS Y GUIAS NACIONALES (SOLO HOME PRINCIPAL) -->
+    <section class="py-40">
+        <section class="contenedor">
+            <h2 class="centro mb-20">Herramientas y Guías Gratuitas para <span class="subrayado-amarillo">Trabajadores de Todo el País</span></h2>
+            <p class="centro txt-gris max-w-800 mx-auto mb-30">Calculá tu indemnización online, verificá tu ART asignada, consultá la sede SRT de tu domicilio y revisá los porcentajes oficiales del Baremo antes de aceptar cualquier acuerdo.</p>
+            <section class="grid-iconos mt-30">
+                <article class="icono-item">
+                    <article class="circulo-icono"><?= render_icon('calculator-outline', '', '', 'var(--amarillo)') ?></article>
+                    <p><span class="fw-800 display-block-movil"><a href="<?= BASE_URL ?>calculadora-accidentes">Calculadora de ART</a>.</span> Estimá tu indemnización por accidente o enfermedad laboral.</p>
+                </article>
+                <article class="icono-item">
+                    <article class="circulo-icono"><?= render_icon('file-invoice-dollar-solid-full', '', '', 'var(--amarillo)') ?></article>
+                    <p><span class="fw-800 display-block-movil"><a href="<?= BASE_URL ?>calculadora-despidos">Calculadora de Despidos</a>.</span> Controlá tu liquidación final según LCT y Ley 27.802.</p>
+                </article>
+                <article class="icono-item">
+                    <article class="circulo-icono"><?= render_icon('scale-balanced', '', '', 'var(--amarillo)') ?></article>
+                    <p><span class="fw-800 display-block-movil"><a href="<?= BASE_URL ?>tabla-incapacidad">Baremo Laboral 2026</a>.</span> Consultá los porcentajes de incapacidad por lesión.</p>
+                </article>
+                <article class="icono-item">
+                    <article class="circulo-icono"><?= render_icon('shield-halved', '', '', 'var(--amarillo)') ?></article>
+                    <p><span class="fw-800 display-block-movil"><a href="<?= BASE_URL ?>cual-es-mi-art">¿Cuál es mi ART?</a></span> Buscá tu aseguradora vigente por CUIL o CUIT.</p>
+                </article>
+                <article class="icono-item">
+                    <article class="circulo-icono"><?= render_icon('location-dot', '', '', 'var(--amarillo)') ?></article>
+                    <p><span class="fw-800 display-block-movil"><a href="<?= BASE_URL ?>comisiones-medicas">Comisiones Médicas SRT</a>.</span> Sedes, direcciones y requisitos con abogado.</p>
+                </article>
+                <article class="icono-item">
+                    <article class="circulo-icono"><?= render_icon('file-lines', '', '', 'var(--amarillo)') ?></article>
+                    <p><span class="fw-800 display-block-movil"><a href="<?= BASE_URL ?>formularios-srt">Formularios y Trámites SRT</a>.</span> Documentación para iniciar reclamo o cambiar patrocinio.</p>
+                </article>
+            </section>
+            <section class="centro mt-30 flex-wrap gap-15" style="display:flex;justify-content:center;">
+                <a href="<?= BASE_URL ?>zonas-atencion" class="btn-capsula">Ver sedes presenciales en Argentina</a>
+                <a href="<?= BASE_URL ?>accidentes-de-trabajo" class="btn-capsula">Guía de accidentes de trabajo</a>
+                <a href="<?= BASE_URL ?>despidos" class="btn-capsula">Guía de despidos laborales</a>
+            </section>
+        </section>
+    </section>
+    <?php endif; ?>
+
     <!-- 5. RESEÑAS DE GOOGLE -->
     <section class="py-40 bg-gris-claro">
         <section class="contenedor">
