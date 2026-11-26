@@ -72,7 +72,7 @@
     <section class="py-40 centro bg-gris-claro">
         <div class="contenedor max-w-800">
             <h2 class="fs-24 lh-14 mb-20" style="color: var(--text) !important; font-weight: 400;">
-                <?= $esDespidosZona ? 'Abogados de Despidos en ' : 'Abogados de ART en ' ?><span class="subrayado-amarillo" style="font-weight: 400;"><?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span>
+                <?= $esDespidosZona ? 'Abogados de Despidos en ' : 'Abogados de ART en ' ?><span class="subrayado-amarillo"><?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span>
             </h2>
             <p class="txt-gris mt-20"><?= ZONA_CONTENIDO_UNICO ?></p>
         </div>

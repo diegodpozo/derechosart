@@ -26,7 +26,7 @@
                         <li><?= render_icon('check', 'mr-10') ?> ¿Solo tenés <b>DNI</b>? Sacá tu CUIL gratis al instante en <a href="https://www.anses.gob.ar/consultas/constancia-de-cuil" target="_blank" rel="noopener">Constancia de CUIL ANSES</a> para hacer la consulta.</li>
                         <li><?= render_icon('check', 'mr-10') ?> También podés consultar directo con el <b>CUIT del empleador</b>.</li>
                     </ul>
-                    <div class="flex-wrap gap-15" style="display: flex;">
+                    <div class="flex-center flex-wrap gap-15">
                         <a href="https://www.srt.gob.ar/arg/art_busqueda_art-08.php" target="_blank" rel="noopener" class="btn btn-amarillo">
                             IR AL BUSCADOR OFICIAL SRT
                         </a>

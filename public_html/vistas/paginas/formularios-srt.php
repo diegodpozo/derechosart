@@ -48,12 +48,12 @@
     <section class="hero-interna hero-tramite">
         <section class="contenedor">
             <h1><span class="h1-titulo"><strong class="subrayado-amarillo size-xl">Formularios</strong> SRT 2026: </span><span class="h1-sub">descargá Carta Poder, Patrocinio Letrado, Opción de Jurisdicción y Anexos</span></h1>
-            <p class="subtitulo-hero centrado" style="font-weight:600;font-size:1.15rem;">¿Conocés cuáles son los formularios oficiales que necesitás para tu reclamo? 📋</p>
+            <p class="subtitulo-hero centrado fw-700 fs-115">¿Conocés cuáles son los formularios oficiales que necesitás para tu reclamo? 📋</p>
             <p class="subtitulo-hero">Cada trámite ante las Comisiones Médicas de la SRT requiere documentos específicos. Tener los PDF correctos listos desde el inicio ahorra tiempo y evita demoras en tu expediente.</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Carta Poder SRT (gratuita, sin escribano)</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Opción de Jurisdicción (domicilio real o laboral)</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Designación y Revocación de Patrocinio Letrado</p>
-            <p class="subtitulo-hero" style="font-size:0.95rem;">✅ Anexo I SRT para inicio de expediente</p>
+            <p class="subtitulo-hero fs-09">✅ Carta Poder SRT (gratuita, sin escribano)</p>
+            <p class="subtitulo-hero fs-09">✅ Opción de Jurisdicción (domicilio real o laboral)</p>
+            <p class="subtitulo-hero fs-09">✅ Designación y Revocación de Patrocinio Letrado</p>
+            <p class="subtitulo-hero fs-09">✅ Anexo I SRT para inicio de expediente</p>
             <p class="subtitulo-hero">No arranques ni cambies de representación en tu reclamo sin la documentación correcta. Una presentación incompleta puede retrasar todo el proceso.</p>
         </section>
     </section>
@@ -67,22 +67,22 @@
                 <article class="info-bloque">
                     <h3>📄 CARTA PODER SRT</h3>
                     <p>Autoriza a tu abogado a actuar y gestionar en tu nombre ante la Comisión Médica. Es gratuita para el trabajador y no necesita certificación notarial ni escribano.</p>
-                    <a href="https://www.srt.gob.ar/wp-content/uploads/2017/04/Carta_Poder.pdf" target="_blank" rel="noopener" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
+                    <a href="https://www.srt.gob.ar/wp-content/uploads/2017/04/Carta_Poder.pdf" target="_blank" rel="noopener" class="txt-amarillo fw-700">Descargar PDF oficial →</a>
                 </article>
                 <article class="info-bloque">
                     <h3>📄 OPCIÓN DE JURISDICCIÓN</h3>
                     <p>Permite elegir la Comisión Médica según tu domicilio real (el de tu DNI) o tu lugar habitual de trabajo. Una vez ejercida la opción en el expediente, no se puede modificar.</p>
-                    <a href="https://www.srt.gob.ar/wp-content/uploads/2018/06/Formulario-Opci%C3%B3n-Jurisdicci%C3%B3n-RES-298-17.pdf" target="_blank" rel="noopener" style="color: var(--amarillo); font-weight: 600;">Descargar PDF oficial →</a>
+                    <a href="https://www.srt.gob.ar/wp-content/uploads/2018/06/Formulario-Opci%C3%B3n-Jurisdicci%C3%B3n-RES-298-17.pdf" target="_blank" rel="noopener" class="txt-amarillo fw-700">Descargar PDF oficial →</a>
                 </article>
                 <article class="info-bloque">
                     <h3>📄 DESIGNACIÓN DE PATROCINIO LETRADO</h3>
                     <p>Formaliza ante la SRT quién es tu abogado patrocinante obligatorio conforme a la Ley 27.348. Sin este documento presentado, el profesional no puede actuar en el expediente.</p>
-                    <a href="<?= BASE_URL ?>publico/pdf/Designacion_de_patrocinio_letrado.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF →</a>
+                    <a href="<?= BASE_URL ?>publico/pdf/Designacion_de_patrocinio_letrado.pdf" target="_blank" rel="noopener" class="txt-amarillo fw-700">Descargar PDF →</a>
                 </article>
                 <article class="info-bloque">
                     <h3>📄 ANEXO I SRT</h3>
                     <p>El Anexo I es el formulario oficial obligatorio de la Superintendencia de Riesgos del Trabajo (SRT) utilizado para el inicio de expedientes por determinación o divergencia de incapacidad.</p>
-                    <a href="<?= BASE_URL ?>publico/pdf/anexo_incapacidad.pdf" target="_blank" style="color: var(--amarillo); font-weight: 600;">Descargar PDF →</a>
+                    <a href="<?= BASE_URL ?>publico/pdf/anexo_incapacidad.pdf" target="_blank" rel="noopener" class="txt-amarillo fw-700">Descargar PDF →</a>
                 </article>
             </section>
         </section>

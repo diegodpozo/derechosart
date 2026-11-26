@@ -6,6 +6,7 @@
 
 // 1. INICIALIZACION DE VARIABLES Y LOGICA DE CALCULO
 $Resultado = "";
+$RequiereCalculoEspecial = false;
 $PisoMinimoTexto = "";
 $AplicaPisoMinimo = false;
 $Sueldo = "";
@@ -38,21 +39,25 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
 
     // 3. FORMULA DE CALCULO (LEY DE RIESGOS DEL TRABAJO) Y PISO MINIMO RES. SRT 39/2026
     if (empty($Errores)) {
-        // FORMULA: (53 * % INCAPACIDAD * SUELDO * (65 / EDAD)) / 100
-        $ValorBase = (53 * $Incapacidad * $Sueldo * (65 / $Edad)) / 100;
-        $PisoMinimoValor = (114354110 * $Incapacidad) / 100;
-        
-        // ADICIONAL DEL 20% SI FUE EN EL LUGAR DE TRABAJO (NO IN ITINERE)
-        if ($EnTrabajo === "trabajo") {
-            $ValorBase *= 1.20;
-            $PisoMinimoValor *= 1.20;
-        }
-        
-        // FORMATEO FINAL
-        $Resultado = "$" . number_format($ValorBase, 0, ",", "'");
-        if ($Incapacidad > 0) {
-            $PisoMinimoTexto = "$" . number_format($PisoMinimoValor, 0, ",", "'");
-            $AplicaPisoMinimo = ($ValorBase < $PisoMinimoValor);
+        if ($Incapacidad >= 66) {
+            $RequiereCalculoEspecial = true;
+        } else {
+            // FORMULA BASE: (53 * % INCAPACIDAD * SUELDO * (65 / EDAD)) / 100
+            $ValorBase = (53 * $Incapacidad * $Sueldo * (65 / $Edad)) / 100;
+            $PisoMinimoValor = (114354110 * $Incapacidad) / 100;
+
+            // ADICIONAL DEL 20% SI FUE EN EL LUGAR DE TRABAJO (NO IN ITINERE)
+            if ($EnTrabajo === "trabajo") {
+                $ValorBase *= 1.20;
+                $PisoMinimoValor *= 1.20;
+            }
+
+            // FORMATEO FINAL
+            $Resultado = "$" . number_format($ValorBase, 0, ",", "'");
+            if ($Incapacidad > 0) {
+                $PisoMinimoTexto = "$" . number_format($PisoMinimoValor, 0, ",", "'");
+                $AplicaPisoMinimo = ($ValorBase < $PisoMinimoValor);
+            }
         }
     }
 }
@@ -127,14 +132,19 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
 
                 <!-- RESULTADO O EXPLICACION -->
                 <article>
-                    <?php if ($Resultado !== ""): ?>
+                    <?php if ($Resultado !== "" || $RequiereCalculoEspecial): ?>
                         <article class="info-bloque b-none bl-8-amarillo" id="resultado-final">
-                            <h3 class="txt-amarillo mb-10">RESULTADO ESTIMADO (FÓRMULA):</h3>
+                            <?php if ($RequiereCalculoEspecial): ?>
+                                <h3 class="txt-amarillo mb-10">INCAPACIDAD LABORAL PERMANENTE TOTAL</h3>
+                                <p class="txt-gris">Con un porcentaje igual o superior al 66%, esta calculadora no muestra un monto estimado porque el régimen incluye prestaciones previsionales, una prestación complementaria y una compensación adicional cuyo cálculo depende de más datos del caso.</p>
+                                <p class="txt-gris mt-15">La Ley 24.557, arts. 11.4 y 15.2, establece componentes adicionales y un piso mínimo específico. Consultá para revisar la liquidación completa según la fecha del accidente y las circunstancias del caso.</p>
+                            <?php else: ?>
+                            <h3 class="txt-amarillo mb-10">RESULTADO ESTIMADO (FÓRMULA BASE):</h3>
                             <p class="fs-30 fw-800 txt-negro"><?php echo $Resultado; ?> *</p>
                             <?php if ($PisoMinimoTexto !== ""): ?>
                                 <div class="mt-15 p-15 border-radius-15 bg-blanco fs-085 txt-gris">
                                     <?php if ($Incapacidad > 50): ?>
-                                        <strong>⚠️ Incapacidad superior al 50%:</strong> La fórmula simple <code>53 × IBM × % × (65 / edad)</code> aplica por Ley 24.557 (art. 14 ap. 2 inc. a) hasta el 50%. Para incapacidades mayores al 50% o totales (&ge; 66%) rigen los arts. 14.2.b y 15.2 LRT más compensaciones adicionales de pago único (art. 11 ap. 4). Consultanos para liquidar tu caso completo.<br><br>
+                                        <strong>⚠️ Incapacidad superior al 50%:</strong> Para porcentajes mayores al 50% e inferiores al 66%, el Decreto 472/2014 dispone el cálculo de pago único con la fórmula del art. 14.2.a LRT. Este resultado es una fórmula base: pueden corresponder además compensaciones adicionales del art. 11.4 y, según el caso, el adicional del art. 3 de la Ley 26.773. Consultanos para revisar la liquidación completa.<br><br>
                                     <?php endif; ?>
                                     <?php if ($AplicaPisoMinimo): ?>
                                         <strong>⚖️ Aplica el Piso Mínimo Legal (Res. SRT 39/2026): <?php echo $PisoMinimoTexto; ?></strong><br>
@@ -154,6 +164,7 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
                                    <?= render_icon('whatsapp', '', 'transform: scale(2.0);') ?> CONSULTANOS GRATIS
                                 </a>
                             </article>
+                            <?php endif; ?>
                         </article>
                     <?php else: ?>
                         <article class="info-bloque b-none">

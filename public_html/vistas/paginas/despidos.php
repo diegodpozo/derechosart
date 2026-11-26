@@ -45,7 +45,7 @@
                 </article>
                 <article class="info-bloque">
                     <h3>Despido en período de prueba o licencia médica</h3>
-                    <p>Durante el período de prueba (Art. 92 bis LCT, actualmente de 6 meses —ampliable por convenio colectivo a 8 meses en empresas de 6 a 100 trabajadores o hasta 1 año en empresas de hasta 5 trabajadores—) no corresponde indemnización por antigüedad, pero el empleador sigue <strong>obligado a preavisar con 15 días</strong> o pagar la indemnización sustitutiva. Si el despido se produce durante una licencia médica paga (Art. 213 LCT), debe abonar además los salarios correspondientes hasta el alta médica o fin del plazo legal.</p>
+                    <p>Durante el período de prueba (Art. 92 bis LCT, actualmente de 6 meses —ampliable por convenio colectivo a 8 meses en empresas de 6 a 100 trabajadores o hasta 1 año en empresas de hasta 5 trabajadores—) no corresponde indemnización por antigüedad ni se exige preaviso del empleador. Si el despido se produce durante una licencia médica paga (Art. 213 LCT), debe abonar además los salarios correspondientes hasta el alta médica o fin del plazo legal.</p>
                 </article>
             </section>
         </section>
@@ -66,7 +66,7 @@
                 <article class="derecho-item">
                     <?= render_icon('calendar-day-solid') ?>
                     <h3>Indemnización de preaviso</h3>
-                    <p>15 días en período de prueba, 1 mes con antigüedad menor a 5 años y 2 meses con antigüedad mayor, más su SAC proporcional (Arts. 231 y 232 LCT).</p>
+                    <p>Durante el período de prueba no se exige preaviso del empleador. Luego, corresponde 1 mes si la antigüedad no supera los 5 años y 2 meses si es mayor (Arts. 231 y 232 LCT).</p>
                 </article>
                 <article class="derecho-item">
                     <?= render_icon('clock-solid') ?>
@@ -207,7 +207,7 @@
         <section class="contenedor centro">
             <h2 class="titulo-seccion">Abogados de Despidos en <span class="subrayado-amarillo">CABA y GBA</span></h2>
             <p class="descripcion-seccion max-w-600 mx-auto">Atendemos reclamos laborales por despido de manera presencial y virtual en CABA y Gran Buenos Aires (SECLO, Juzgados Nacionales del Trabajo y Tribunales de PBA):</p>
-            <section class="centro mt-30 flex-wrap gap-15" style="display:flex;justify-content:center;">
+            <section class="flex-center centro mt-30 gap-15">
                 <a href="<?= BASE_URL ?>abogados-despidos-caba-y-gba" class="btn-capsula">Abogados de Despidos en CABA y GBA</a>
             </section>
             <p class="mt-20 fs-09 txt-gris">En nuestras sedes del interior atendemos exclusivamente reclamos por accidentes de trabajo y ART. <a href="<?= BASE_URL ?>zonas-atencion">Consultá nuestras zonas de atención</a>.</p>
