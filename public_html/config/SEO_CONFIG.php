@@ -53,6 +53,11 @@ $OFFICES = [
 
 // CONFIGURACION DE PAGINAS - METADATOS
 $SEO_PAGES = [
+    'blog-fallo-aquino-demanda-civil-accidente-trabajo' => [
+        'titulo' => 'Fallo Aquino: reclamar por accidente laboral | DerechosART',
+        'descripcion' => 'Qué resolvió la Corte en Aquino y cómo se relaciona con el régimen actual de ART, la opción civil y el baremo laboral vigente.',
+        'keywords' => 'fallo Aquino, accidente de trabajo, reclamo civil empleador, Ley 24.557, Ley 26.773, ART',
+    ],
     'blog-fallo-oliva-intereses-indemnizacion-laboral' => [
         'titulo' => 'Fallo Oliva: intereses de tu indemnización | DerechosART',
         'descripcion' => 'Cómo impacta el fallo Oliva y la Ley 27.802 en el cálculo de intereses de tu indemnización laboral. Criterios vigentes, juicios en trámite y reclamos.',
@@ -484,6 +489,24 @@ $SEO_PAGES = [
         'keywords' => 'preguntas frecuentes ART, dudas accidente trabajo, consultas ART, indemnizacion ART, baremo 2026 preguntas'
     ],
 ];
+
+/**
+ * FUNCTION: GENERATEBLOGFAQSCHEMAAQUINO
+ * FAQ ESPECIFICO DEL POST SOBRE AQUINO, COINCIDENTE CON EL CONTENIDO VISIBLE.
+ */
+function generateBlogFAQSchemaAquino(): string {
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => [
+            ['@type' => 'Question', 'name' => '¿Aquino permite cobrar la ART y además demandar civilmente al empleador?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No. El fallo declaró inconstitucional una norma en un caso concreto, pero no habilitó acumular sistemas. Hoy el artículo 4 de la Ley 26.773 establece una opción excluyente: elegir un sistema implica no poder cobrar el otro.']],
+            ['@type' => 'Question', 'name' => '¿El artículo 39, inciso 1, de la Ley 24.557 sigue vigente?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No. Fue derogado por la Ley 26.773 en 2012. Aquino es importante como antecedente, pero hoy el análisis se hace con las reglas actuales.']],
+            ['@type' => 'Question', 'name' => '¿Tengo que ir primero a una Comisión Médica?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'En las jurisdicciones adheridas a la Ley 27.348, la Comisión Médica es una instancia previa y obligatoria, y con patrocinio letrado. Cómo se aplica en tu caso depende de dónde te corresponda reclamar y de la vía que se elija, por eso conviene revisarlo con un abogado antes de dar cualquier paso.']],
+            ['@type' => 'Question', 'name' => '¿Qué pasa si ya recibí atención médica o pagos de la ART?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No necesariamente perdés opciones. Las prestaciones en especie y los pagos durante la curación no implican por sí solos haber ejercido la opción excluyente (art. 5, Ley 26.773). Lo importante es no firmar ni cobrar nada sin entender qué estás aceptando.']],
+            ['@type' => 'Question', 'name' => '¿Cuánto me corresponde?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No podemos darte un número sin conocer tu caso: depende de tu edad, tu porcentaje de incapacidad y tu salario. Usá la calculadora del sitio o escribinos y lo vemos juntos.']],
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+}
 
 /**
  * FUNCTION: getSEOData

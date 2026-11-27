@@ -782,6 +782,15 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'fallo-aquino-demanda-civil-accidente-trabajo',
+                'vista' => 'blog-fallo-aquino-demanda-civil-accidente-trabajo',
+                'seo_slug' => 'blog-fallo-aquino-demanda-civil-accidente-trabajo',
+                'categoria' => 'Accidentes laborales',
+                'fecha_publicacion' => '2026-11-27T12:00:00-03:00',
+                'fecha_modificacion' => '2026-11-27T12:00:00-03:00',
+                'autor' => 'romina-koniuch',
+            ],
+            [
                 'slug' => 'fallo-oliva-intereses-indemnizacion-laboral',
                 'vista' => 'blog-fallo-oliva-intereses-indemnizacion-laboral',
                 'seo_slug' => 'blog-fallo-oliva-intereses-indemnizacion-laboral',

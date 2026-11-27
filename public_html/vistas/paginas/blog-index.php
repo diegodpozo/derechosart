@@ -20,6 +20,25 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - FALLO AQUINO Y ACCIDENTE DE TRABAJO -->
+            <article class="blog-card blog-card-accidentes">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">⚖️</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Accidentes laborales') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/fallo-aquino-demanda-civil-accidente-trabajo">Fallo Aquino: ¿se puede reclamar al empleador por un accidente de trabajo?</a>
+                    </h2>
+                    <p class="blog-card-excerpt">Qué resolvió la Corte Suprema y cómo se relaciona el precedente Aquino con la opción entre el sistema de ART y un reclamo civil.</p>
+                    <section class="blog-card-meta" aria-label="Datos del artículo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Noviembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 8 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer artículo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - FALLO OLIVA E INTERESES INDEMNIZACION LABORAL -->
             <article class="blog-card blog-card-despidos">
                 <figure class="blog-card-img" aria-hidden="true">

@@ -220,7 +220,9 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateSpeakableSchema(isset($MetaCanonical) ? $MetaCanonical : SITE_URL, ['h1', '.articulo-lead', '.articulo-titulo', '.tldr-respuesta']); ?></script>
         <!-- FAQ Schema (Blog) -->
         <?php $ruta_blog = $_SERVER['REQUEST_URI']; ?>
-        <?php if(strpos($ruta_blog, 'fallo-oliva-intereses-indemnizacion-laboral') !== false): ?>
+        <?php if(strpos($ruta_blog, 'fallo-aquino-demanda-civil-accidente-trabajo') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaAquino(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'fallo-oliva-intereses-indemnizacion-laboral') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaFalloOliva(); ?></script>
         <?php elseif(strpos($ruta_blog, 'despido-sin-causa-indemnizacion-2026-reforma-laboral') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaDespidoSinCausa2026(); ?></script>
