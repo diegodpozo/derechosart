@@ -26,11 +26,25 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         if (strpos($canonico, 'http') !== 0) {
             $canonico = rtrim(SITE_URL, '/') . '/' . ltrim($canonico, '/');
         }
-        echo rtrim($canonico, '/');
+        $canonicoBase = rtrim(SITE_URL, '/');
+        $canonicoTrim = rtrim($canonico, '/');
+        // PRESERVAR BARRA FINAL SOLO EN LA RAIZ PARA COINCIDIR CON SITEMAP Y CRAWL
+        $canonicoFinal = ($canonicoTrim === $canonicoBase) ? ($canonicoBase . '/') : $canonicoTrim;
+        echo $canonicoFinal;
     ?>">
-    <!-- HREFLANG AUTORREFERENCIAL: CADA PAGINA APUNTA A SU PROPIA URL CANONICA -->
-    <link rel="alternate" hreflang="es-AR" href="<?php echo rtrim($canonico, '/'); ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo rtrim($canonico, '/'); ?>">
+    <?php
+        // SOLO EMITIR HREFLANG EN PAGINAS INDEXABLES Y CANONICAS AUTORREFERENCIALES
+        $esIndexableHreflang = !isset($MetaRobots) || stripos($MetaRobots, 'noindex') === false;
+        $rutaActualPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+        $rutaActualNorm = ($rutaActualPath === '/') ? '/' : rtrim($rutaActualPath, '/');
+        $rutaCanonPath = parse_url($canonicoFinal, PHP_URL_PATH) ?: '/';
+        $rutaCanonNorm = ($rutaCanonPath === '/') ? '/' : rtrim($rutaCanonPath, '/');
+        if ($esIndexableHreflang && $rutaActualNorm === $rutaCanonNorm):
+    ?>
+    <!-- HREFLANG AUTORREFERENCIAL: SOLO EN URLS CANONICAS INDEXABLES -->
+    <link rel="alternate" hreflang="es-AR" href="<?php echo $canonicoFinal; ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo $canonicoFinal; ?>">
+    <?php endif; ?>
     <!-- FEED RSS PARA SYNDICACION Y DESCUBRIMIENTO AUTOMATICO -->
     <link rel="alternate" type="application/rss+xml" title="DerechosART - Guias de Derecho Laboral" href="<?= SITE_URL ?>rss.xml">
     <meta name="robots" content="<?php echo isset($MetaRobots) ? $MetaRobots : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'; ?>">
@@ -46,7 +60,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
     <meta property="og:type" content="website">
     <meta property="og:title" content="<?php echo isset($MetaTitulo) ? $MetaTitulo : 'Abogados especialistas en accidentes de trabajo y despidos - DerechosART'; ?>">
     <meta property="og:description" content="<?php echo isset($MetaDescripcion) ? $MetaDescripcion : 'Estudio Jurídico especializado en accidentes laborales, despidos y enfermedades profesionales. Expertos en reclamos a la ART y trámites en SRT.'; ?>">
-    <meta property="og:url" content="<?php echo rtrim($canonico, '/'); ?>">
+    <meta property="og:url" content="<?php echo $canonicoFinal; ?>">
     <meta property="og:site_name" content="DerechosART">
     <meta property="og:image" content="<?= SITE_OG_IMAGE ?>">
     <meta property="og:image:width" content="1200">
@@ -302,10 +316,10 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         </style>
         
     <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/fuentes.min.css?v=3.0" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.19" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.20" media="print" onload="this.media='all'">
     <noscript>
         <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/fuentes.min.css?v=3.0">
-        <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.19">
+        <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.20">
     </noscript>
     <?php endif; ?>
 
@@ -474,4 +488,4 @@ require_once __DIR__ . '/../src/helpers_icons.php';
 <?php endif; endif; ?>
 
 <!-- SCRIPT CONSOLIDADO APP.JS (NAVEGACION + SUBRAYADO + GA4 + PERFORMANCE) -->
-<script src="<?= BASE_URL ?>publico/js/app.min.js?v=1.5" defer></script>
+<script src="<?= BASE_URL ?>publico/js/app.min.js?v=1.6" defer></script>

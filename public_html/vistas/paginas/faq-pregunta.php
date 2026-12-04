@@ -44,7 +44,7 @@ $schemaFAQHojaJSON = json_encode($schemaFAQHoja, JSON_UNESCAPED_SLASHES | JSON_U
 <?= generateSpeakableSchema($urlHoja, ['h1', '.articulo-lead']) ?>
 </script>
 
-  <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/faq-details.css?v=1.0">
+  <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/faq-details.min.css?v=1.0">
 
 <main class="blog-container fade-in">
     <div class="contenedor grid-blog">

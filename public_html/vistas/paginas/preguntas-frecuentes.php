@@ -53,7 +53,7 @@ $schemaJSON = json_encode($schemaFAQ, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UN
 <?= generateSpeakableSchema(BASE_URL . 'preguntas-frecuentes' . ($categoriaActual ? '/' . $slugsCategoria[$categoriaActual] : ''), ['h1', '.articulo-lead']) ?>
 </script>
 
-  <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/faq-details.css?v=1.0">
+  <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/faq-details.min.css?v=1.0">
 
 <main class="blog-container fade-in">
     <div class="contenedor grid-blog">
