@@ -419,10 +419,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             <!-- CASO 5: PERIODO DE PRUEBA -->
             <article class="info-bloque b-none bl-8-amarillo">
-                <h3 class="mb-15 fs-12">Desvinculación en período de prueba sin otorgar los 15 días de preaviso</h3>
+                <h3 class="mb-15 fs-12">Desvinculación en período de prueba y rubros proporcionales</h3>
                 <p class="txt-gris fs-09 mb-15"><strong>Consulta del trabajador:</strong> Empleada de atención al cliente desvinculada a los dos meses y medio de su ingreso, sin notificación previa.</p>
                 <div class="p-15 bg-gris border-radius-15 fs-085 txt-gris">
-                    <strong>Resolución legal:</strong> Si bien el artículo 92 bis exime de la indemnización por antigüedad durante los primeros 3 meses de prueba, el empleador está <strong>obligado a preavisar con 15 días de anticipación</strong>. Al no otorgarlo, debió abonar la indemnización sustitutiva de preaviso de 15 días, días trabajados y proporcionales.
+                    <strong>Resolución legal:</strong> Conforme los artículos 92 bis (6 meses de período de prueba, ampliable por CCT hasta 8 meses o 1 año según dotación) y 231 de la LCT (sustituido por art. 48 de la Ley 27.802), en el período de prueba no corresponde indemnización por antigüedad ni se exige preaviso del empleador. Sí deben liquidarse los días trabajados, vacaciones no gozadas y aguinaldo proporcional (y verificar que la relación haya estado debidamente registrada desde el inicio).
                 </div>
             </article>
 
@@ -453,7 +453,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <details>
                     <summary><h3>¿Qué me tienen que pagar exactamente si me despidieron sin causa y cuánto tiempo tienen para depositarme?</h3></summary>
                     <article class="respuesta">
-                        <p>En un despido sin justa causa te corresponde: indemnización por antigüedad (1 sueldo por año o fracción mayor a 3 meses, Art. 245 LCT), indemnización sustitutiva de preaviso de 15 días, 1 o 2 meses según tu antigüedad si no fue otorgado con su SAC (Arts. 231 y 232), días trabajados del mes, integración del mes de despido (Art. 233), vacaciones proporcionales no gozadas (Art. 156) y aguinaldo (SAC) proporcional. Conforme a los Arts. 128 y 255 bis de la LCT, el empleador tiene exactamente <strong>4 días hábiles</strong> desde la notificación para liquidar y abonar la totalidad.</p>
+                        <p>En un despido sin justa causa te corresponde: indemnización por antigüedad (1 sueldo por año o fracción mayor a 3 meses, Art. 245 LCT), indemnización sustitutiva de preaviso de 1 o 2 meses según tu antigüedad si no fue otorgado con su SAC (Arts. 231 y 232), días trabajados del mes, integración del mes de despido (Art. 233), vacaciones proporcionales no gozadas (Art. 156) y aguinaldo (SAC) proporcional. Conforme a los Arts. 128 y 255 bis de la LCT, el empleador tiene exactamente <strong>4 días hábiles</strong> desde la notificación para liquidar y abonar la totalidad.</p>
                     </article>
                 </details>
                 <details>

@@ -1079,12 +1079,12 @@ function generateServiceSchemaPorArea(string $area = 'accidentes'): string {
         'accidentes' => [
             'servicio' => 'Abogados de Accidentes de Trabajo y Reclamos ART',
             'descripcion' => 'Representación legal en reclamos ante la ART y Comisiones Médicas de la SRT por accidentes de trabajo, enfermedades profesionales, divergencias en el alta médica y rechazo de siniestros.',
-            'tipo' => 'LegalService'
+            'tipoServicio' => 'Asesoramiento y representación legal en accidentes de trabajo y ART'
         ],
         'despidos' => [
             'servicio' => 'Abogados de Despidos e Indemnizaciones Laborales',
             'descripcion' => 'Reclamo de indemnización por despido sin justa causa, diferencias salariales, trabajo no registrado y demás derechos laborales conforme la Ley de Contrato de Trabajo.',
-            'tipo' => 'LegalService'
+            'tipoServicio' => 'Asesoramiento y representación legal en despidos e indemnizaciones laborales'
         ]
     ];
 
@@ -1094,14 +1094,16 @@ function generateServiceSchemaPorArea(string $area = 'accidentes'): string {
         : SITE_NAME;
     $urlServicio = SITE_URL . ($area === 'despidos' ? 'despidos/' : 'accidentes-de-trabajo/');
 
+    // SCHEMA TIPO SERVICE PURO (EVITA EXIGENCIA DE ADDRESS DE LOCALBUSINESS)
     $data = [
         '@context' => 'https://schema.org',
-        '@type' => $cfg['tipo'],
+        '@type' => 'Service',
         'name' => $cfg['servicio'],
         'description' => $cfg['descripcion'],
         'url' => $urlServicio,
         'provider' => [
-            '@type' => 'LegalService',
+            '@type' => 'Organization',
+            '@id' => SITE_URL . '#organization',
             'name' => SITE_NAME,
             'url' => SITE_URL,
             'telephone' => SITE_PHONE,
@@ -1111,9 +1113,8 @@ function generateServiceSchemaPorArea(string $area = 'accidentes'): string {
             '@type' => 'Country',
             'name' => 'Argentina'
         ],
-        'serviceType' => $cfg['tipo'],
-        'image' => SITE_OG_IMAGE,
-        'priceRange' => 'Consulta inicial gratuita'
+        'serviceType' => $cfg['tipoServicio'],
+        'image' => SITE_OG_IMAGE
     ];
 
     if (defined('ZONA_SLUG') && ZONA_SLUG) {
@@ -1531,7 +1532,8 @@ function GenerarSchemaArticuloBlog($Titulo, $Descripcion, $Canonical, $FechaPubl
                 ]
             ],
             'worksFor' => [
-                '@type' => 'LegalService',
+                '@type' => 'Organization',
+                '@id' => SITE_URL . '#organization',
                 'name' => SITE_NAME,
                 'url' => SITE_URL
             ]
@@ -1556,7 +1558,8 @@ function GenerarSchemaArticuloBlog($Titulo, $Descripcion, $Canonical, $FechaPubl
                 ]
             ],
             'worksFor' => [
-                '@type' => 'LegalService',
+                '@type' => 'Organization',
+                '@id' => SITE_URL . '#organization',
                 'name' => SITE_NAME,
                 'url' => SITE_URL
             ]
@@ -1722,7 +1725,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada Laboralista - Especialista en Accidentes de Trabajo y ART',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -1757,7 +1761,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada Laboralista - Especialista en Despidos e Indemnizaciones',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -1792,7 +1797,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada - Especialista en Enfermedades Profesionales',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -1825,7 +1831,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada Laboralista - Especialista en Accidentes Laborales Neuquén y Río Negro',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -1863,7 +1870,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada Asociada - Especialista en Accidentes Laborales (Sede Salta)',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -1891,7 +1899,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada Asociada - Especialista en Accidentes Laborales (Sede Córdoba)',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -1919,7 +1928,8 @@ function generateTeamSchema() {
                 'honorificPrefix' => 'Dra.',
                 'jobTitle' => 'Abogada Laboralista - Especialista en Accidentes Laborales (Sede Mendoza)',
                 'worksFor' => [
-                    '@type' => 'LegalService',
+                    '@type' => 'Organization',
+                    '@id' => SITE_URL . '#organization',
                     'name' => SITE_NAME,
                     'url' => SITE_URL
                 ],
@@ -3727,7 +3737,7 @@ function generateCalculadoraDespidosFAQSchema(): string {
                 'name' => '¿Qué me tienen que pagar exactamente si me despidieron sin causa y cuánto tiempo tienen para depositarme?',
                 'acceptedAnswer' => [
                     '@type' => 'Answer',
-                    'text' => 'En un despido sin justa causa te corresponde: indemnización por antigüedad (1 sueldo por año o fracción mayor a 3 meses, Art. 245 LCT), indemnización sustitutiva de preaviso de 15 días, 1 o 2 meses según tu antigüedad si no fue otorgado con su SAC (Arts. 231 y 232), días trabajados del mes, integración del mes de despido (Art. 233), vacaciones proporcionales no gozadas (Art. 156) y aguinaldo (SAC) proporcional. Conforme a los Arts. 128 y 255 bis de la LCT, el empleador tiene exactamente 4 días hábiles desde la notificación para liquidar y abonar la totalidad.'
+                    'text' => 'En un despido sin justa causa te corresponde: indemnización por antigüedad (1 sueldo por año o fracción mayor a 3 meses, Art. 245 LCT), indemnización sustitutiva de preaviso de 1 o 2 meses según tu antigüedad si no fue otorgado con su SAC (Arts. 231 y 232), días trabajados del mes, integración del mes de despido (Art. 233), vacaciones proporcionales no gozadas (Art. 156) y aguinaldo (SAC) proporcional. Conforme a los Arts. 128 y 255 bis de la LCT, el empleador tiene exactamente 4 días hábiles desde la notificación para liquidar y abonar la totalidad.'
                 ]
             ],
             [

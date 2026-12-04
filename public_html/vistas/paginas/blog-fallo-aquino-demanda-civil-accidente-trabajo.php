@@ -27,6 +27,7 @@ $FuentesNormativasBlog = 'CSJN, "Aquino, Isacio c/ Cargo Servicios Industriales 
                     <span>📅 Actualizado: noviembre de 2026</span>
                     <span>⏱️ Lectura: 8 min</span>
                     <span>⚖️ Jurisdicción: precedente de la Corte Suprema</span>
+                    <span class="pointer" data-print-page><?= render_icon('bookmark-solid', 'mr-5') ?> Guardá esta guía</span>
                 </section>
             </header>
         </section>
@@ -199,18 +200,14 @@ $FuentesNormativasBlog = 'CSJN, "Aquino, Isacio c/ Cargo Servicios Industriales 
                     $margen_top = '1.2';
                     include __DIR__ . '/../componentes/cta-whatsapp.php';
                 ?>
-
-                <section class="bloque-autor mt-20">
-                    <h2 class="bloque-autor-titulo">📚 Autoría y fuentes para revisión</h2>
-                    <ul class="bloque-autor-lista">
-                        <li>Fallo: CSJN, “<a href="https://sj.csjn.gov.ar/homeSJ/suplementos/suplemento/64/documento" target="_blank" rel="noopener">Aquino, Isacio c/ Cargo Servicios Industriales S.A. s/ accidentes ley 9688</a>”, 21/09/2004, Fallos: 327:3753. Secretaría de Jurisprudencia de la CSJN.</li>
-                        <li>Normativa: <a href="https://www.argentina.gob.ar/normativa/nacional/27971/actualizacion" target="_blank" rel="noopener">Ley 24.557</a>; <a href="https://www.argentina.gob.ar/normativa/nacional/ley-26773-203798/actualizacion" target="_blank" rel="noopener">Ley 26.773</a> (arts. 4, 5 y 17); <a href="https://www.argentina.gob.ar/normativa/nacional/ley-27348-272119/actualizacion" target="_blank" rel="noopener">Ley 27.348</a> (arts. 1 y 4); <a href="https://www.argentina.gob.ar/normativa/nacional/ley-27802-423680/texto" target="_blank" rel="noopener">Ley 27.802</a>; <a href="https://www.argentina.gob.ar/normativa/nacional/decreto-549-2025-415990/texto" target="_blank" rel="noopener">Decreto 549/2025</a> (textos actualizados).</li>
-                        <li><strong>Fecha de verificación jurídica:</strong> 27/11/2026.</li>
-                    </ul>
-                    <p class="mt-15 fs-08 italic txt-gris-medio">Este contenido es informativo y no reemplaza el asesoramiento legal sobre tu caso.</p>
-                </section>
             </section>
         </article>
+
+        <!-- AUTORIA Y FUENTES (E-E-A-T) -->
+        <?php
+            $AutorBlogSlug = 'romina-koniuch';
+            include __DIR__ . '/../componentes/bloque-autor.php';
+        ?>
     </section>
 </main>
 
