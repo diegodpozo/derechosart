@@ -53,6 +53,11 @@ $OFFICES = [
 
 // CONFIGURACION DE PAGINAS - METADATOS
 $SEO_PAGES = [
+    'blog-cuanto-tarda-indemnizacion-accidente-laboral' => [
+        'titulo' => 'Cuánto tarda una indemnización por accidente laboral | Plazos 2026',
+        'descripcion' => 'Cuánto tarda cobrar una indemnización por accidente laboral: plazos de la ART, la Comisión Médica y qué hacer si el trámite se frena.',
+        'keywords' => 'indemnización ART, plazos, Comisión Médica, accidente laboral, alta médica',
+    ],
     'blog-fallo-aquino-demanda-civil-accidente-trabajo' => [
         'titulo' => 'Fallo Aquino: reclamar por accidente laboral | DerechosART',
         'descripcion' => 'Qué resolvió la Corte en Aquino y cómo se relaciona con el régimen actual de ART, la opción civil y el baremo laboral vigente.',
@@ -3924,6 +3929,59 @@ function generateBlogFAQSchemaDespidoSinCausa2026(): string {
                 'acceptedAnswer' => [
                     '@type' => 'Answer',
                     'text' => 'El artículo 256 de la LCT establece como regla general dos años para las acciones relativas a créditos individuales de trabajo. El inicio, la interrupción o suspensión del cómputo pueden depender del reclamo y de actuaciones realizadas, por lo que conviene consultar pronto.'
+                ]
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+}
+
+/**
+ * FUNCTION: generateBlogFAQSchemaCuantoTardaIndemnizacion
+ * FAQ ESPECIFICO DEL POST SOBRE PLAZOS DE INDEMNIZACION POR ACCIDENTE LABORAL.
+ */
+function generateBlogFAQSchemaCuantoTardaIndemnizacion(): string {
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => [
+            [
+                '@type' => 'Question',
+                'name' => '¿Cuánto tarda en general una indemnización por accidente laboral?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'No hay un plazo fijo. Depende de cuánto dure el tratamiento, de cuándo te dan el alta y de si el porcentaje de incapacidad queda firme o se discute. En general puede llevar varios meses.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Cuánto tiene la ART para aceptar o rechazar un accidente laboral?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'La ART tiene 10 días hábiles para aceptar o rechazar el accidente, con una prórroga posible de 10 días más. Si en ese tiempo no te notifica el rechazo, queda obligada a darte todas las prestaciones de la Ley de Riesgos del Trabajo.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Cuánto tarda la Comisión Médica en resolver?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'La ley fija un plazo de 60 días hábiles para que la Comisión Médica resuelva. Puede demorarse si hacen falta estudios complementarios.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Qué pasa si la ART no me llama después del alta?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'No te quedes esperando: los plazos de prescripción corren igual. Podés iniciar el trámite ante la Comisión Médica con patrocinio letrado para que evalúen tus secuelas.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Cuánto tiempo tengo para reclamar a la ART?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'El reclamo prescribe a los 2 años (art. 44, Ley 24.557). Conviene revisar tu fecha exacta con un abogado, porque el momento desde el que se cuenta puede variar según tu caso.'
                 ]
             ]
         ]

@@ -782,6 +782,15 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'cuanto-tarda-indemnizacion-accidente-laboral',
+                'vista' => 'blog-cuanto-tarda-indemnizacion-accidente-laboral',
+                'seo_slug' => 'blog-cuanto-tarda-indemnizacion-accidente-laboral',
+                'categoria' => 'Accidentes laborales',
+                'fecha_publicacion' => '2026-12-07T12:30:00-03:00',
+                'fecha_modificacion' => '2026-12-07T12:30:00-03:00',
+                'autor' => 'romina-koniuch',
+            ],
+            [
                 'slug' => 'fallo-aquino-demanda-civil-accidente-trabajo',
                 'vista' => 'blog-fallo-aquino-demanda-civil-accidente-trabajo',
                 'seo_slug' => 'blog-fallo-aquino-demanda-civil-accidente-trabajo',

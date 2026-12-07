@@ -20,6 +20,25 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - CUANTO TARDA UNA INDEMNIZACION POR ACCIDENTE LABORAL -->
+            <article class="blog-card blog-card-accidentes">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">⏱️</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Accidentes laborales') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/cuanto-tarda-indemnizacion-accidente-laboral">Cuánto tarda una indemnización por accidente laboral: etapas y plazos</a>
+                    </h2>
+                    <p class="blog-card-excerpt">No hay un plazo único, pero cada etapa del trámite con la ART y la Comisión Médica tiene sus propios tiempos. Acá los ordenamos para que sepas en qué punto estás.</p>
+                    <section class="blog-card-meta" aria-label="Datos del artículo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Diciembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 5 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer artículo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - FALLO AQUINO Y ACCIDENTE DE TRABAJO -->
             <article class="blog-card blog-card-accidentes">
                 <figure class="blog-card-img" aria-hidden="true">
