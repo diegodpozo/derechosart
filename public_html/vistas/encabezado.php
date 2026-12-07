@@ -318,10 +318,10 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         </style>
         
     <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/fuentes.min.css?v=3.0" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.20" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.21" media="print" onload="this.media='all'">
     <noscript>
         <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/fuentes.min.css?v=3.0">
-        <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.20">
+        <link rel="stylesheet" href="<?= BASE_URL ?>publico/css/estilos.min.css?v=4.21">
     </noscript>
     <?php endif; ?>
 
@@ -391,6 +391,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
                             <li><a href="<?= BASE_URL ?>calculadora-despidos">Calculadora indemnización</a></li>
                         </ul>
                     </li>
+                    <li><a href="<?= BASE_URL ?>blog">BLOG</a></li>
                     <li><a href="https://www.instagram.com/derechosart" target="_blank" aria-label="Instagram de DerechosART" style="color: var(--icon-color); font-size: 1.3rem; display: flex; align-items: center;"><?= render_icon('instagram', '', '', '#000000') ?></a></li>
                     <li><a href="https://www.youtube.com/@DerechosART" target="_blank" aria-label="YouTube de DerechosART" style="color: var(--icon-color); font-size: 1.3rem; display: flex; align-items: center;"><?= render_icon('youtube', '', '', '#000000') ?></a></li>
                     <li><a href="https://www.tiktok.com/@derechosart" target="_blank" aria-label="TikTok de DerechosART" style="color: var(--icon-color); font-size: 1.3rem; display: flex; align-items: center;"><?= render_icon('tiktok', '', '', '#000000') ?></a></li>
@@ -436,6 +437,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
                 <li><a href="<?= BASE_URL ?>calculadora-despidos">Calculadora indemnización</a></li>
             </ul>
         </li>
+        <li><a href="<?= BASE_URL ?>blog">BLOG</a></li>
         <!-- FILA DE ICONOS SOCIALES + TEMA: gap y padding en 1rem porque con 5
              hijos (4 redes + el toggle) la fila no entraba en 360-390px y el
              toggle se salia del margen (lo recortaba el overflow del menu) -->

@@ -33,7 +33,6 @@
                 <p class="footer-art-titulo">MAPA DEL SITIO</p>
                     <ul class="footer-art-links">
                         <li><a href="<?= BASE_URL ?>accidentes-de-trabajo">Abogados de ART</a></li>
-                        <li><a href="<?= BASE_URL ?>blog">Blog</a></li>
                         <li><a href="<?= BASE_URL ?>calculadora-despidos">Calculadora de despidos</a></li>
                         <li><a href="<?= BASE_URL ?>calculadora-accidentes">Calculadora por accidentes</a></li>
                         <li><a href="<?= BASE_URL ?>comisiones-medicas">Comisiones Médicas SRT</a></li>
