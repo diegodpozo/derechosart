@@ -172,6 +172,10 @@ ul { list-style: none; }
     gap: 1.25rem;
 }
 
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
 .tag-amarillo {
     background: var(--amarillo);
     padding: 0.625rem 1.875rem;
