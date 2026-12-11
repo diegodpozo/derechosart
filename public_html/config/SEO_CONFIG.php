@@ -58,6 +58,11 @@ $SEO_PAGES = [
         'descripcion' => 'Cuánto tarda cobrar una indemnización por accidente laboral: plazos de la ART, la Comisión Médica y qué hacer si el trámite se frena.',
         'keywords' => 'indemnización ART, plazos, Comisión Médica, accidente laboral, alta médica',
     ],
+    'blog-ingreso-base-art-que-sueldo-toma-indemnizacion' => [
+        'titulo' => 'Ingreso base: qué sueldo toma la ART para tu indemnización',
+        'descripcion' => 'Qué es el ingreso base, qué salarios cuentan y cómo se actualiza con el RIPTE. Cómo revisar si la ART tomó bien tu sueldo.',
+        'keywords' => 'ingreso base, RIPTE, indemnización ART, sueldo, cálculo de indemnización, salario promedio, recibo de sueldo',
+    ],
     'blog-fallo-aquino-demanda-civil-accidente-trabajo' => [
         'titulo' => 'Fallo Aquino: reclamar por accidente laboral | DerechosART',
         'descripcion' => 'Qué resolvió la Corte en Aquino y cómo se relaciona con el régimen actual de ART, la opción civil y el baremo laboral vigente.',
@@ -3982,6 +3987,60 @@ function generateBlogFAQSchemaCuantoTardaIndemnizacion(): string {
                 'acceptedAnswer' => [
                     '@type' => 'Answer',
                     'text' => 'El reclamo prescribe a los 2 años (art. 44, Ley 24.557). Conviene revisar tu fecha exacta con un abogado, porque el momento desde el que se cuenta puede variar según tu caso.'
+                ]
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+}
+
+/**
+ * FUNCTION: generateBlogFAQSchemaIngresoBase
+ * FAQ SPECIFICO DEL POST "INGRESO BASE: QUE SUELDO TOMA LA ART".
+ * COINCIDE EXACTAMENTE CON EL FAQ VISIBLE DEL POST.
+ */
+function generateBlogFAQSchemaIngresoBase(): string {
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => [
+            [
+                '@type' => 'Question',
+                'name' => '¿El aguinaldo, las horas extra y los bonos cuentan para el ingreso base?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Los conceptos remunerativos que cobrabas habitualmente deben quedar reflejados en el promedio; no todos los rubros no remunerativos entran. Si la ART tomó solo el sueldo básico y vos cobrabas horas extra, adicionales o bonos de forma habitual, revisalo con un abogado: una diferencia en el promedio se multiplica en todo el cálculo.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Qué pasa si cobraba una parte del sueldo en negro?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'El ingreso base debería reflejar tu salario real, no solo la parte registrada. Si cobrabas una porción sin registrar, esa diferencia se puede discutir con pruebas: recibos, transferencias, mensajes o testigos. Es un punto para trabajar con un abogado antes de aceptar la liquidación de la ART.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿El ingreso base se toma sobre el sueldo bruto o sobre lo que cobro en mano?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Se toma sobre la remuneración, no sobre el neto que te queda después de los descuentos. Por eso no sirve comparar con lo que efectivamente cobrabas en mano: hay que mirar los conceptos brutos de los recibos de sueldo.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Desde qué momento y hasta cuándo se actualiza el ingreso base por RIPTE?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Se actualiza por la variación del RIPTE desde la primera manifestación invalidante hasta la liquidación. Por eso, si la ART demora en pagar, el ingreso base se sigue actualizando; y si además hay mora, corresponden intereses (art. 770 del Código Civil y Comercial).'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Puedo reclamar si ya me pagaron con un ingreso base menor?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Sí, si la diferencia se puede probar. Cobrar no siempre cierra el reclamo, pero si firmaste un finiquito o un acuerdo hay que revisar qué aceptaste. Lo mejor es consultar cuanto antes con los recibos y la liquidación en mano.'
                 ]
             ]
         ]

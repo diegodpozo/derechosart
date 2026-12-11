@@ -791,6 +791,15 @@ class PaginasControlador {
                 'autor' => 'romina-koniuch',
             ],
             [
+                'slug' => 'ingreso-base-art-que-sueldo-toma-indemnizacion',
+                'vista' => 'blog-ingreso-base-art-que-sueldo-toma-indemnizacion',
+                'seo_slug' => 'blog-ingreso-base-art-que-sueldo-toma-indemnizacion',
+                'categoria' => 'Accidentes laborales',
+                'fecha_publicacion' => '2026-12-03T09:00:00-03:00',
+                'fecha_modificacion' => '2026-12-03T09:00:00-03:00',
+                'autor' => 'romina-koniuch',
+            ],
+            [
                 'slug' => 'fallo-aquino-demanda-civil-accidente-trabajo',
                 'vista' => 'blog-fallo-aquino-demanda-civil-accidente-trabajo',
                 'seo_slug' => 'blog-fallo-aquino-demanda-civil-accidente-trabajo',

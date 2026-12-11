@@ -288,6 +288,8 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaInItinere(); ?></script>
         <?php elseif(strpos($ruta_blog, 'tendinitis-de-hombro') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaTendinitisHombro(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'ingreso-base-art-que-sueldo-toma-indemnizacion') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaIngresoBase(); ?></script>
         <?php elseif(strpos($ruta_blog, 'amputacion-dedo') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaAmputacionDedo(); ?></script>
         <?php elseif(strpos($ruta_blog, 'enfermedad-profesional-como-se-reconoce-si-art-dice-que-no-figura-en-el-listado') !== false): ?>

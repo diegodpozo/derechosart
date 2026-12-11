@@ -39,6 +39,25 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
                 </section>
             </article>
 
+            <!-- ARTICULO - INGRESO BASE, QUE SUELDO TOMA LA ART -->
+            <article class="blog-card blog-card-accidentes">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">🧾</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Accidentes laborales') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/ingreso-base-art-que-sueldo-toma-indemnizacion">Ingreso base: qué sueldo toma la ART para calcular tu indemnización</a>
+                    </h2>
+                    <p class="blog-card-excerpt">El ingreso base es el sueldo que la ART toma como punto de partida. Cómo se define, qué salarios cuentan, cómo se actualiza por RIPTE y cómo revisar si tomaron bien tu sueldo.</p>
+                    <section class="blog-card-meta" aria-label="Datos del artículo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Diciembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 6 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer artículo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - FALLO AQUINO Y ACCIDENTE DE TRABAJO -->
             <article class="blog-card blog-card-accidentes">
                 <figure class="blog-card-img" aria-hidden="true">
