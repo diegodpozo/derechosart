@@ -53,10 +53,15 @@ $OFFICES = [
 
 // CONFIGURACION DE PAGINAS - METADATOS
 $SEO_PAGES = [
+    'blog-la-art-no-autoriza-tratamiento-ni-estudios-que-hacer' => [
+        'titulo' => 'ART no autoriza tratamiento ni estudios | Qué hacer',
+        'descripcion' => 'Si la ART demora o niega tratamiento, estudios o rehabilitación, reclamá por escrito y ante la SRT. Pasos, derechos y comisión médica.',
+        'keywords' => 'ART no autoriza tratamiento, ART niega estudios, reclamo SRT ART, divergencia prestaciones ART, rehabilitacion ART, Ley 24.557 art 20',
+    ],
     'blog-cuanto-tarda-indemnizacion-accidente-laboral' => [
-        'titulo' => 'Cuánto tarda una indemnización ART | Plazos 2026',
-        'descripcion' => 'Cuánto tarda cobrar una indemnización por accidente laboral: plazos de la ART, la Comisión Médica y qué hacer si el trámite se frena.',
-        'keywords' => 'indemnización ART, plazos, Comisión Médica, accidente laboral, alta médica',
+        'titulo' => 'Cu�nto tarda una indemnizaci�n ART | Plazos 2026',
+        'descripcion' => 'Cu�nto tarda cobrar una indemnizaci�n por accidente laboral: plazos de la ART, la Comisi�n M�dica y qu� hacer si el tr�mite se frena.',
+        'keywords' => 'indemnizaci�n ART, plazos, Comisi�n M�dica, accidente laboral, alta m�dica',
     ],
     'blog-ingreso-base-art-que-sueldo-toma-indemnizacion' => [
         'titulo' => 'Ingreso base: qué sueldo toma la ART para tu indemnización',
@@ -3987,6 +3992,60 @@ function generateBlogFAQSchemaCuantoTardaIndemnizacion(): string {
                 'acceptedAnswer' => [
                     '@type' => 'Answer',
                     'text' => 'El reclamo prescribe a los 2 años (art. 44, Ley 24.557). Conviene revisar tu fecha exacta con un abogado, porque el momento desde el que se cuenta puede variar según tu caso.'
+                ]
+            ]
+        ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+}
+
+/**
+ * FUNCTION: generateBlogFAQSchemaArtNoAutorizaTratamiento
+ * FAQ SPECIFICO DEL POST "LA ART NO ME AUTORIZA EL TRATAMIENTO NI LOS ESTUDIOS".
+ * COINCIDE EXACTAMENTE CON EL FAQ VISIBLE DEL POST.
+ */
+function generateBlogFAQSchemaArtNoAutorizaTratamiento(): string {
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => [
+            [
+                '@type' => 'Question',
+                'name' => '¿Qué hago si la ART no me autoriza un estudio que me indicó el médico?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Pedilo por escrito indicando qué estudio es y quién lo indicó, guardá la respuesta y, si no lo autorizan o no contestan, presentá el reclamo ante la SRT. La ART tiene la obligación legal de darte la asistencia médica y los estudios que tu lesión requiere (art. 20, Ley 24.557).'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿La ART puede dejar de pagarme porque falté a un turno?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'No por decisión propia. La ley prevé que la ART puede suspender las prestaciones en dinero solo si la Comisión Médica determina que te negaste de forma injustificada a recibir las prestaciones médicas. Igual, conviene no faltar y avisar por escrito cualquier imposibilidad.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Dónde reclamo si la ART no me responde?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Ante la SRT, por teléfono al 0800-666-6778 o desde su sitio web. También podés mandar un telegrama laboral gratuito a la ART para dejar constancia.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Puedo cambiar de tratamiento si no estoy conforme?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Si no estás de acuerdo con el contenido o el alcance del tratamiento, existe el trámite de divergencia en las prestaciones en especie ante la Comisión Médica, que se inicia de manera personal y presencial y con patrocinio letrado obligatorio (art. 1, Ley 27.348).'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Necesito abogado para reclamar el tratamiento?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Para el reclamo ante la SRT no siempre, pero para los trámites ante la Comisión Médica el patrocinio letrado es obligatorio (art. 1, Ley 27.348). En DerechosART solo cobramos si vos cobrás.'
                 ]
             ]
         ]

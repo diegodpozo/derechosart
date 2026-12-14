@@ -788,6 +788,15 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'la-art-no-autoriza-tratamiento-ni-estudios-que-hacer',
+                'vista' => 'blog-art-no-autoriza-tratamiento-ni-estudios-que-hacer',
+                'seo_slug' => 'blog-la-art-no-autoriza-tratamiento-ni-estudios-que-hacer',
+                'categoria' => 'Accidentes laborales',
+                'fecha_publicacion' => '2026-12-14T10:00:00-03:00',
+                'fecha_modificacion' => '2026-12-14T10:00:00-03:00',
+                'autor' => 'romina-koniuch',
+            ],
+            [
                 'slug' => 'cuanto-tarda-indemnizacion-accidente-laboral',
                 'vista' => 'blog-cuanto-tarda-indemnizacion-accidente-laboral',
                 'seo_slug' => 'blog-cuanto-tarda-indemnizacion-accidente-laboral',
