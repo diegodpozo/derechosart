@@ -24,7 +24,7 @@
 <?php else: ?>
 <header class="articulo-header">
     <nav class="breadcrumb-blog mb-20">
-        <a href="<?= BASE_URL ?>inicio">Blog</a> &gt; <a href="<?= BASE_URL ?>accidentes-de-trabajo">Accidentes Laborales</a> &gt; <span class="txt-amarillo">Guía 2026</span>
+        <a href="<?= BASE_URL ?>blog">Blog</a> &gt; <a href="<?= BASE_URL ?>accidentes-de-trabajo">Accidentes Laborales</a> &gt; <span class="txt-amarillo">Guía 2026</span>
     </nav>
 
     <span class="tag-categoria bg-amarillo mb-15">ACCIDENTES LABORALES</span>

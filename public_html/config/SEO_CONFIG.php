@@ -54,7 +54,7 @@ $OFFICES = [
 // CONFIGURACION DE PAGINAS - METADATOS
 $SEO_PAGES = [
     'blog-cuanto-tarda-indemnizacion-accidente-laboral' => [
-        'titulo' => 'Cuánto tarda una indemnización por accidente laboral | Plazos 2026',
+        'titulo' => 'Cuánto tarda una indemnización ART | Plazos 2026',
         'descripcion' => 'Cuánto tarda cobrar una indemnización por accidente laboral: plazos de la ART, la Comisión Médica y qué hacer si el trámite se frena.',
         'keywords' => 'indemnización ART, plazos, Comisión Médica, accidente laboral, alta médica',
     ],
@@ -79,8 +79,8 @@ $SEO_PAGES = [
         'keywords' => 'mitos ART, mitos accidente laboral, ART rechaza accidente, alta ART, in itinere ART, trabajo en negro ART, prescripcion ART',
     ],
     'blog-despido-sin-causa-indemnizacion-2026-reforma-laboral' => [
-        'titulo' => 'Despido sin causa 2026: qué te corresponde cobrar | DerechosART',
-        'descripcion' => 'Te despidieron sin causa: qué rubros revisar, cómo funciona la indemnización por antigüedad según la Ley 27.802 y qué pasos considerar al recibir la notificación.',
+        'titulo' => 'Despido sin causa 2026: qué cobrar | DerechosART',
+        'descripcion' => 'Te despidieron sin causa: qué rubros revisar, cómo funciona la indemnización por antigüedad según la Ley 27.802 y qué pasos seguir.',
         'keywords' => 'indemnización por despido 2026, despido sin causa, qué cobro si me despiden, reforma laboral indemnización, Ley 27.802 despido'
     ],
     'blog-apelar-dictamen-comision-medica' => [
@@ -115,7 +115,7 @@ $SEO_PAGES = [
     ],
     'quienes-somos' => [
         'titulo' => 'Nuestro Equipo | Abogadas Especialistas en Reclamos de ART',
-        'descripcion' => 'Conocé a las expertas de DerechosART. Más de 8 años defendiendo trabajadores en reclamos ante la SRT y juicios contra las ART. Transparencia y resultados.',
+        'descripcion' => 'Conocé al equipo de DerechosART. Más de 8 años defendiendo trabajadores en reclamos ante la SRT y juicios contra las ART.',
         'keywords' => 'abogadas especialistas ART, equipo jurídico laboral, expertos en reclamos SRT'
     ],
     'accidentes-de-trabajo' => [
@@ -145,7 +145,7 @@ $SEO_PAGES = [
     ],
     'comisiones-medicas' => [
         'titulo' => 'Comisiones Médicas SRT: Sedes y Direcciones 2026',
-        'descripcion' => 'Consultá direcciones actualizadas, horarios y ubicación en Maps de las Comisiones Médicas SRT: Moreno 401 (CABA), GBA, La Plata, Rosario, Neuquén y más.',
+        'descripcion' => 'Direcciones, horarios y ubicación en Maps de las Comisiones Médicas SRT: Moreno 401 (CABA), GBA, La Plata, Rosario, Neuquén y más. Asesoría.',
         'keywords' => 'comisiones médicas, SRT, moreno 401 caba, comision medica lomas de zamora, comision medica quilmes, comision medica pilar, sedes comisiones medicas, que comision medica me corresponde'
     ],
     'abogados-art-rosario' => [
@@ -174,7 +174,7 @@ $SEO_PAGES = [
         'keywords' => 'abogados art mendoza, abogados laboralistas mendoza, accidente de trabajo mendoza, indemnización art mendoza'
     ],
     'que-hacer' => [
-        'titulo' => 'Qué hacer ante un Accidente Laboral o de Trabajo | Guía para cobrar la ART',
+        'titulo' => 'Qué hacer ante un Accidente Laboral | Guía ART',
         'descripcion' => '¿Qué hacer ante un accidente laboral? Guía paso a paso: denuncia a la ART, alta médica e indemnización. Evitá errores que perjudiquen tu reclamo.',
         'keywords' => 'que hacer ante un accidente laboral, que hacer ante accidente laboral, que hacer accidente laboral, que hago con un accidente laboral, que hago si sufro un accidente laboral, accidente laboral que hacer, que hacer ante un accidente de trabajo, que hacer accidente trabajo, denuncia ART, procedimiento accidente laboral, pasos accidente laboral'
     ],
@@ -189,7 +189,7 @@ $SEO_PAGES = [
         'keywords' => 'baremo 2026, nuevo baremo art, decreto 549/2025, tabla incapacidad, porcentaje incapacidad laboral, cómo saber mi porcentaje de incapacidad, baremo srt 2026, incapacidad laboral, tabla lesiones art, calculo incapacidad art, indemnización por incapacidad'
     ],
     'faq' => [
-        'titulo' => 'Dudas Frecuentes sobre ART | Información Legal para el Trabajador',
+        'titulo' => 'Dudas Frecuentes sobre ART | DerechosART',
         'descripcion' => 'Respondemos tus preguntas sobre accidentes, enfermedades, plazos y pagos de la ART. Información clara y profesional para trabajadores argentinos.',
         'keywords' => 'preguntas frecuentes ART, dudas indemnización, consultas accidente trabajo'
     ],
@@ -199,8 +199,8 @@ $SEO_PAGES = [
         'keywords' => 'formularios SRT, formularios srt 2026 editables, carta poder srt, designacion patrocinio srt, revoca patrocinio srt, opcion de jurisdiccion srt'
     ],
     'tramites-srt' => [
-        'titulo' => 'Trámites SRT | Guía Completa para Reclamar ante Comisiones Médicas',
-        'descripcion' => 'Conocé todos los trámites que podés iniciar ante las Comisiones Médicas de la SRT: rechazo del siniestro, divergencia en la incapacidad, determinación y más.',
+        'titulo' => 'Trámites SRT | Guía para Reclamar en Comisiones Médicas',
+        'descripcion' => 'Conocé los trámites que podés iniciar ante las Comisiones Médicas SRT: rechazo del siniestro, divergencia, determinación y más.',
         'keywords' => 'trámites SRT, reclamos ART, comisiones médicas, iniciar trámite SRT, que trámite hacer en la SRT'
     ],
     'buscador-comisiones' => [
@@ -214,7 +214,7 @@ $SEO_PAGES = [
         'keywords' => 'contacto abogados ART, consulta gratuita, contactar estudio jurídico'
     ],
     'zonas-atencion' => [
-        'titulo' => 'Abogados ART cerca tuyo | Cobertura en CABA, GBA y Provincias',
+        'titulo' => 'Abogados ART en CABA, GBA y Provincias | DerechosART',
         'descripcion' => 'Brindamos asesoramiento en Buenos Aires, Rosario, Neuquén, Córdoba, Mendoza y Salta. Encontrá nuestra oficina de DerechosART más cercana.',
         'keywords' => 'zonas atención, cobertura servicios, abogados por provincia'
     ],
@@ -260,11 +260,11 @@ $SEO_PAGES = [
     ],
     'blog-art-rechazo' => [
         'titulo' => 'La ART rechazó mi accidente laboral: qué hacer | DerechosART',
-        'descripcion' => 'Si la ART rechazó tu accidente laboral, el caso no está perdido. Conocé los pasos para impugnar el rechazo, los plazos que tenés y cómo reclamar tu indemnización.',
+        'descripcion' => 'Si la ART rechazó tu accidente laboral, el caso no está perdido. Conocé los pasos para impugnar el rechazo, plazos y cómo reclamar tu indemnización.',
         'keywords' => 'ART rechazó accidente laboral, rechazo ART qué hacer, impugnar rechazo ART, accidente de trabajo rechazado, Comisión Médica rechazo, reclamo ART Argentina 2026'
     ],
     'blog-examen-comision-medica' => [
-        'titulo' => 'Examen en Comisión Médica: Qué Preguntan y Cómo Prepararte',
+        'titulo' => 'Examen en Comisión Médica: Qué Preguntan y Guía',
         'descripcion' => '¿Tenés turno en la Comisión Médica? Qué preguntas te hace el dictaminador, cómo es la revisión física, papeles obligatorios y cómo defender tu porcentaje.',
         'keywords' => 'examen comision medica, que te preguntan en la comision medica, audiencia medica srt, prepararse comision medica, comision medica srt, examen fisico comision medica, dictamen medico srt'
     ],
@@ -275,7 +275,7 @@ $SEO_PAGES = [
     ],
     'blog-baremo-2026' => [
         'titulo' => 'Baremo Laboral 2026: porcentajes del Decreto 549/2025',
-        'descripcion' => 'El Baremo Laboral 2026 (Decreto 549/2025) cambió cómo se mide tu incapacidad. Te explicamos con los porcentajes reales de la norma cómo se calcula tu indemnización.',
+        'descripcion' => 'El Baremo Laboral 2026 (Decreto 549/2025) cambió cómo se mide tu incapacidad. Conocé con porcentajes reales cómo se calcula tu indemnización.',
         'keywords' => 'baremo laboral 2026, decreto 549/2025, tabla de incapacidades, porcentaje incapacidad ART, baremo accidente de trabajo, calculo indemnizacion ART'
     ],
     'blog-amputacion-dedo' => [
@@ -304,13 +304,13 @@ $SEO_PAGES = [
         'keywords' => 'enfermedad profesional ART, no figura en el listado, nexo causal, rechazo enfermedad profesional, nexo laboral, decreto 658 96'
     ],
     'blog-que-cubre-la-art' => [
-        'titulo' => '¿Qué cubre la ART y qué no? | Indemnizaciones y Prestaciones 2026',
-        'descripcion' => 'Todo lo que la ART está obligada a cubrir por ley (atención médica, rehabilitación, prótesis, medicamentos e indemnización) y lo que NO cubre. Guía 2026 con plazos.',
+        'titulo' => '¿Qué cubre la ART y qué no? | Prestaciones 2026',
+        'descripcion' => 'Lo que la ART debe cubrir por ley (atención médica, rehabilitación, prótesis, remedios e indemnización) y lo que NO cubre. Guía 2026 con plazos.',
         'keywords' => 'que cubre la art, que no cubre la art, art cobertura, prestaciones art, indemnizacion art, accidente in itinere cubierto, ley 24557, prestaciones en especie art, rechazo cobertura art'
     ],
     'blog-despidos-en-negro' => [
-        'titulo' => 'Despido en Negro: qué Indemnización te Corresponde | Guía 2026',
-        'descripcion' => 'Te despidieron trabajando en negro o sin registración: qué rubros podés reclamar, cómo se calculan las indemnizaciones sobre tu salario real y el telegrama laboral gratuito paso a paso.',
+        'titulo' => 'Despido en Negro: qué Indemnización Cobrás | 2026',
+        'descripcion' => 'Te despidieron trabajando en negro: qué rubros podés reclamar, cálculo sobre tu salario real y telegrama laboral gratuito paso a paso.',
         'keywords' => 'despido en negro, trabajo en negro despido, indemnizacion despido no registrado, liquidacion despido en negro, reclamar despido trabajo no registrado, trabajador en negro despido, antiguedad sin registracion, telegrama laboral gratuito, despido discriminatorio, ley 20744'
     ],
     'blog-incapacidad-laboral-temporaria-ilt' => [
@@ -329,28 +329,28 @@ $SEO_PAGES = [
         'keywords' => 'despido con licencia por accidente, despido por accidente de trabajo, me despidieron estando de baja, despedido con licencia medica, indemnizacion despido accidente de trabajo, despido discriminatorio por accidente, art 213 lct, art 245 bis lct, ley 27.742, licencia por accidente de trabajo, reclamo despido accidente'
     ],
     'blog-pisos-minimos-indemnizacion-2026' => [
-        'titulo' => 'Nuevos Pisos Mínimos en Indemnización por Accidentes | Cuánto Te Corresponde Cobrar en 2026',
-        'descripcion' => 'Pisos mínimos vigentes (Res. SRT 39/2026) para la indemnización por accidente de trabajo: cuánto te corresponde cobrar según tu porcentaje de incapacidad, la fórmula oficial y ejemplos reales de cálculo en 2026.',
+        'titulo' => 'Pisos Mínimos Indemnización ART 2026 | Cuánto Cobrar',
+        'descripcion' => 'Pisos mínimos vigentes (Res. SRT 39/2026) por accidente de trabajo: montos según porcentaje de incapacidad, fórmula oficial y ejemplos en 2026.',
         'keywords' => 'pisos minimos indemnizacion accidentes 2026, cuanto me corresponde cobrar por accidente de trabajo, cuanto cobrar por accidente laboral, indemnizacion accidente de trabajo, resolucion SRT 39/2026, indemnizacion art 2026, piso minimo art 14.2, compensacion adicional art 11.4, calculadora indemnizacion accidente, nuevos pisos minimos accidente'
     ],
     'blog-cuanto-paga-art-lumbalgia' => [
-        'titulo' => 'Cuánto paga la ART por lumbalgia | Porcentajes y valores 2026 | DerechosART',
-        'descripcion' => 'La ART paga la lumbalgia por sobreesfuerzo laboral según el porcentaje de incapacidad del baremo vigente: con la Res. SRT 39/2026, cada punto son $114.354.110. Calculá cuánto te corresponde en 2026.',
+        'titulo' => 'Cuánto paga la ART por lumbalgia | Valores 2026',
+        'descripcion' => 'La ART paga la lumbalgia laboral según incapacidad del baremo: con Res. SRT 39/2026 cada punto parte de $1.143.541. Calculá tu indemnización 2026.',
         'keywords' => 'cuanto paga la art por lumbalgia, lumbalgia laboral art indemnizacion, dolor lumbar accidente laboral, lumbalgia por sobreesfuerzo, esguince lumbar art, porcentaje incapacidad lumbalgia, resolución srt 39/2026 lumbalgia'
     ],
     'blog-cuanto-paga-art-meniscos' => [
-        'titulo' => 'Cuánto paga la ART por lesión de menisco | Porcentajes y valores 2026',
-        'descripcion' => 'Lesión de menisco por accidente laboral: la meniscectomía vale 4% y el menisco sin operar con secuelas 8% en el Baremo 2026. Conocé cuánto cobrás con los pisos de la Res. SRT 39/2026.',
+        'titulo' => 'Cuánto paga la ART por menisco | Valores 2026',
+        'descripcion' => 'Lesión de menisco laboral: meniscectomía 4% y sin operar con secuelas 8% en el Baremo 2026. Conocé los pisos de la Res. SRT 39/2026.',
         'keywords' => 'cuanto paga la art por meniscos, lesion de menisco art, meniscectomia indemnizacion, menisco roto accidente laboral, porcentaje incapacidad menisco, menisco sin operar art, baremo 549/2025 rodilla menisco'
     ],
     'blog-cuanto-paga-art-hernia-de-disco' => [
-        'titulo' => 'Cuánto paga la ART por hernia de disco | Porcentajes y valores 2026',
-        'descripcion' => 'La hernia de disco operada vale 5% en el Baremo 2026. Con el piso de la Res. SRT 39/2026 son $5.717.705 (más el 20% si fue en el trabajo). Calculá tu caso de enfermedad profesional.',
+        'titulo' => 'Cuánto paga la ART por hernia de disco | Valores 2026',
+        'descripcion' => 'La hernia de disco operada vale 5% en el Baremo 2026: piso mínimo de $5.717.705 (Res. SRT 39/2026) más 20% adicional si ocurrió en el trabajo.',
         'keywords' => 'cuanto paga la art por hernia de disco, hernia de disco laboral indemnizacion, hernia discal art, hernia de columna accidente laboral, porcentaje incapacidad hernia de disco, hernia operada 5 por ciento art, enfermedad profesional decreto 49/2014'
     ],
     'blog-cuanto-paga-art-tunel-carpiano' => [
-        'titulo' => 'Cuánto paga la ART por síndrome del túnel carpiano | Valores 2026',
-        'descripcion' => 'El túnel carpiano no tiene porcentaje fijo: se mide por el compromiso del nervio mediano, habitualmente entre 2% y 10%. Conocé cuánto cobrás con los pisos de la Res. SRT 39/2026.',
+        'titulo' => 'Cuánto paga la ART por túnel carpiano | 2026',
+        'descripcion' => 'El túnel carpiano laboral se mide por compromiso del nervio mediano (2% a 10%). Conocé cuánto cobrás con los pisos de la Res. SRT 39/2026.',
         'keywords' => 'cuanto paga la art por tunel carpiano, sindrome tunel carpiano laboral, tunel carpiano art indemnizacion, enfermedad profesional mano muneca, porcentaje incapacidad tunel carpiano, nervio mediano art, reclamo art tunel carpiano'
     ],
     'blog-cuanto-paga-art-fractura-clavicula' => [
@@ -364,12 +364,12 @@ $SEO_PAGES = [
         'keywords' => 'cuanto paga la art por tendinitis de hombro, tendinitis hombro laboral, manguito rotador art indemnizacion, limitacion funcional hombro, enfermedad profesional hombro, porcentaje incapacidad hombro, reclamo art hombro'
     ],
     'rechazo-del-siniestro' => [
-        'titulo' => 'Rechazo del Siniestro ART | Qué Hacer Cuando la ART No Reconoce tu Accidente',
+        'titulo' => 'Rechazo del Siniestro ART | Qué Hacer Ante la SRT',
         'descripcion' => 'Si la ART no reconoce tu accidente laboral o enfermedad, te explicamos cómo reclamar ante la Comisión Médica. Asesoramiento legal sin cargo.',
         'keywords' => 'rechazo siniestro ART, ART no reconoce accidente, impugnar rechazo ART'
     ],
     'rechazo-de-enfermedad-no-listada' => [
-        'titulo' => 'Rechazo de Enfermedad No Listada | Reclamá ante la Comisión Médica',
+        'titulo' => 'Enfermedad No Listada ART | Reclamo en Comisión Médica',
         'descripcion' => 'Enfermedades no incluidas en el Decreto 658/96 pero causadas por el trabajo: cómo reclamar tu indemnización con abogados especialistas.',
         'keywords' => 'enfermedad no listada, decreto 658/96, enfermedad profesional no listada, reclamo ART'
     ],
@@ -379,7 +379,7 @@ $SEO_PAGES = [
         'keywords' => 'divergencia alta médica, impugnar alta ART, alta médica disconforme, reclamo ART'
     ],
     'divergencia-en-las-prestaciones' => [
-        'titulo' => 'Divergencia en las Prestaciones | Cuando la ART No Te Brinda Tratamiento',
+        'titulo' => 'Divergencia en las Prestaciones ART | DerechosART',
         'descripcion' => 'Si la ART no te brinda el tratamiento médico adecuado, iniciá una divergencia en las prestaciones. Asesoramiento legal gratuito.',
         'keywords' => 'divergencia prestaciones ART, ART no brinda tratamiento, negación tratamiento ART'
     ],
@@ -399,22 +399,22 @@ $SEO_PAGES = [
         'keywords' => 'determinación incapacidad, grado incapacidad SRT, incapacidad permanente ART'
     ],
     'valoracion-de-dano' => [
-        'titulo' => 'Valoración de Daño | Homologación Previa al Cobro de Indemnización',
+        'titulo' => 'Valoración de Daño ART | Homologación para Cobrar',
         'descripcion' => 'Homologación previa al cobro de la indemnización ante la Comisión Médica. Gestionamos todo el trámite por vos.',
         'keywords' => 'valoración daño ART, homologación indemnización, cobro indemnización ART'
     ],
     'fallecimiento-del-trabajador' => [
-        'titulo' => 'Fallecimiento del Trabajador | Indemnización para Derechohabientes',
+        'titulo' => 'Fallecimiento Laboral | Indemnización Derechohabientes',
         'descripcion' => 'Si un trabajador falleció por un accidente laboral o enfermedad profesional, los derechohabientes tienen derecho a cobrar la indemnización.',
         'keywords' => 'fallecimiento trabajador ART, indemnización derechohabientes, muerte accidente laboral'
     ],
     'baremo-fracturas-vertebrales' => [
-        'titulo' => 'Fracturas Vertebrales: porcentajes de incapacidad | DerechosART',
-        'descripcion' => 'Conocé los porcentajes de incapacidad por fracturas vertebrales según el Baremo Laboral 2026. Compresión, estallido, luxación y más. Consulta gratuita.',
+        'titulo' => 'Fracturas Vertebrales: incapacidad | DerechosART',
+        'descripcion' => 'Conocé los porcentajes de incapacidad por fracturas vertebrales según el Baremo Laboral 2026. Compresión, estallido, luxación y más.',
         'keywords' => 'fractura vertebral incapacidad, baremo 2026 columna, compresion vertebral porcentaje, estallido vertebral, luxacion vertebral, columna lumbar accidente trabajo'
     ],
     'baremo-lesion-hombro' => [
-        'titulo' => 'Lesiones de Hombro: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Lesiones de Hombro: incapacidad | DerechosART',
         'descripcion' => 'Fracturas, prótesis, luxaciones y lesiones del manguito rotador del hombro. Todos los porcentajes del Baremo 2026. Consulta gratuita.',
         'keywords' => 'lesion hombro incapacidad, baremo 2026 hombro, manguito rotador porcentaje, protesis hombro, luxacion hombro, fractura humero'
     ],
@@ -424,7 +424,7 @@ $SEO_PAGES = [
         'keywords' => 'lesion rodilla incapacidad, baremo 2026 rodilla, protesis rodilla porcentaje, ligamento cruzado, menisco, fractura rotula'
     ],
     'baremo-lesion-mano-dedo' => [
-        'titulo' => 'Lesiones de Mano y Dedos: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Lesiones de Mano y Dedos: incapacidad | DerechosART',
         'descripcion' => 'Fracturas, amputaciones, síndrome del túnel carpiano y lesiones de la mano. Porcentajes del Baremo 2026. Consulta gratuita.',
         'keywords' => 'lesion mano incapacidad, baremo 2026 mano, tunel carpiano, fractura mano, amputacion dedo, incapacidad mano'
     ],
@@ -434,7 +434,7 @@ $SEO_PAGES = [
         'keywords' => 'fractura femur incapacidad, baremo 2026 femur, cuello femoral, diafisis femoral, pseudoartrosis femur'
     ],
     'baremo-lesion-tibia-perone' => [
-        'titulo' => 'Fractura de Tibia y Peroné: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Fractura de Tibia y Peroné: incapacidad | DerechosART',
         'descripcion' => 'Fracturas de tibia y peroné: porcentajes del Baremo 2026. Sin secuelas, con secuelas y pseudoartrosis. Consulta gratuita.',
         'keywords' => 'fractura tibia perone incapacidad, baremo 2026 tibia, fractura pierna porcentaje, pseudoartrosis tibia'
     ],
@@ -444,12 +444,12 @@ $SEO_PAGES = [
         'keywords' => 'lesion tobillo incapacidad, baremo 2026 tobillo, fractura tobillo, esguince tobillo, malaleo, astragalo'
     ],
     'baremo-amputaciones-miembro-superior' => [
-        'titulo' => 'Amputaciones del Miembro Superior: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Amputaciones Miembro Superior: incapacidad | DerechosART',
         'descripcion' => 'Amputaciones del brazo, antebrazo y mano. Porcentajes de incapacidad del Baremo 2026. Consulta gratuita.',
         'keywords' => 'amputacion brazo incapacidad, baremo 2026 amputacion, amputacion mano, amputacion dedo, miembro superior'
     ],
     'baremo-lesion-brazo-radio-cubito' => [
-        'titulo' => 'Fracturas de Brazo (Radio y Cúbito): porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Fractura Radio y Cúbito: incapacidad | DerechosART',
         'descripcion' => 'Fracturas de radio y cúbito en el brazo. Porcentajes de incapacidad del Baremo 2026. Consulta gratuita.',
         'keywords' => 'fractura radio cubito, baremo 2026 brazo, fractura antebrazo, radio cubito incapacidad'
     ],
@@ -459,12 +459,12 @@ $SEO_PAGES = [
         'keywords' => 'fractura cadera incapacidad, baremo 2026 cadera, cuello femoral, pertrocanterea, protesis cadera'
     ],
     'baremo-lesion-dedos-pie' => [
-        'titulo' => 'Lesiones de Dedos del Pie: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Lesiones de Dedos del Pie: incapacidad | DerechosART',
         'descripcion' => 'Fracturas y amputaciones de dedos del pie. Porcentajes de incapacidad del Baremo 2026. Consulta gratuita.',
         'keywords' => 'lesion dedos pie incapacidad, baremo 2026 dedos pie, fractura dedo pie, amputacion dedo pie'
     ],
     'baremo-cicatrices-rostro' => [
-        'titulo' => 'Cicatrices en Rostro y Cuero Cabelludo: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Cicatrices en Rostro: incapacidad | DerechosART',
         'descripcion' => 'Cicatrices en el rostro y cuero cabelludo: porcentajes de incapacidad según el Baremo 2026. Consulta gratuita.',
         'keywords' => 'cicatriz rostro incapacidad, baremo 2026 cicatrices, scalp, cicatriz cuero cabelludo, cicatriz fea'
     ],
@@ -474,7 +474,7 @@ $SEO_PAGES = [
         'keywords' => 'lesion ocular incapacidad, baremo 2026 ojos, perdida de vision, enucleacion, trauma ocular'
     ],
     'baremo-enfermedades-profesionales' => [
-        'titulo' => 'Enfermedades Profesionales: porcentajes de incapacidad | DerechosART',
+        'titulo' => 'Enfermedades Profesionales: incapacidad | DerechosART',
         'descripcion' => 'Enfermedades profesionales: hernia discal, túnel carpiano, asma ocupacional y más. Porcentajes del Baremo 2026. Consulta gratuita.',
         'keywords' => 'enfermedad profesional incapacidad, baremo 2026 enfermedades, hernia discal, asma ocupacional, enfermedades listadas'
     ],
@@ -489,13 +489,13 @@ $SEO_PAGES = [
         'keywords' => 'pisos minimos indemnizacion, baremo 2026 pisos, minimo indemnizacion ART'
     ],
     'baremo-fallecimiento-trabajador' => [
-        'titulo' => 'Fallecimiento del Trabajador: indemnización para derechohabientes | DerechosART',
+        'titulo' => 'Fallecimiento Laboral: indemnización ART | DerechosART',
         'descripcion' => 'Si un trabajador fallece por accidente laboral, los derechohabientes tienen derecho a cobrar la indemnización. Consulta gratuita.',
         'keywords' => 'fallecimiento trabajador, indemnizacion derechohabientes, muerte accidente laboral, prestaciones fallecimiento'
     ],
     'preguntas-frecuentes' => [
         'titulo' => 'Todas las Preguntas sobre ART y Accidentes | DerechosART',
-        'descripcion' => 'Respondemos tus dudas sobre ART, accidentes laborales, comisiones medicas, indemnizaciones y baremo 2026. Informacion clara para trabajadores argentinos.',
+        'descripcion' => 'Respondemos tus dudas sobre ART, accidentes laborales, comisiones médicas, indemnizaciones y baremo 2026 en Argentina.',
         'keywords' => 'preguntas frecuentes ART, dudas accidente trabajo, consultas ART, indemnizacion ART, baremo 2026 preguntas'
     ],
 ];

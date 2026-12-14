@@ -226,7 +226,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </section>
         </section>
     </section>
-</main>
 
 <!-- SECCION EDUCATIVA: TIPOS DE DESPIDO -->
 <section class="seccion-texto">
@@ -478,6 +477,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         </section>
     </section>
 </section>
+</main>
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {

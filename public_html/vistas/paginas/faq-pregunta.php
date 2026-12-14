@@ -53,7 +53,7 @@ $schemaFAQHojaJSON = json_encode($schemaFAQHoja, JSON_UNESCAPED_SLASHES | JSON_U
         <div class="articulo-header-wrapper">
             <header class="articulo-header">
                 <nav class="breadcrumb-blog mb-20">
-                    <a href="<?= BASE_URL ?>inicio">Inicio</a> &gt;
+                    <a href="<?= BASE_URL ?>">Inicio</a> &gt;
                     <a href="<?= BASE_URL ?>preguntas-frecuentes">Preguntas Frecuentes</a> &gt;
                     <a href="<?= $urlCat ?>"><?= htmlspecialchars($categoriaActual) ?></a> &gt;
                     <span class="txt-amarillo"><?= htmlspecialchars($pregunta['pregunta']) ?></span>

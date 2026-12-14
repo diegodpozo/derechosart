@@ -63,8 +63,7 @@
             grid-template-columns: 1fr;
         }
     }
-</style>
-<main class="fade-in">
+    </style>
     <section class="hero-interna">
         <section class="contenedor">
             <h1>Trámites <span class="subrayado-amarillo"><strong>SRT</strong></span></h1>
@@ -113,6 +112,24 @@
                 </a>
             </section>
             <p class="txt-gris mt-30">👉 <a href="<?= BASE_URL ?>contacto" style="color: var(--amarillo); font-weight: 600;">Consultá con nuestro equipo</a> para saber qué trámite corresponde en tu caso.</p>
+        </section>
+    </section>
+
+    <section class="seccion-texto bg-blanco">
+        <section class="contenedor">
+            <h2 class="titulo-seccion al-izq">Cómo funciona el <span class="subrayado-amarillo">procedimiento en Comisiones Médicas</span></h2>
+            <p class="txt-gris">Ante un accidente de trabajo o enfermedad profesional, las Comisiones Médicas Jurisdiccionales de la Superintendencia de Riesgos del Trabajo (Ley 27.348 y Resolución SRT N° 298/2017) funcionan como instancia administrativa previa en las jurisdicciones adheridas.</p>
+            <section class="grid-info-doble mt-30">
+                <article class="info-bloque">
+                    <h3>Inicio digital o presencial</h3>
+                    <p>La mayoría de los expedientes (rechazo de contingencia, enfermedad no listada, determinación o divergencia en la incapacidad) se inician mediante la plataforma <strong>e-Servicios SRT</strong> con CUIL y Clave Fiscal nivel 3, con <strong>patrocinio letrado obligatorio</strong> desde la primera presentación. En cambio, la divergencia en el alta o en las prestaciones y el reingreso admiten inicio presencial por tutela médica.</p>
+                </article>
+                <article class="info-bloque">
+                    <h3>Prueba desde el inicio (Res. SRT 5/2026)</h3>
+                    <p>Desde febrero de 2026 rigen los formularios de datos mínimos obligatorios (Anexos I a IV) y la concentración probatoria: debés acompañar la historia clínica completa, estudios previos, constancias de la ART y toda la documentación respaldatoria en la primera presentación.</p>
+                </article>
+            </section>
+            <p class="txt-gris mt-20">Si necesitás descargar los formularios editables actualizados o confirmar en qué sede territorial te corresponde presentar el reclamo, podés consultar nuestra guía de <a href="<?= BASE_URL ?>formularios-srt">formularios SRT</a> o el <a href="<?= BASE_URL ?>buscador-comisiones">buscador de comisiones médicas</a>.</p>
         </section>
     </section>
 

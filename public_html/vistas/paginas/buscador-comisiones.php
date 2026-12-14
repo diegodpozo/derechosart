@@ -39,6 +39,23 @@
                 </article>
             </section>
 
+            <h2 class="titulo-seccion al-izq mt-50">Cómo saber qué <span class="subrayado-amarillo">Comisión Médica</span> te corresponde por ley</h2>
+            <p class="txt-gris">Según el <strong>artículo 1 de la Ley 27.348</strong>, podés elegir iniciar tu trámite ante la Comisión Médica Jurisdiccional correspondiente a cualquiera de estos tres domicilios, a tu opción:</p>
+            <section class="grid-info-doble mt-30">
+                <article class="info-bloque">
+                    <h3>Opciones de jurisdicción (art. 1, Ley 27.348)</h3>
+                    <ul class="lista-simple">
+                        <li><?= render_icon('check') ?> <strong>Tu domicilio real:</strong> el domicilio que figura en tu DNI.</li>
+                        <li><?= render_icon('check') ?> <strong>Lugar de prestación de servicios:</strong> donde realizabas efectivamente tus tareas laborales.</li>
+                        <li><?= render_icon('check') ?> <strong>Lugar habitual de reporte:</strong> en su defecto, la sede o domicilio desde donde recibías órdenes o te reportabas.</li>
+                    </ul>
+                </article>
+                <article class="info-bloque">
+                    <h3>Por qué importa elegir bien la sede</h3>
+                    <p>La Comisión Médica donde tramitás el expediente determina también la competencia territorial eventual de la Justicia Laboral en caso de apelación. Desde febrero de 2026 (Res. SRT N° 5/2026), además rige la concentración probatoria desde la primera presentación ante la Comisión Médica Jurisdiccional: conviene reunir previamente tu DNI, la denuncia ante la ART, el alta médica, los estudios por imágenes y la historia clínica completa para evitar demoras o rechazos formales en tu expediente.</p>
+                </article>
+            </section>
+
             <h3 class="mt-40"><strong>TE PUEDE INTERESAR:</strong></h3>
             <p class="txt-gris al-izq" style="line-height:2">
                 <a href="<?= BASE_URL ?>blog/art-rechazo-accidente-laboral" style="color:inherit;text-decoration:none;">🔗 Qué hacer si rechazaron mi trámite</a><br>

@@ -336,12 +336,12 @@ require_once __DIR__ . '/../src/helpers_icons.php';
     <header class="site-header-admin">
         <nav class="main-nav-admin">
             <div class="container-flex-admin">
-                <a href="<?= BASE_URL ?>inicio" class="logo-link-admin">
+                <a href="<?= BASE_URL ?>" class="logo-link-admin">
                     <?= render_img('Logo_blanco_fondotrans.png', 'DERECHOS ART', ['class' => 'logo-img-admin', 'width' => '80', 'loading' => 'eager']) ?>
                 </a>
                 <div class="nav-admin-title">Sistema de Gestión</div>
                 <div class="nav-admin-links">
-                    <a href="<?= BASE_URL ?>inicio" class="btn-volver-sitio"><?= render_icon('arrow-up-right-from-square') ?> Volver al sitio</a>
+                    <a href="<?= BASE_URL ?>" class="btn-volver-sitio"><?= render_icon('arrow-up-right-from-square') ?> Volver al sitio</a>
                 </div>
             </div>
         </nav>
@@ -353,7 +353,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
     <section class="navegacion-principal">
         <section class="contenedor contenedor-header flex-header">
             <figure class="logo">
-                <a href="<?= BASE_URL ?>inicio">
+                <a href="<?= BASE_URL ?>">
                     <?= render_img('Logo_negro-DerechosART.webp', 'DerechosART - Abogados Accidentes de Trabajo y Despidos', [
                         'class' => 'logo-claro',
                         'loading' => 'eager',
@@ -468,7 +468,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         $es_blog_index = ($uri_bread === '/blog');
 ?>
 <nav aria-label="Breadcrumb" style="font-size:0.75rem;color:var(--bc-txt);padding:0.5rem 1.25rem 0;max-width:73.125rem;margin:0 auto;line-height:1.4;">
-    <a href="<?= BASE_URL ?>inicio" style="color:var(--bc-txt);text-decoration:none;">Inicio</a>
+    <a href="<?= BASE_URL ?>" style="color:var(--bc-txt);text-decoration:none;">Inicio</a>
     <span style="margin:0 0.25rem;color:var(--bc-sep);">›</span>
     <?php if (defined('ZONA_NOMBRE_BUSQUEDA')): ?>
         <a href="<?= BASE_URL ?>zonas-atencion" style="color:var(--bc-txt);text-decoration:none;">Zonas de Atención</a>

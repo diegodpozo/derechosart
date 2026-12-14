@@ -646,6 +646,12 @@ class PaginasControlador {
     }
 
     public function PreguntaFaq($catSlug, $preguntaSlug) {
+        // REDIRECCION 301 DESDE SLUG LEGACY -2 TRAS ELIMINAR PREGUNTA HOMONIMA DUPLICADA
+        if ($catSlug === 'art-y-cobertura' && $preguntaSlug === 'la-art-me-puede-rechazar-la-denuncia-del-accidente-2') {
+            header("Location: " . $this->baseUrl . "preguntas-frecuentes/art-y-cobertura/la-art-me-puede-rechazar-la-denuncia-del-accidente", true, 301);
+            exit;
+        }
+
         $rutaData = __DIR__ . '/../../vistas/paginas/preguntas_ia.php';
         if (!file_exists($rutaData)) {
             header("Location: " . $this->baseUrl . "faq");
@@ -1762,39 +1768,39 @@ No dejes pasar el tiempo. Muchos trámites tienen plazos legales, y actuar a tie
             'divergencia-en-las-prestaciones' => [
                 'titulo' => 'Divergencia en las Prestaciones',
                 'descripcion' => 'Se usa cuando la ART aceptó tu accidente pero no te da el tratamiento que necesitás: niega estudios, no autoriza una cirugía, no cubre medicación o rehabilitación.',
-                'hero_texto' => '¿Conocés tus derechos frente a la ART? ⚖️
-Si tuviste un accidente laboral o una enfermedad profesional y la ART no está respondiendo como debería, tenés derechos y herramientas para reclamar.
-Las Comisiones Médicas de la SRT son la vía administrativa para resolver muchas de estas situaciones. En esta guía te explicamos, en un lenguaje simple:
-✅ Qué derechos podés reclamar.
-✅ Qué trámite corresponde según tu caso.
-✅ Quién puede iniciarlo.
-✅ Cuáles son los plazos para no perder derechos.
-✅ Cuándo necesitás un abogado.
-No dejes pasar el tiempo. Muchos trámites tienen plazos legales, y actuar a tiempo puede marcar la diferencia.',
+                'hero_texto' => '¿La ART aceptó tu accidente pero te niega o demora el tratamiento médico? ⚖️
+Cuando la aseguradora ya reconoció el accidente laboral o la enfermedad profesional, pero recorta la kinesiología, no autoriza una resonancia o posterga una cirugía indicada, el camino administrativo es la Divergencia en las Prestaciones.
+En esta guía específica te explicamos:
+✅ Qué prestaciones en especie podés exigir (art. 20, Ley 24.557).
+✅ Cómo presentar el formulario Anexo IV de la Resolución SRT N° 5/2026.
+✅ Qué historia clínica, órdenes médicas y rechazos conviene adjuntar desde el inicio.
+✅ Por qué este trámite difiere del alta médica o del reingreso posterior.
+Mientras estés en tratamiento, no aceptes demoras injustificadas que agraven tu lesión.',
                 'contenido_extra' => '
 <section class="seccion-texto bg-gris">
     <section class="contenedor">
-        <h2 class="titulo-seccion al-izq">¿En qué <span class="subrayado-amarillo">consiste</span>?</h2>
-        <p class="txt-gris">Se usa cuando la ART aceptó tu accidente pero no te da el tratamiento que necesitás: niega estudios, no autoriza una cirugía, no cubre medicación o rehabilitación.</p>
+        <h2 class="titulo-seccion al-izq">Cuándo iniciar una <span class="subrayado-amarillo">divergencia en las prestaciones</span></h2>
+        <p class="txt-gris">Corresponde únicamente mientras tu caso sigue abierto o bajo atención médica y la ART incumple o brinda de manera deficiente las prestaciones en especie obligatorias previstas en el artículo 20 de la Ley 24.557: estudios de alta complejidad (resonancias, tomografías, electromiografías), cirugías traumatológicas, prótesis, órtesis, medicación, rehabilitación o traslados.</p>
+        <p class="txt-gris mt-15">A diferencia de la divergencia en el alta (donde ya cerraron tu atención) o del reingreso (donde la lesión recayó tiempo después), acá discutís la calidad, oportunidad o alcance del tratamiento actual. Con la Resolución SRT N° 5/2026 (vigente desde febrero de 2026), el trámite se canaliza mediante el Anexo IV y requiere acompañar la historia clínica completa, órdenes médicas y constancia del pedido o negativa de la ART desde la primera presentación.</p>
 
         <h3 class="mt-30">Datos clave del trámite</h3>
         <table class="tabla-datos mt-20">
             <tbody>
                 <tr>
-                    <td><strong>¿Quién lo inicia?</strong></td>
-                    <td>El trabajador</td>
+                    <td><strong>¿Cuándo aplica?</strong></td>
+                    <td>Durante el tratamiento activo, si la ART niega o demora estudios, cirugía, remedios, rehabilitación o traslados</td>
                 </tr>
                 <tr>
-                    <td><strong>Plazo para iniciarlo</strong></td>
-                    <td>Sin plazo fijo, mientras persista el conflicto con la prestación</td>
+                    <td><strong>Formulario vigente</strong></td>
+                    <td>Anexo IV de la Resolución SRT N° 5/2026 (Divergencia en las Prestaciones)</td>
                 </tr>
                 <tr>
                     <td><strong>¿Necesita abogado?</strong></td>
-                    <td>No es obligatorio, pero muy recomendable</td>
+                    <td>Por tutela médica admite presentación del damnificado (incluso espontánea en Anexo IV), aunque el asesoramiento letrado ordena la prueba clínica</td>
                 </tr>
                 <tr>
                     <td><strong>Modalidad</strong></td>
-                    <td>Presencial ante la Comisión Médica</td>
+                    <td>Presencial ante la Comisión Médica Jurisdiccional correspondiente con toda la documentación médica previa</td>
                 </tr>
             </tbody>
         </table>
@@ -1804,39 +1810,39 @@ No dejes pasar el tiempo. Muchos trámites tienen plazos legales, y actuar a tie
             'reingreso-al-tratamiento' => [
                 'titulo' => 'Reingreso al Tratamiento',
                 'descripcion' => 'Se usa cuando ya te habían dado el alta, pero las secuelas reaparecieron o empeoraron y necesitás volver a ser atendido por tu ART.',
-                'hero_texto' => '¿Conocés tus derechos frente a la ART? ⚖️
-Si tuviste un accidente laboral o una enfermedad profesional y la ART no está respondiendo como debería, tenés derechos y herramientas para reclamar.
-Las Comisiones Médicas de la SRT son la vía administrativa para resolver muchas de estas situaciones. En esta guía te explicamos, en un lenguaje simple:
-✅ Qué derechos podés reclamar.
-✅ Qué trámite corresponde según tu caso.
-✅ Quién puede iniciarlo.
-✅ Cuáles son los plazos para no perder derechos.
-✅ Cuándo necesitás un abogado.
-No dejes pasar el tiempo. Muchos trámites tienen plazos legales, y actuar a tiempo puede marcar la diferencia.',
+                'hero_texto' => '¿Te dieron el alta médica pero el dolor o la lesión volvieron a empeorar? ⚖️
+Si ya cerraron tu tratamiento anterior y después aparece una recaída, limitación funcional o complicación derivada del mismo accidente o enfermedad profesional, podés pedir el Reingreso al Tratamiento.
+En esta guía específica te explicamos:
+✅ Cómo intimar primero a la ART y cuándo escalar ante la Comisión Médica SRT.
+✅ Qué documentación comparativa (alta previa y estudios actuales) exige la Res. SRT 5/2026.
+✅ Cómo acreditar la relación causal si la aseguradora alega que es una patología común.
+✅ Cómo interactúa el pedido con el plazo de prescripción del artículo 44 de la Ley 24.557.
+Actuar documentando la evolución médica evita que el deterioro quede sin cobertura ni reparación.',
                 'contenido_extra' => '
 <section class="seccion-texto bg-gris">
     <section class="contenedor">
-        <h2 class="titulo-seccion al-izq">¿En qué <span class="subrayado-amarillo">consiste</span>?</h2>
-        <p class="txt-gris">Se usa cuando ya te habían dado el alta, pero las secuelas reaparecieron o empeoraron y necesitás volver a ser atendido por tu ART.</p>
+        <h2 class="titulo-seccion al-izq">Cuándo pedir el <span class="subrayado-amarillo">reingreso al tratamiento</span></h2>
+        <p class="txt-gris">Procede después de que recibiste el alta médica de la ART —con o sin incapacidad fijada— y necesitás reactivar la cobertura médica porque la secuela del accidente laboral empeoró, reaparecieron síntomas incapacitantes o surgió la necesidad de una nueva rehabilitación o intervención quirúrgica vinculada al siniestro original.</p>
+        <p class="txt-gris mt-15">Primero debés solicitar fehacientemente la reactivación de la atención ante la ART (telegrama o constancia escrita). Si la aseguradora rechaza el reingreso alegando que se trata de una enfermedad inculpable o ajena al trabajo, o no responde, se eleva el reclamo ante la Comisión Médica Jurisdiccional mediante el Anexo IV de la Resolución SRT N° 5/2026, aportando el alta anterior, el certificado médico actual y los estudios comparativos que prueben el agravamiento.</p>
 
         <h3 class="mt-30">Datos clave del trámite</h3>
         <table class="tabla-datos mt-20">
             <tbody>
                 <tr>
-                    <td><strong>¿Quién lo inicia?</strong></td>
-                    <td>El trabajador</td>
+                    <td><strong>¿Cuándo aplica?</strong></td>
+                    <td>Con posterioridad al alta médica, ante recaída, reagravamiento o secuela tardía del siniestro laboral</td>
                 </tr>
                 <tr>
-                    <td><strong>Plazo para iniciarlo</strong></td>
-                    <td>Hasta 2 años desde el accidente o desde que se agotó el tratamiento original</td>
+                    <td><strong>Prescripción de referencia</strong></td>
+                    <td>Regla general de 2 años desde que la prestación debió brindarse o desde el cese laboral (art. 44, Ley 24.557)</td>
                 </tr>
                 <tr>
-                    <td><strong>¿Necesita abogado?</strong></td>
-                    <td>No es obligatorio</td>
+                    <td><strong>Prueba indispensable</strong></td>
+                    <td>Copia del alta médica previa, historia clínica actualizada y estudios por imágenes que vinculen la recaída</td>
                 </tr>
                 <tr>
                     <td><strong>Modalidad</strong></td>
-                    <td>Primero se solicita a la ART; si rechaza o no responde, se eleva a la Comisión Médica</td>
+                    <td>Solicitud previa fehaciente a la ART y, ante negativa o silencio, trámite Anexo IV (Res. SRT 5/2026) en Comisión Médica</td>
                 </tr>
             </tbody>
         </table>

@@ -62,7 +62,7 @@ $schemaJSON = json_encode($schemaFAQ, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UN
         <div class="articulo-header-wrapper">
             <header class="articulo-header">
                 <nav class="breadcrumb-blog mb-20">
-                    <a href="<?= BASE_URL ?>inicio">Inicio</a> &gt;
+                    <a href="<?= BASE_URL ?>">Inicio</a> &gt;
                     <a href="<?= BASE_URL ?>faq">FAQ</a> &gt;
                     <span class="txt-amarillo">Preguntas Frecuentes</span>
                 </nav>

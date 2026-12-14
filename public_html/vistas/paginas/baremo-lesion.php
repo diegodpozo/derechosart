@@ -13,7 +13,7 @@ $secciones = $baremo['secciones'] ?? [];
         <div class="articulo-header-wrapper">
             <header class="articulo-header">
                 <nav class="breadcrumb-blog mb-20">
-                    <a href="<?= BASE_URL ?>inicio">Inicio</a> &gt;
+                    <a href="<?= BASE_URL ?>">Inicio</a> &gt;
                     <a href="<?= BASE_URL ?>tabla-incapacidad">Baremo Laboral 2026</a> &gt;
                     <span class="txt-amarillo"><?= htmlspecialchars($baremo['breadcrumb_categoria']) ?></span>
                 </nav>

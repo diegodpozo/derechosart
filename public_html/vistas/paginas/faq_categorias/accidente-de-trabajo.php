@@ -51,7 +51,7 @@ return array (
   array (
     'id' => 'accidente-trabajo-003',
     'categoria' => 'Accidente de Trabajo',
-    'pregunta' => '¿La ART me puede rechazar la denuncia del accidente?',
+    'pregunta' => '¿Qué puedo hacer si la ART rechaza la denuncia de mi accidente?',
     'respuesta_corta' => 'Sí, puede hacerlo, pero eso no significa que pierdas tu derecho a reclamar.',
     'respuesta_completa' => '<p>Un rechazo de la ART no pone fin a tu reclamo. Si el accidente ocurrió por el trabajo, existen mecanismos para revisar esa decisión.</p>
 <p>📌 Reuní toda la prueba: Certificados médicos, estudios, fotografías, testigos, mensajes o cualquier elemento que demuestre cómo ocurrió el accidente.</p>

@@ -18,7 +18,7 @@
                 </div>
                 
                 <div class="footer-art-logo-wrap">
-                    <a href="<?= BASE_URL ?>inicio">
+                    <a href="<?= BASE_URL ?>">
                         <?= render_img('Logo_blanco_fondotrans.webp', 'DerechosART - Especialistas en Accidentes de Trabajo y Despidos', ['class' => 'footer-art-logo-img', 'width' => '90', 'height' => '77']) ?>
                     </a>
                 </div>

@@ -96,8 +96,8 @@ $heroParrafos = explode("\n", trim($TramiteHeroTexto ?? ''));
                         <td>10 días hábiles (prorrogable por 10 días hábiles más)</td>
                     </tr>
                     <tr>
-                        <td>Tiempo que tiene la ART para iniciar el trámite de determinación de incapacidad después del alta (Res. SRT 298/2017)</td>
-                        <td>20 días desde el cese de la ILT</td>
+                        <td>Tiempo que tiene la ART para iniciar el trámite de determinación de incapacidad después del alta (art. 3, Res. SRT 298/2017)</td>
+                        <td>20 días desde el día siguiente al cese de la ILT</td>
                     </tr>
                     <tr>
                         <td>Si no estás de acuerdo con el alta médica, plazo para manifestar tu disconformidad</td>
@@ -105,15 +105,15 @@ $heroParrafos = explode("\n", trim($TramiteHeroTexto ?? ''));
                     </tr>
                     <tr>
                         <td>Tiempo que tiene la Comisión Médica para dictar una resolución</td>
-                        <td>60 días (prorrogable por 30 días hábiles más – Res. 5/2026)</td>
+                        <td>60 días hábiles administrativos (prorrogable fundadamente)</td>
                     </tr>
                     <tr>
                         <td>Plazo para que se pague la indemnización una vez homologado el acuerdo o dictamen</td>
                         <td>10 días hábiles</td>
                     </tr>
                     <tr>
-                        <td>Tiempo para apelar la resolución ante la Comisión Médica Central (art. 2, Ley 27.348)</td>
-                        <td>5 días hábiles desde la notificación</td>
+                        <td>Tiempo para apelar la resolución ante la Comisión Médica Central o la Justicia Laboral (art. 2, Ley 27.348; art. 16, Res. SRT 298/2017)</td>
+                        <td>15 días hábiles desde la notificación</td>
                     </tr>
                     <tr>
                         <td>Plazo máximo para iniciar el reclamo</td>
