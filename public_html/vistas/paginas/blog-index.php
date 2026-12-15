@@ -20,6 +20,24 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - INCAPACIDAD PARCIAL, TOTAL Y GRAN INVALIDEZ -->
+            <article class="blog-card blog-card-accidentes">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">&#9878;&#65039;</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Baremo laboral') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/incapacidad-parcial-total-gran-invalidez-art">Incapacidad parcial, total y gran invalidez: diferencias y c&oacute;mo se paga cada una</a>
+                    </h2>
+                    <p class="blog-card-excerpt">Qu&eacute; significa cada tipo de incapacidad, qu&eacute; porcentaje corresponde y c&oacute;mo se cobra en 2026: pago &uacute;nico, adicional mensual y excepciones.</p>
+                    <section class="blog-card-meta" aria-label="Datos del art&iacute;culo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Diciembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 6 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer art&iacute;culo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
             <!-- ARTICULO - LA ART NO ME AUTORIZA EL TRATAMIENTO NI LOS ESTUDIOS -->
             <article class="blog-card blog-card-accidentes">
                 <figure class="blog-card-img" aria-hidden="true">

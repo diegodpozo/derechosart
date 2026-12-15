@@ -290,6 +290,8 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaTendinitisHombro(); ?></script>
         <?php elseif(strpos($ruta_blog, 'art-no-autoriza-tratamiento-ni-estudios') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaArtNoAutorizaTratamiento(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'incapacidad-parcial-total-gran-invalidez-art') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaIncapacidadParcialTotalGranInvalidez(); ?></script>
         <?php elseif(strpos($ruta_blog, 'ingreso-base-art-que-sueldo-toma-indemnizacion') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaIngresoBase(); ?></script>
         <?php elseif(strpos($ruta_blog, 'amputacion-dedo') !== false): ?>

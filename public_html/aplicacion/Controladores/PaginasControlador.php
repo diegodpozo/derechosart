@@ -806,6 +806,15 @@ class PaginasControlador {
                 'autor' => 'romina-koniuch',
             ],
             [
+                'slug' => 'incapacidad-parcial-total-gran-invalidez-art',
+                'vista' => 'blog-incapacidad-parcial-total-gran-invalidez-art',
+                'seo_slug' => 'blog-incapacidad-parcial-total-gran-invalidez-art',
+                'categoria' => 'Baremo laboral',
+                'fecha_publicacion' => '2026-12-15T10:00:00-03:00',
+                'fecha_modificacion' => '2026-12-15T10:00:00-03:00',
+                'autor' => 'nair-chemes',
+            ],
+            [
                 'slug' => 'ingreso-base-art-que-sueldo-toma-indemnizacion',
                 'vista' => 'blog-ingreso-base-art-que-sueldo-toma-indemnizacion',
                 'seo_slug' => 'blog-ingreso-base-art-que-sueldo-toma-indemnizacion',

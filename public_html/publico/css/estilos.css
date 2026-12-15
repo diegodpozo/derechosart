@@ -4542,3 +4542,11 @@ textarea.input-fiel {
         width: 50% !important;
     }
 }
+
+.articulo-contenido-texto p a,
+.articulo-contenido-texto li a,
+.articulo-contenido-texto td a,
+.articulo-contenido-texto .tip-blog a,
+.articulo-contenido-texto .faq-respuesta a {
+    font-style: italic;
+}

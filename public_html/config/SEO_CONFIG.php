@@ -63,6 +63,11 @@ $SEO_PAGES = [
         'descripcion' => 'Cu�nto tarda cobrar una indemnizaci�n por accidente laboral: plazos de la ART, la Comisi�n M�dica y qu� hacer si el tr�mite se frena.',
         'keywords' => 'indemnizaci�n ART, plazos, Comisi�n M�dica, accidente laboral, alta m�dica',
     ],
+    'blog-incapacidad-parcial-total-gran-invalidez-art' => [
+        'titulo' => 'Incapacidad parcial, total y gran invalidez: qué se cobra',
+        'descripcion' => 'Diferencias entre incapacidad parcial, total y gran invalidez y cómo se cobra cada una: pago único y adicional mensual. Guía 2026.',
+        'keywords' => 'incapacidad parcial, incapacidad total, gran invalidez, porcentaje de incapacidad, indemnizacion ART, pago unico, baremo laboral',
+    ],
     'blog-ingreso-base-art-que-sueldo-toma-indemnizacion' => [
         'titulo' => 'Ingreso base: qué sueldo toma la ART para tu indemnización',
         'descripcion' => 'Qué es el ingreso base, qué salarios cuentan y cómo se actualiza con el RIPTE. Cómo revisar si la ART tomó bien tu sueldo.',
@@ -4052,6 +4057,62 @@ function generateBlogFAQSchemaArtNoAutorizaTratamiento(): string {
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 }
 
+function generateBlogFAQSchemaIncapacidadParcialTotalGranInvalidez(): string {
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => [
+            [
+                '@type' => 'Question',
+                'name' => '¿Cuándo una incapacidad es parcial y cuándo es total?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Es parcial cuando el porcentaje es menor al 66% y total cuando llega al 66% o más. El porcentaje lo determina la Comisión Médica según el baremo vigente, hoy el del Decreto 549/2025.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿La incapacidad total se cobra de una sola vez?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'En los casos nuevos, sí: se cobra como indemnización de pago único, con las compensaciones adicionales que correspondan. La excepción son las prestaciones en ejecución, es decir, rentas que ya estaban en curso antes de la Ley 26.773.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Qué es la gran invalidez?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Es una incapacidad total en la que además necesitás la asistencia continua de otra persona para los actos elementales de la vida. Cobrás la indemnización de la incapacidad total en pago único y, además, una prestación adicional que se abona todos los meses. El valor se consulta en la ficha oficial de gran invalidez de la SRT.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Qué se cobra todos los meses y qué se cobra una sola vez?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Se paga mes a mes la ILT mientras estás en tratamiento y el adicional por gran invalidez. Se paga una sola vez la indemnización por incapacidad permanente parcial o total en los casos nuevos, junto con las compensaciones adicionales que correspondan. Siguen cobrando mes a mes, como excepción, las rentas antiguas ya en ejecución.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Los valores de la Resolución SRT 39/2026 son pagos mensuales?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'No. Son compensaciones adicionales de pago único. Para el período 1°/09/2026 al 28/02/2027, la Res. SRT 39/2026 fija .824.055 para la incapacidad parcial mayor al 50% y menor al 66%, y .530.069 para la total y la gran invalidez. El adicional mensual por gran invalidez se consulta por separado en la ficha oficial de la SRT.'
+                ]
+            ],
+            [
+                '@type' => 'Question',
+                'name' => '¿Se puede discutir el porcentaje que fija la Comisión Médica?',
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => 'Sí. Si el porcentaje no refleja tus secuelas, se puede cuestionar el dictamen dentro de los plazos legales. Conviene asesorarte apenas te notifican.'
+                ]
+            ]
+        ]
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+}
 /**
  * FUNCTION: generateBlogFAQSchemaIngresoBase
  * FAQ SPECIFICO DEL POST "INGRESO BASE: QUE SUELDO TOMA LA ART".
