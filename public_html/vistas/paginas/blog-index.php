@@ -20,6 +20,25 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - ME OBLIGAN A RENUNCIAR / DESPIDO INDIRECTO -->
+            <article class="blog-card blog-card-despidos">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon"><?= render_icon('file-lines') ?></span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Despidos') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/me-obligan-a-renunciar-despido-indirecto">Me obligan a renunciar: qué es el despido indirecto y cómo reclamar</a>
+                    </h2>
+                    <p class="blog-card-excerpt">Si te presionan para renunciar, no firmes. Te explicamos qué es el despido indirecto, cuándo corresponde intimar y cómo reclamar sin perder la indemnización.</p>
+                    <section class="blog-card-meta" aria-label="Datos del art&iacute;culo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Diciembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 8 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer art&iacute;culo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - INCAPACIDAD PARCIAL, TOTAL Y GRAN INVALIDEZ -->
             <article class="blog-card blog-card-accidentes">
                 <figure class="blog-card-img" aria-hidden="true">

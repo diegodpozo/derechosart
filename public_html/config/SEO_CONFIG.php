@@ -318,6 +318,12 @@ $SEO_PAGES = [
         'descripcion' => 'Lo que la ART debe cubrir por ley (atención médica, rehabilitación, prótesis, remedios e indemnización) y lo que NO cubre. Guía 2026 con plazos.',
         'keywords' => 'que cubre la art, que no cubre la art, art cobertura, prestaciones art, indemnizacion art, accidente in itinere cubierto, ley 24557, prestaciones en especie art, rechazo cobertura art'
     ],
+
+    'blog-me-obligan-a-renunciar-despido-indirecto' => [
+        'titulo' => 'Me obligan a renunciar: despido indirecto y qué hacer',
+        'descripcion' => 'Si te presionan para renunciar, no firmes. Qué es el despido indirecto, cuándo corresponde y cómo reclamar sin perder la indemnización.',
+        'keywords' => 'me obligan a renunciar, despido indirecto, renuncia forzada, presion para renunciar, como reclamar despido indirecto, indemnizacion despido indirecto, telegrama despido indirecto, art 242 lct, art 246 lct'
+    ],
     'blog-despidos-en-negro' => [
         'titulo' => 'Despido en Negro: qué Indemnización Cobrás | 2026',
         'descripcion' => 'Te despidieron trabajando en negro: qué rubros podés reclamar, cálculo sobre tu salario real y telegrama laboral gratuito paso a paso.',
@@ -2890,6 +2896,37 @@ function generateBlogFAQSchemaDespidoLicencia(): string {
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 }
 
+
+
+function generateBlogFAQSchemaMeObliganARenunciarDespidoIndirecto(): string {
+    $faq = [
+        ['q' => '¿Qué hago si me piden que renuncie?', 'a' => 'No firmes ni mandes ninguna renuncia. Guardá las pruebas de las presiones y consultá con un abogado laboral antes de decidir. La renuncia es un acto voluntario y puede hacerte perder la indemnización por despido.'],
+        ['q' => '¿Qué es el despido indirecto?', 'a' => 'Es cuando el trabajador se considera despedido porque el empleador incumplió gravemente sus obligaciones, por ejemplo no pagarle el sueldo o no registrarlo. Se funda en una injuria grave (arts. 242 y 263 de la LCT) y, si se acredita, da derecho a las indemnizaciones del despido sin causa.'],
+        ['q' => '¿Tengo que intimar antes de darme por despedido?', 'a' => 'En general conviene intimar por escrito al empleador para que cumpla, dejando constancia, antes de darte por despedido. Los plazos y la forma dependen del incumplimiento, por eso conviene que un abogado revise el caso antes de enviar el telegrama.'],
+        ['q' => '¿Cuánto tiempo tengo para darme por despedido?', 'a' => 'No conviene esperar meses: hay que actuar en un plazo razonable desde que se produjo la injuria. Consultá apenas empiece el problema.'],
+        ['q' => '¿Puedo reclamar si ya firmé la renuncia?', 'a' => 'Depende de cómo se firmó y de las pruebas de la presión sufrida. Es más difícil, pero no siempre imposible. Consultá cuanto antes y llevá todo lo que firmaste.'],
+    ];
+
+    $mainEntity = [];
+    foreach ($faq as $item) {
+        $mainEntity[] = [
+            '@type' => 'Question',
+            'name' => $item['q'],
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $item['a'],
+            ],
+        ];
+    }
+
+    $schema = [
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => $mainEntity,
+    ];
+
+    return json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+}
 function generateBlogFAQSchema(): string {
     return json_encode([
         '@context' => 'https://schema.org',

@@ -788,6 +788,15 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'me-obligan-a-renunciar-despido-indirecto',
+                'vista' => 'blog-me-obligan-a-renunciar-despido-indirecto',
+                'seo_slug' => 'blog-me-obligan-a-renunciar-despido-indirecto',
+                'categoria' => 'Despidos',
+                'fecha_publicacion' => '2026-12-16T10:00:00-03:00',
+                'fecha_modificacion' => '2026-12-16T10:00:00-03:00',
+                'autor' => 'athina-pereyra',
+            ],
+            [
                 'slug' => 'la-art-no-autoriza-tratamiento-ni-estudios-que-hacer',
                 'vista' => 'blog-art-no-autoriza-tratamiento-ni-estudios-que-hacer',
                 'seo_slug' => 'blog-la-art-no-autoriza-tratamiento-ni-estudios-que-hacer',

@@ -254,6 +254,8 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaAltaReincorporacion(); ?></script>
         <?php elseif(strpos($ruta_blog, 'cuanto-cobra-abogado-accidente-laboral') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaHonorariosAbogado(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'me-obligan-a-renunciar-despido-indirecto') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaMeObliganARenunciarDespidoIndirecto(); ?></script>
         <?php elseif(strpos($ruta_blog, 'despido-con-licencia-por-accidente') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaDespidoLicencia(); ?></script>
         <?php elseif(strpos($ruta_blog, 'telegrama-laboral') !== false): ?>
