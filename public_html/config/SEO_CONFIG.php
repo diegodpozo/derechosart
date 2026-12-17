@@ -108,6 +108,12 @@ $SEO_PAGES = [
         'descripcion' => 'La CM 7 cubre la circunscripción de Rosario y San Lorenzo. Qué llevar al turno en Salta 2602, plazos y fuero laboral de Santa Fe.',
         'keywords' => 'comisión médica rosario, comisión médica rosario dirección, cm 7 srt, comisión médica san lorenzo, comisión médica villa gobernador gálvez, comisión médica granadero baigorria, comisión médica santa fe, fuero laboral santa fe'
     ],
+
+    'blog-comision-medica-cordoba' => [
+        'titulo' => 'Comisión Médica de Córdoba CM 5: sedes y reclamo',
+        'descripcion' => 'Qué comisiones médicas atienden en Córdoba, qué zonas cubre cada una, qué llevar al turno y cómo impugnar el dictamen en la Justicia laboral provincial.',
+        'keywords' => 'comision medica cordoba, comision medica cordoba cm 5, comision medica villa maria cm 6, comision medica cordoba direccion, reclamar art cordoba, impugnar dictamen comision medica cordoba'
+    ],
     'blog-comision-medica-caba' => [
         'titulo' => 'Comisión Médica CABA CM 10: sedes y plazos | DerechosART',
         'descripcion' => 'CM 10 en Moreno 401 y sede Villa Urquiza: cómo elegir jurisdicción, documentación, plazo de 5 días hábiles y revisión ante la Justicia Nacional del Trabajo.',

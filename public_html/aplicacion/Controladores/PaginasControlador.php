@@ -905,6 +905,15 @@ class PaginasControlador {
                 'autor' => 'athina-pereyra',
             ],
             [
+                'slug' => 'comision-medica-cordoba-guia',
+                'vista' => 'blog-comision-medica-cordoba',
+                'seo_slug' => 'blog-comision-medica-cordoba',
+                'categoria' => 'Comisión médica',
+                'fecha_publicacion' => '2026-12-16T11:00:00-03:00',
+                'fecha_modificacion' => '2026-12-16T11:00:00-03:00',
+                'autor' => 'athina-pereyra',
+            ],
+            [
                 'slug' => 'comision-medica-rosario-guia',
                 'vista' => 'blog-comision-medica-rosario',
                 'seo_slug' => 'blog-comision-medica-rosario',

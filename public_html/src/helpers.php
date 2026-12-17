@@ -344,6 +344,11 @@ function datosComisionesMedicasBlog(): array {
             'a1' => 'No. La CM 7 cubre la Circunscripción Judicial N° 2 (Rosario) y tiene una delegación en San Lorenzo. El resto de la provincia se reparte entre la CM 40 de Santa Fe y las delegaciones de Venado Tuerto, Reconquista, Rafaela y Sunchales.',
             'justicia' => 'la Justicia Laboral de la provincia de Santa Fe, no en el fuero federal.',
         ],
+        'cordoba' => [
+            'q1' => '¿Cuál es la Comisión Médica que me corresponde en Córdoba capital?',
+            'a1' => 'Para Córdoba capital te corresponde la Comisión Médica N° 5, con sede en Rivadavia 765/767. En la provincia también hay delegaciones en Villa María (CM 6), Bell Ville y San Francisco. Confirmá la sede según tu domicilio o lugar de trabajo.',
+            'justicia' => 'la Justicia Laboral de la Provincia de Córdoba, no en el fuero federal.',
+        ],
     ];
 }
 
