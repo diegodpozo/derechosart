@@ -54,7 +54,7 @@
                     include __DIR__ . '/../componentes/cta-whatsapp.php';
                 ?>
 
-                <p class="mt-20 fs-07 txt-gris-medio centro parpadeo-sidebar">Solo cobramos si vos cobrás.</p>
+                <p class="mt-20 fs-07 txt-gris-medio centro parpadeo-sidebar">✅ Solo cobramos si vos cobrás.</p>
             </section>
         </aside>
 
@@ -62,28 +62,29 @@
             <section class="articulo-contenido-texto mt-50">
 
                 <section class="seccion-bloque border-bottom pb-30 mb-40">
-                    <p class="fs-11 lh-16"><strong>Respuesta corta:</strong> si tu empleador te presiona para renunciar o incumple gravemente sus obligaciones —por ejemplo, no te paga, no te registra, te cambia condiciones esenciales o te maltrata— podés intimarlo por escrito y, si no corrige, darte por despedido. Eso se llama despido indirecto y da derecho a las indemnizaciones de un despido sin causa. Si firmás o enviás una renuncia, en principio perdés ese derecho.</p>
+                    <p class="fs-11 lh-16"><strong>💡 Respuesta corta:</strong> si tu empleador te presiona para renunciar o incumple gravemente sus obligaciones —por ejemplo, no te paga, no te registra, te cambia condiciones esenciales o te maltrata— podés intimarlo por escrito y, si no corrige, darte por despedido. Eso se llama despido indirecto y da derecho a las indemnizaciones de un despido sin causa. Si firmás o enviás una renuncia, en principio perdés ese derecho.</p>
                 </section>
 
                 <section id="por-que-no-renunciar" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-1"><span class="num-sec">1</span> Por qué no conviene renunciar</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-1"><span class="num-sec">1</span> 🚫 Por qué no conviene renunciar</a></h2>
                     <p>La renuncia es un acto voluntario del trabajador: por eso, en principio, el empleador no debe indemnizarte. La Ley de Contrato de Trabajo exige que se formalice por despacho telegráfico cursado personalmente por vos al empleador o ante la autoridad administrativa del trabajo (<a href="https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion" target="_blank" rel="noopener">art. 261 de la LCT</a>).</p>
                     <p class="mt-20">Si te la hacen firmar “ahí nomás”, después es mucho más difícil demostrar que te presionaron. Antes de firmar cualquier papel, guardá una copia y consultá con un abogado laboral.</p>
                     <a href="#que-es-guia" class="link-volver-indice mt-30">Volver al índice ↑</a>
                 </section>
 
                 <section id="que-es-despido-indirecto" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-2"><span class="num-sec">2</span> Qué es el despido indirecto</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-2"><span class="num-sec">2</span> ⚖️ Qué es el despido indirecto</a></h2>
                     <p>Es cuando vos ponés fin a la relación laboral porque el empleador incumplió gravemente sus obligaciones. Tiene que haber una <strong>injuria</strong>: un incumplimiento de tal gravedad que no permita continuar la relación. La LCT permite denunciar el contrato por justa causa cuando la obligación incumplida configura una injuria que, por su gravedad, no consiente la prosecución del vínculo ni aun de forma provisoria (<a href="https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion" target="_blank" rel="noopener">arts. 242 y 263 de la LCT</a>).</p>
                     <p class="mt-20">Si lo hacés bien y se acredita la injuria, tenés derecho a las indemnizaciones previstas para el despido sin causa, además de los rubros que correspondan por el incumplimiento (<a href="https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion" target="_blank" rel="noopener">art. 246 de la LCT</a>).</p>
                     <section class="tip-blog mt-30 p-20 bg-gris border-radius-15 flex-start gap-20">
+                        <span class="fs-18" aria-hidden="true">⚠️</span>
                         <p class="m-0 fs-09"><strong>No es automático:</strong> el despido indirecto depende de la gravedad del incumplimiento, de las pruebas y de cómo actues. No alcanza con cualquier malestar laboral. Por eso conviene que un abogado revise el caso antes de enviar el telegrama.</p>
                     </section>
                     <a href="#que-es-guia" class="link-volver-indice mt-30">Volver al índice ↑</a>
                 </section>
 
                 <section id="situaciones-frecuentes" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-3"><span class="num-sec">3</span> Situaciones frecuentes</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-3"><span class="num-sec">3</span> 📋 Situaciones frecuentes</a></h2>
                     <p>Estas son algunas situaciones que pueden configurar una injuria suficiente, según las pruebas y el caso:</p>
 
                     <table class="custom-table-blog mt-20" aria-label="Situaciones que pueden configurar despido indirecto">
@@ -95,23 +96,23 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <th scope="row">No te pagan el sueldo o lo pagan fuera de fecha</th>
+                                <th scope="row">💸 No te pagan el sueldo o lo pagan fuera de fecha</th>
                                 <td>Puede serlo, según la gravedad y la reiteración.</td>
                             </tr>
                             <tr>
-                                <th scope="row">Te pagan una parte “en negro” o no te registran bien</th>
+                                <th scope="row">📄 Te pagan una parte “en negro” o no te registran bien</th>
                                 <td>Puede serlo, sobre todo si hay discrepancia salarial o registral.</td>
                             </tr>
                             <tr>
-                                <th scope="row">Te cambian de manera abusiva el horario, el lugar o las tareas</th>
+                                <th scope="row">⏱️ Te cambian de manera abusiva el horario, el lugar o las tareas</th>
                                 <td>Puede serlo, según el caso y el perjuicio.</td>
                             </tr>
                             <tr>
-                                <th scope="row">Maltrato, hostigamiento o presiones para que renuncies</th>
+                                <th scope="row">🚫 Maltrato, hostigamiento o presiones para que renuncies</th>
                                 <td>Puede serlo, y hay que probarlo.</td>
                             </tr>
                             <tr>
-                                <th scope="row">No te dan las tareas livianas que corresponden tras un alta</th>
+                                <th scope="row">🏥 No te dan las tareas livianas que corresponden tras un alta</th>
                                 <td>Puede serlo, según el caso.</td>
                             </tr>
                         </tbody>
@@ -122,7 +123,7 @@
                 </section>
 
                 <section id="como-reclamar" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-4"><span class="num-sec">4</span> Cómo reclamar, paso a paso</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-4"><span class="num-sec">4</span> 📝 Cómo reclamar, paso a paso</a></h2>
                     <ol class="lista-numerada mt-20">
                         <li class="mb-20"><strong>No firmes ni renuncies.</strong> Tampoco aceptes “acuerdos de desvinculación” sin consultar.</li>
                         <li class="mb-20"><strong>Juntá pruebas.</strong> Recibos de sueldo, mensajes, mails, audios, capturas y nombres de testigos.</li>
@@ -138,13 +139,13 @@
                 </section>
 
                 <section id="accidente-o-enfermedad" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-5"><span class="num-sec">5</span> Si el problema empezó con un accidente o una enfermedad</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-5"><span class="num-sec">5</span> 🏥 Si el problema empezó con un accidente o una enfermedad</a></h2>
                     <p>Si te presionan para renunciar mientras estás de licencia por un accidente de trabajo o después del alta, el caso tiene particularidades. Mirá nuestro artículo sobre <a href="<?= BASE_URL ?>blog/despido-con-licencia-por-accidente-de-trabajo">qué hacer si te despidieron con licencia por accidente de trabajo</a> y <a href="<?= BASE_URL ?>contacto">consultanos</a>.</p>
                     <a href="#que-es-guia" class="link-volver-indice mt-30">Volver al índice ↑</a>
                 </section>
 
                 <section id="preguntas-frecuentes" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-6"><span class="num-sec">6</span> Preguntas frecuentes</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-6"><span class="num-sec">6</span> ❓ Preguntas frecuentes</a></h2>
 
                     <div class="lista-faq-blog">
                         <details class="faq-item mb-15">
@@ -198,19 +199,14 @@
                     $margen_top = "1.5";
                     include __DIR__ . '/../componentes/cta-whatsapp.php';
                 ?>
-                        <footer class="cta-whatsapp-boton-contenedor">
-                            <a href="https://wa.me/5491124786144" target="_blank" rel="noopener" class="cta-whatsapp-boton-link">ESCRIBINOS <svg class="svg-inline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 89.4c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></svg></a>
-                        </footer>
-                    </section>
-                </section>
-
-                <?php
-                    $FuentesNormativasBlog = 'Ley 20.744 (LCT, arts. 242, 246, 261 y 263), Ley 23.789 (telegrama laboral gratuito).';
-                    include __DIR__ . '/../componentes/bloque-autor.php';
-                ?>
 
             </section>
         </article>
+
+        <?php
+            $FuentesNormativasBlog = 'Ley 20.744 (LCT, arts. 242, 246, 261 y 263), Ley 23.789 (telegrama laboral gratuito).';
+            include __DIR__ . '/../componentes/bloque-autor.php';
+        ?>
 
     </section>
 </main>

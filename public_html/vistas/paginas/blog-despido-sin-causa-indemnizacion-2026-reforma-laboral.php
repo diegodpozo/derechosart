@@ -16,14 +16,14 @@ $DatosCabeceraBlog = [
 ];
 
 $ItemsSidebarBlog = [
-    ['id' => 'que-es', 'texto' => '💼 Qué es un despido sin causa'],
-    ['id' => 'rubros', 'texto' => '📋 Qué conceptos revisar en la liquidación'],
-    ['id' => 'indemnizacion-245', 'texto' => '🧮 Cómo funciona la indemnización (art. 245)'],
-    ['id' => 'reforma-27802', 'texto' => '📜 Qué cambió con la Ley 27.802'],
-    ['id' => 'primeras-48-horas', 'texto' => '⏱️ Qué hacer al recibir el despido'],
-    ['id' => 'errores', 'texto' => '⚠️ Errores que conviene evitar'],
-    ['id' => 'plazo', 'texto' => '⏳ Plazo general para reclamar'],
-    ['id' => 'preguntas-frecuentes', 'texto' => '❓ Preguntas frecuentes'],
+    ['id' => 'que-es', 'texto' => 'Qué es un despido sin causa'],
+    ['id' => 'rubros', 'texto' => 'Qué conceptos revisar en la liquidación'],
+    ['id' => 'indemnizacion-245', 'texto' => 'Cómo funciona la indemnización (art. 245)'],
+    ['id' => 'reforma-27802', 'texto' => 'Qué cambió con la Ley 27.802'],
+    ['id' => 'primeras-48-horas', 'texto' => 'Qué hacer al recibir el despido'],
+    ['id' => 'errores', 'texto' => 'Errores que conviene evitar'],
+    ['id' => 'plazo', 'texto' => 'Plazo general para reclamar'],
+    ['id' => 'preguntas-frecuentes', 'texto' => 'Preguntas frecuentes'],
 ];
 
 $TituloCtaSidebarBlog = '¿Te despidieron sin causa?';

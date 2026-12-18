@@ -47,14 +47,14 @@ $FuentesNormativasBlog = 'CSJN, "Oliva, Fabio Omar c/ COMA S.A." (29/02/2024); C
                         <summary class="sidebar-titulo" id="que-es-guia">En esta guía</summary>
                         <nav class="sidebar-nav">
                             <ul>
-                                <li id="preg-1"><a href="#que-es-oliva" class="active"><span class="nav-num">1</span> ⚖️ Qué es el fallo Oliva y por qué importó</a></li>
-                                <li id="preg-2"><a href="#el-caso-concreto"><span class="nav-num">2</span> 📈 El caso: de $2 millones a $165 millones</a></li>
-                                <li id="preg-3"><a href="#que-decidio-corte"><span class="nav-num">3</span> 🏛️ Qué decidió la Corte Suprema</a></li>
-                                <li id="preg-4"><a href="#despues-de-oliva"><span class="nav-num">4</span> 📜 Después de Oliva: Acta 2783, "Lacuadra" y Acta 2788</a></li>
-                                <li id="preg-5"><a href="#regimen-actual-ley"><span class="nav-num">5</span> ⚖️ El régimen actual: Ley 27.802 (arts. 54 y 55)</a></li>
-                                <li id="preg-6"><a href="#impacto-juicio"><span class="nav-num">6</span> 💼 Cómo impacta en tu juicio o acuerdo</a></li>
-                                <li id="preg-7"><a href="#comparativa-criterios"><span class="nav-num">7</span> 📊 Comparativa de los distintos criterios</a></li>
-                                <li id="preg-8"><a href="#preguntas-frecuentes"><span class="nav-num">8</span> ❓ Preguntas frecuentes</a></li>
+                                <li id="preg-1"><a href="#que-es-oliva" class="active"><span class="nav-num">1</span> Qué es el fallo Oliva y por qué importó</a></li>
+                                <li id="preg-2"><a href="#el-caso-concreto"><span class="nav-num">2</span> El caso: de $2 millones a $165 millones</a></li>
+                                <li id="preg-3"><a href="#que-decidio-corte"><span class="nav-num">3</span> Qué decidió la Corte Suprema</a></li>
+                                <li id="preg-4"><a href="#despues-de-oliva"><span class="nav-num">4</span> Después de Oliva: Acta 2783, "Lacuadra" y Acta 2788</a></li>
+                                <li id="preg-5"><a href="#regimen-actual-ley"><span class="nav-num">5</span> El régimen actual: Ley 27.802 (arts. 54 y 55)</a></li>
+                                <li id="preg-6"><a href="#impacto-juicio"><span class="nav-num">6</span> Cómo impacta en tu juicio o acuerdo</a></li>
+                                <li id="preg-7"><a href="#comparativa-criterios"><span class="nav-num">7</span> Comparativa de los distintos criterios</a></li>
+                                <li id="preg-8"><a href="#preguntas-frecuentes"><span class="nav-num">8</span> Preguntas frecuentes</a></li>
                             </ul>
                         </nav>
                     </details>

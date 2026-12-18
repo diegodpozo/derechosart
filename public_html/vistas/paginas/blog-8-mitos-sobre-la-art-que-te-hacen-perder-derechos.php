@@ -67,16 +67,16 @@
                         <summary class="sidebar-titulo" id="que-es-guia">En esta guía</summary>
                         <nav class="sidebar-nav">
                             <ul>
-                                <li id="preg-1"><a href="#mito-1" class="active"><span class="nav-num">1</span> ❌ Accidentes in itinere</a></li>
-                                <li id="preg-2"><a href="#mito-2"><span class="nav-num">2</span> ❌ Rechazo de la ART</a></li>
-                                <li id="preg-3"><a href="#mito-3"><span class="nav-num">3</span> ❌ Firmar el alta médica</a></li>
-                                <li id="preg-4"><a href="#mito-4"><span class="nav-num">4</span> ❌ Quién fija la incapacidad</a></li>
-                                <li id="preg-5"><a href="#mito-5"><span class="nav-num">5</span> ❌ Lesiones preexistentes</a></li>
-                                <li id="preg-6"><a href="#mito-6"><span class="nav-num">6</span> ❌ Cobertura tras el despido</a></li>
-                                <li id="preg-7"><a href="#mito-7"><span class="nav-num">7</span> ❌ Aceptar una oferta</a></li>
-                                <li id="preg-8"><a href="#mito-8"><span class="nav-num">8</span> ❌ Costos del abogado</a></li>
-                                <li id="preg-9"><a href="#consejos-practicos"><span class="nav-num">9</span> 💡 Consejos prácticos</a></li>
-                                <li id="preg-10"><a href="#preguntas-frecuentes"><span class="nav-num">10</span> ❓ Preguntas frecuentes</a></li>
+                                <li id="preg-1"><a href="#mito-1" class="active"><span class="nav-num">1</span> Accidentes in itinere</a></li>
+                                <li id="preg-2"><a href="#mito-2"><span class="nav-num">2</span> Rechazo de la ART</a></li>
+                                <li id="preg-3"><a href="#mito-3"><span class="nav-num">3</span> Firmar el alta médica</a></li>
+                                <li id="preg-4"><a href="#mito-4"><span class="nav-num">4</span> Quién fija la incapacidad</a></li>
+                                <li id="preg-5"><a href="#mito-5"><span class="nav-num">5</span> Lesiones preexistentes</a></li>
+                                <li id="preg-6"><a href="#mito-6"><span class="nav-num">6</span> Cobertura tras el despido</a></li>
+                                <li id="preg-7"><a href="#mito-7"><span class="nav-num">7</span> Aceptar una oferta</a></li>
+                                <li id="preg-8"><a href="#mito-8"><span class="nav-num">8</span> Costos del abogado</a></li>
+                                <li id="preg-9"><a href="#consejos-practicos"><span class="nav-num">9</span> Consejos prácticos</a></li>
+                                <li id="preg-10"><a href="#preguntas-frecuentes"><span class="nav-num">10</span> Preguntas frecuentes</a></li>
                             </ul>
                         </nav>
                     </details>

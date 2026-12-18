@@ -48,7 +48,7 @@
   - Cada bloque tematico debe ser `section[id=...].seccion-bloque`, con `h2.titulo-seccion-blog > a href="#preg-N" > span.num-sec N`; usar elementos semanticos para tablas, avisos, listas y FAQ (`table`, `aside`, `ul`/`ol`, `details`/`summary`) y `a.link-volver-indice.mt-30` al final de cada bloque.
   - Las preguntas frecuentes del articulo deben estar dentro de un contenedor `.lista-faq-blog`; esa clase aplica el padding correcto a cada `summary`. No dejar `details` de FAQ sueltos en la seccion porque la regla global `details summary` reduce ese espacio.
   - `section.articulo-meta` incluye iconos de calendario, reloj y boton para imprimir con `data-print-page`; el comportamiento se implementa en `app.js`, nunca con `onclick`.
-  - `aside.blog-sidebar > section.sidebar-sticky > details.sidebar-acordeon-movil[open] > summary.sidebar-titulo "En esta guia"` + `nav.sidebar-nav` con `ul > li#preg-N > a href="#seccion"` (el primero con clase `active`) + componente `cta-whatsapp.php` ($titulo, $descripcion, $ancho="22", $margen_top="1.2") + parrafo `parpadeo-sidebar` "Solo cobramos si vos cobras".
+  - `aside.blog-sidebar > section.sidebar-sticky > details.sidebar-acordeon-movil[open] > summary.sidebar-titulo "En esta guia"` + `nav.sidebar-nav` con `ul > li#preg-N > a href="#seccion"` (el primero con clase `active`) + componente `cta-whatsapp.php` ($titulo, $descripcion, $ancho="22", $margen_top="1.2") + parrafo `parpadeo-sidebar` "Solo cobramos si vos cobras". **PROHIBIDO colocar emojis en el recuadro "En esta guia" (`aside.blog-sidebar` / `.sidebar-nav` / `$ItemsSidebarBlog`):** usar solo `<span class="nav-num">...</span>` + texto limpio (los emojis van unicamente en el cuerpo del articulo).
   - Ultima seccion: preguntas frecuentes (FAQ con details), luego `footer.articulo-footer-meta.mt-50.flex-between.fs-08` con "Solo cobramos si vos cobras" + "DerechosART · Estudio Juridico Laboral · derechosart.com.ar · Guia YEAR", CTA whatsapp final ($ancho="100%"), y `include bloque-autor.php`.
   - Si la pagina necesita scrollspy, implementarlo en `app.js` con una marca de datos en el contenedor; nunca agregar un bloque `<script>` inline a la vista.
 - REGLA OBLIGATORIA: TODA TABLA `.custom-table-blog` QUE MUESTRE PORCENTAJES VA SEGUIDA DE LA CAJA DE ADVERTENCIA + LINK A LA CALCULADORA. Sin excepcion. El bloque exacto a pegar tal cual (mismo HTML en todas las tablas, no inventar variantes):
@@ -75,6 +75,15 @@
 - VERIFICACION OBLIGATORIA PRE-SUBIDA (ANTES DE DECIR "LISTO" O DEPLOYAR UN BLOG): correr `php tests/seo-audit/verificar-blog.php <slug> --base=http://127.0.0.1:8911` (con el server local arriba; sin `--base` corre solo los chequeos de archivos). Chequea la presencia del slug en los 6 puntos de arriba y, en render real: HTTP 200, 1 solo BlogPosting con `url`/`@id` absolutos + `articleSection` + `wordCount`, canonical absoluto, 1 solo FAQPage, JSON-LD valido y 0 tokens residuales. Salida PASS/WARN/FAIL: **FAIL = falta de WIRING (BLOQUEA el deploy)**; WARN = calidad SEO informativa (longitud de title/desc, tag de categoria). Exit 1 si hay FAIL. Flag `--json` para salida parseable.
 - TITULO/H1 Y LEAD DEBEN CONTENER LAS FRASES DE BUSQUEDA A CUBRIR (ej. "accidente de trabajo en negro"), SIN forzar el keyword de forma antinatural.
 - REGLA LEGAL: ante plazos/prescripcion dudosos o no confirmados por fuente oficial, escribir tiempos GENERICOS ("tenes un plazo acotado", "consultá ya", "no dejes pasar el tiempo") en lugar de cifras. NUNCA inventar numeros.
+
+## LECCIONES DE CODIGO (NO REPETIR, 2026-12-14)
+
+- HOME/BREADCRUMBS: link a home = `<?= BASE_URL ?>` (NUNCA `<?= BASE_URL ?>inicio`). Breadcrumb de blog = `Blog` -> `<?= BASE_URL ?>blog`.
+- ESTRUCTURA HTML: UN SOLO `<main>` que envuelva TODO el contenido de la pagina. No cerrarlo antes de secciones del cuerpo ni duplicarlo.
+- PLAZOS SRT (NO INVENTAR; VERIFICAR CONTRA FUENTE OFICIAL): determinacion de incapacidad = 20 dias desde el dia siguiente al cese de la ILT (art. 3 Res. SRT 298/2017). Resolucion de la CM = 60 dias habiles administrativos (prorrogable fundadamente). Apelacion = 15 dias habiles ante CMC o Justicia Laboral (art. 2 Ley 27.348 / art. 16 Res. 298/2017).
+- SLUGS DUPLICADOS/HOMONIMOS: no dejar ambas URLs indexables; agregar redirect 301 al slug canonico en el controlador.
+- SEO ON-PAGE: title <= 60 chars y description <= 160 chars, concisos y fieles al contenido.
+- HTML LIMPIO: no dejar `<p>` partidos o mal cerrados en respuestas/FAQ.
 
 ## CONTROL JURIDICO OBLIGATORIO DE INFORMACION LEGAL Y JURISPRUDENCIA (BLINDAJE DE CONTENIDO)
 

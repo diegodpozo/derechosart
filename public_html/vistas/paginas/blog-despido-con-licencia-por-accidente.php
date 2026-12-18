@@ -38,15 +38,15 @@
                         <summary class="sidebar-titulo" id="que-es-guia">En esta guía</summary>
                         <nav class="sidebar-nav">
                             <ul>
-                                <li id="preg-1"><a href="#pueden-despedirme" class="active"><span class="nav-num">1</span> 💼 ¿Pueden despedirme estando de licencia?</a></li>
-                                <li id="preg-2"><a href="#que-te-corresponde"><span class="nav-num">2</span> 💰 Qué te corresponde cobrar</a></li>
-                                <li id="preg-3"><a href="#art-213"><span class="nav-num">3</span> 📜 El pago extra del art. 213 LCT</a></li>
-                                <li id="preg-4"><a href="#despido-discriminatorio"><span class="nav-num">4</span> ⚖️ Si el despido es discriminatorio</a></li>
-                                <li id="preg-5"><a href="#periodo-de-prueba"><span class="nav-num">5</span> ⏱️ Si estabas en período de prueba</a></li>
-                                <li id="preg-6"><a href="#la-art-sigue"><span class="nav-num">6</span> 🏥 La ART sigue cubriendo tu accidente</a></li>
-                                <li id="preg-7"><a href="#que-hacer"><span class="nav-num">7</span> 📋 Qué hacer paso a paso</a></li>
-                                <li id="preg-8"><a href="#errores"><span class="nav-num">8</span> ⚠️ Errores que complican tu reclamo</a></li>
-                                <li id="preg-9"><a href="#preguntas-frecuentes"><span class="nav-num">9</span> ❓ Preguntas frecuentes</a></li>
+                                <li id="preg-1"><a href="#pueden-despedirme" class="active"><span class="nav-num">1</span> ¿Pueden despedirme estando de licencia?</a></li>
+                                <li id="preg-2"><a href="#que-te-corresponde"><span class="nav-num">2</span> Qué te corresponde cobrar</a></li>
+                                <li id="preg-3"><a href="#art-213"><span class="nav-num">3</span> El pago extra del art. 213 LCT</a></li>
+                                <li id="preg-4"><a href="#despido-discriminatorio"><span class="nav-num">4</span> Si el despido es discriminatorio</a></li>
+                                <li id="preg-5"><a href="#periodo-de-prueba"><span class="nav-num">5</span> Si estabas en período de prueba</a></li>
+                                <li id="preg-6"><a href="#la-art-sigue"><span class="nav-num">6</span> La ART sigue cubriendo tu accidente</a></li>
+                                <li id="preg-7"><a href="#que-hacer"><span class="nav-num">7</span> Qué hacer paso a paso</a></li>
+                                <li id="preg-8"><a href="#errores"><span class="nav-num">8</span> Errores que complican tu reclamo</a></li>
+                                <li id="preg-9"><a href="#preguntas-frecuentes"><span class="nav-num">9</span> Preguntas frecuentes</a></li>
                             </ul>
                         </nav>
                     </details>

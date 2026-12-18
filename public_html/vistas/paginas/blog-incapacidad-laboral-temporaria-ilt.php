@@ -41,14 +41,14 @@ $FuentesNormativasBlog = 'Ley 24.557 (Riesgos del Trabajo), art. 7 y art. 13 de 
                         <summary class="sidebar-titulo" id="que-es-guia">En esta guía</summary>
                         <nav class="sidebar-nav">
                             <ul>
-                                <li id="preg-1"><a href="#que-es-ilt" class="active"><span class="nav-num">1</span> 🏥 ¿Qué es la ILT?</a></li>
-                                <li id="preg-2"><a href="#cuanto-dura"><span class="nav-num">2</span> ⏱️ ¿Cuánto puede durar?</a></li>
-                                <li id="preg-3"><a href="#cuanto-cobras"><span class="nav-num">3</span> 💰 ¿Cuánto tenés que cobrar?</a></li>
-                                <li id="preg-4"><a href="#quien-paga"><span class="nav-num">4</span> 🏢 Quién paga la ILT</a></li>
-                                <li id="preg-5"><a href="#diferencia-indemnizacion"><span class="nav-num">5</span> ⚖️ No es la indemnización final</a></li>
-                                <li id="preg-6"><a href="#si-art-no-paga"><span class="nav-num">6</span> ⚠️ Si la ART no paga o paga de menos</a></li>
-                                <li id="preg-7"><a href="#errores"><span class="nav-num">7</span> 🛑 Errores que te perjudican</a></li>
-                                <li id="preg-8"><a href="#preguntas-frecuentes"><span class="nav-num">8</span> ❓ Preguntas frecuentes</a></li>
+                                <li id="preg-1"><a href="#que-es-ilt" class="active"><span class="nav-num">1</span> ¿Qué es la ILT?</a></li>
+                                <li id="preg-2"><a href="#cuanto-dura"><span class="nav-num">2</span> ¿Cuánto puede durar?</a></li>
+                                <li id="preg-3"><a href="#cuanto-cobras"><span class="nav-num">3</span> ¿Cuánto tenés que cobrar?</a></li>
+                                <li id="preg-4"><a href="#quien-paga"><span class="nav-num">4</span> Quién paga la ILT</a></li>
+                                <li id="preg-5"><a href="#diferencia-indemnizacion"><span class="nav-num">5</span> No es la indemnización final</a></li>
+                                <li id="preg-6"><a href="#si-art-no-paga"><span class="nav-num">6</span> Si la ART no paga o paga de menos</a></li>
+                                <li id="preg-7"><a href="#errores"><span class="nav-num">7</span> Errores que te perjudican</a></li>
+                                <li id="preg-8"><a href="#preguntas-frecuentes"><span class="nav-num">8</span> Preguntas frecuentes</a></li>
                             </ul>
                         </nav>
                     </details>

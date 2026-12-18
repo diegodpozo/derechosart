@@ -55,7 +55,7 @@
                     include __DIR__ . '/../componentes/cta-whatsapp.php';
                 ?>
 
-                <p class="mt-20 fs-07 txt-gris-medio centro parpadeo-sidebar">Solo cobramos si vos cobrás.</p>
+                <p class="mt-20 fs-07 txt-gris-medio centro parpadeo-sidebar">✅ Solo cobramos si vos cobrás.</p>
             </section>
         </aside>
 
@@ -63,18 +63,18 @@
             <section class="articulo-contenido-texto mt-50">
 
                 <section class="seccion-bloque border-bottom pb-30 mb-40">
-                    <p class="fs-11 lh-16"><strong>Respuesta corta:</strong> en la provincia de Córdoba funcionan las Comisiones Médicas <strong>N° 5</strong> (Ciudad de Córdoba, con delegaciones en San Francisco y Villa Dolores), <strong>N° 6</strong> (Villa María, con delegaciones en Bell Ville y Río Tercero) y <strong>N° 33</strong> (segunda circunscripción judicial, con delegación en Laboulaye). Si no estás de acuerdo con el dictamen, en Córdoba la revisión se hace ante la <strong>Justicia laboral provincial</strong> dentro de los plazos que fija la normativa local. Conviene consultar apenas te notifican.</p>
+                    <p class="fs-11 lh-16"><strong>&#128161; Respuesta corta:</strong> en la provincia de Córdoba funcionan las Comisiones Médicas <strong>N° 5</strong> (Ciudad de Córdoba, con delegaciones en San Francisco y Villa Dolores), <strong>N° 6</strong> (Villa María, con delegaciones en Bell Ville y Río Tercero) y <strong>N° 33</strong> (segunda circunscripción judicial, con delegación en Laboulaye). Si no estás de acuerdo con el dictamen, en Córdoba la revisión se hace ante la <strong>Justicia laboral provincial</strong> dentro de los plazos que fija la normativa local. Conviene consultar apenas te notifican.</p>
                 </section>
 
                 <section id="que-es" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-1"><span class="num-sec">1</span> Por qué existe la Comisión Médica</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-1"><span class="num-sec">1</span> 🏛️ Por qué existe la Comisión Médica</a></h2>
                     <p>La Comisión Médica es un organismo de la SRT donde se resuelven los reclamos del trabajador accidentado antes de ir a juicio. Ahí se define, por ejemplo, el porcentaje de incapacidad, si el alta fue correcta o si hay secuelas vinculadas al accidente.</p>
                     <p class="mt-20">En Córdoba interviene porque la provincia adhirió al sistema mediante la Ley provincial 10.456. Por eso, el trámite médico-administrativo pasa primero por la Comisión Médica que te corresponde.</p>
                     <a href="#que-es-guia" class="link-volver-indice mt-30">Volver al índice ↑</a>
                 </section>
 
                 <section id="cual-corresponde" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-2"><span class="num-sec">2</span> Qué Comisión Médica te corresponde</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-2"><span class="num-sec">2</span> 📍 Qué Comisión Médica te corresponde</a></h2>
                     <p>La competencia sigue el mapa judicial de la provincia. Si tenés dudas sobre cuál te toca, conviene verificarlo antes de iniciar el trámite.</p>
 
                     <table class="custom-table-blog mt-20" aria-label="Comisiones médicas de Córdoba por sede y delegaciones">
@@ -106,13 +106,13 @@
 
                     <p class="mt-20">La sede de la CM 5 en Córdoba capital atiende en Rivadavia 765/767. Podés ver la dirección y cómo llegar en la página de <a href="<?= BASE_URL ?>comisiones-medicas#cordoba">Comisiones Médicas de Córdoba</a>.</p>
                     <section class="tip-blog mt-30 p-20 bg-gris border-radius-15 flex-start gap-20">
-                        <p class="m-0 fs-09"><strong>Antes de iniciar:</strong> confirmá la sede según tu domicilio o lugar de trabajo. Presentarte en la comisión equivocada puede hacerte perder tiempo.</p>
+                        <p class="m-0 fs-09"><strong>&#128205; Antes de iniciar:</strong> confirmá la sede según tu domicilio o lugar de trabajo. Presentarte en la comisión equivocada puede hacerte perder tiempo.</p>
                     </section>
                     <a href="#que-es-guia" class="link-volver-indice mt-30">Volver al índice ↑</a>
                 </section>
 
                 <section id="que-llevar" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-3"><span class="num-sec">3</span> Qué llevar al turno</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-3"><span class="num-sec">3</span> 📂 Qué llevar al turno</a></h2>
                     <p>No vayas “de memoria”: llevar la documentación ordenada ayuda a que el caso quede bien planteado.</p>
                     <ul class="lista-check mt-20">
                         <li><strong>DNI.</strong></li>
@@ -127,7 +127,7 @@
                 </section>
 
                 <section id="como-es-tramite" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-4"><span class="num-sec">4</span> Cómo es el trámite, en pocas palabras</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-4"><span class="num-sec">4</span> 📝 Cómo es el trámite, en pocas palabras</a></h2>
                     <ol class="lista-numerada mt-20">
                         <li class="mb-20"><strong>Se inicia el trámite.</strong> Puede ser por divergencia en el alta, determinación de incapacidad u otra diferencia con la ART.</li>
                         <li class="mb-20"><strong>Te citan a examen y audiencia médica.</strong> Podés aportar tus propios estudios y antecedentes.</li>
@@ -139,7 +139,7 @@
                 </section>
 
                 <section id="si-no-estas-de-acuerdo" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-5"><span class="num-sec">5</span> Si no estás de acuerdo con el dictamen</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-5"><span class="num-sec">5</span> ⚖️ Si no estás de acuerdo con el dictamen</a></h2>
                     <p>En Córdoba, la revisión judicial del dictamen se presenta ante la <strong>Justicia laboral de la Provincia de Córdoba</strong>, no ante la Justicia federal. La Ley provincial 10.456 y el Código Procesal del Trabajo (Ley 7987) fijan las reglas y plazos procesales aplicables.</p>
                     <p class="mt-20">Como los plazos son acotados y pueden variar según la actuación, revisá el dictamen con un abogado apenas te lo notifiquen. Si dejás pasar el tiempo, podés perder la vía de reclamo.</p>
                     <p class="mt-20">También podés ver <a href="<?= BASE_URL ?>blog/como-apelar-dictamen-comision-medica">cómo apelar el dictamen de la Comisión Médica</a>.</p>
@@ -147,14 +147,14 @@
                 </section>
 
                 <section id="ayuda-cordoba" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-6"><span class="num-sec">6</span> ¿Podemos ayudarte en Córdoba?</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-6"><span class="num-sec">6</span> 💬 ¿Podemos ayudarte en Córdoba?</a></h2>
                     <p>Tenemos oficina en Córdoba: 27 de Abril 276. También podemos asesorarte de forma virtual. Si necesitás revisar un alta, un porcentaje o un dictamen, <a href="<?= BASE_URL ?>contacto">escribinos</a> y vemos tu caso.</p>
                     <p class="mt-20">También podés consultar la guía general de <a href="<?= BASE_URL ?>abogados-art-cordoba">abogados ART en Córdoba</a>.</p>
                     <a href="#que-es-guia" class="link-volver-indice mt-30">Volver al índice ↑</a>
                 </section>
 
                 <section id="preguntas-frecuentes" class="seccion-bloque">
-                    <h2 class="titulo-seccion-blog"><a href="#preg-7"><span class="num-sec">7</span> Preguntas frecuentes</a></h2>
+                    <h2 class="titulo-seccion-blog"><a href="#preg-7"><span class="num-sec">7</span> ❓ Preguntas frecuentes</a></h2>
 
                     <div class="lista-faq-blog">
                         <details class="faq-item mb-15">
@@ -208,19 +208,14 @@
                     $margen_top = "1.5";
                     include __DIR__ . '/../componentes/cta-whatsapp.php';
                 ?>
-                        <footer class="cta-whatsapp-boton-contenedor">
-                            <a href="https://wa.me/5491124786144" target="_blank" rel="noopener" class="cta-whatsapp-boton-link">ESCRIBINOS <svg class="svg-inline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 89.4c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></svg></a>
-                        </footer>
-                    </section>
-                </section>
-
-                <?php
-                    $FuentesNormativasBlog = 'Ley 24.557 (LRT), Ley 27.348, Ley provincial 10.456 (Córdoba), Código Procesal del Trabajo de Córdoba (Ley 7987) y normativa SRT aplicable.';
-                    include __DIR__ . '/../componentes/bloque-autor.php';
-                ?>
 
             </section>
         </article>
+
+        <?php
+            $FuentesNormativasBlog = 'Ley 24.557 (LRT), Ley 27.348, Ley provincial 10.456 (Córdoba), Código Procesal del Trabajo de Córdoba (Ley 7987) y normativa SRT aplicable.';
+            include __DIR__ . '/../componentes/bloque-autor.php';
+        ?>
 
     </section>
 </main>

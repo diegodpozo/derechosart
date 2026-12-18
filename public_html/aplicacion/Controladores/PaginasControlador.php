@@ -788,6 +788,33 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'me-despidieron-estando-enfermo-enfermedad-inculpable-derechos',
+                'vista' => 'blog-me-despidieron-estando-enfermo-enfermedad-inculpable-derechos',
+                'seo_slug' => 'blog-me-despidieron-estando-enfermo-enfermedad-inculpable-derechos',
+                'categoria' => 'Despidos',
+                'fecha_publicacion' => '2026-12-16T13:00:00-03:00',
+                'fecha_modificacion' => '2026-12-16T13:00:00-03:00',
+                'autor' => 'athina-pereyra',
+            ],
+            [
+                'slug' => 'me-despidieron-en-periodo-de-prueba-puedo-reclamar',
+                'vista' => 'blog-me-despidieron-en-periodo-de-prueba-puedo-reclamar',
+                'seo_slug' => 'blog-me-despidieron-en-periodo-de-prueba-puedo-reclamar',
+                'categoria' => 'Despidos',
+                'fecha_publicacion' => '2026-12-16T12:00:00-03:00',
+                'fecha_modificacion' => '2026-12-16T12:00:00-03:00',
+                'autor' => 'athina-pereyra',
+            ],
+            [
+                'slug' => 'comision-medica-cordoba-guia',
+                'vista' => 'blog-comision-medica-cordoba',
+                'seo_slug' => 'blog-comision-medica-cordoba',
+                'categoria' => 'Comisión médica',
+                'fecha_publicacion' => '2026-12-16T11:00:00-03:00',
+                'fecha_modificacion' => '2026-12-16T11:00:00-03:00',
+                'autor' => 'nair-chemes',
+            ],
+            [
                 'slug' => 'me-obligan-a-renunciar-despido-indirecto',
                 'vista' => 'blog-me-obligan-a-renunciar-despido-indirecto',
                 'seo_slug' => 'blog-me-obligan-a-renunciar-despido-indirecto',
@@ -902,15 +929,6 @@ class PaginasControlador {
                 'categoria' => 'Despidos',
                 'fecha_publicacion' => '2026-10-30T09:00:00-03:00',
                 'fecha_modificacion' => '2026-10-30T09:00:00-03:00',
-                'autor' => 'athina-pereyra',
-            ],
-            [
-                'slug' => 'comision-medica-cordoba-guia',
-                'vista' => 'blog-comision-medica-cordoba',
-                'seo_slug' => 'blog-comision-medica-cordoba',
-                'categoria' => 'Comisión médica',
-                'fecha_publicacion' => '2026-12-16T11:00:00-03:00',
-                'fecha_modificacion' => '2026-12-16T11:00:00-03:00',
                 'autor' => 'athina-pereyra',
             ],
             [

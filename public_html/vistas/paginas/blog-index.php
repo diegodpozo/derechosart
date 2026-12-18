@@ -20,10 +20,48 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - DESPIDO ESTANDO ENFERMO (ENFERMEDAD INCULPABLE) -->
+            <article class="blog-card blog-card-despidos">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">&#129658;</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Despidos') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/me-despidieron-estando-enfermo-enfermedad-inculpable-derechos">Me despidieron estando enfermo: qué derechos tenés (enfermedad inculpable)</a>
+                    </h2>
+                    <p class="blog-card-excerpt">Si te despidieron con licencia por enfermedad inculpable, la LCT prevé indemnizaciones y salarios. Qué hacer y cuándo puede haber discriminación.</p>
+                    <section class="blog-card-meta" aria-label="Datos del art&iacute;culo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Diciembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 6 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer art&iacute;culo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
+            <!-- ARTICULO - DESPIDO EN PERIODO DE PRUEBA -->
+            <article class="blog-card blog-card-despidos">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">&#128188;</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Despidos') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/me-despidieron-en-periodo-de-prueba-puedo-reclamar">Me despidieron en período de prueba: ¿puedo reclamar?</a>
+                    </h2>
+                    <p class="blog-card-excerpt">Qué te tienen que pagar, cuánto dura el período de prueba y en qué casos podés reclamar aunque no corresponda indemnización por antigüedad.</p>
+                    <section class="blog-card-meta" aria-label="Datos del art&iacute;culo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Diciembre 2026</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 6 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer art&iacute;culo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - COMISION MEDICA CORDOBA -->
             <article class="blog-card blog-card-cm">
                 <figure class="blog-card-img" aria-hidden="true">
-                    <span class="blog-card-icon"><?= render_icon('hospital-regular') ?></span>
+                    <span class="blog-card-icon">&#127973;</span>
                 </figure>
                 <section class="blog-card-body">
                     <?= renderTagBlog('Comisión médica') ?>

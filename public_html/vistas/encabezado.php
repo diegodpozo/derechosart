@@ -254,6 +254,10 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaAltaReincorporacion(); ?></script>
         <?php elseif(strpos($ruta_blog, 'cuanto-cobra-abogado-accidente-laboral') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaHonorariosAbogado(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'me-despidieron-en-periodo-de-prueba') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaPeriodoDePruebaDespido(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'me-despidieron-estando-enfermo') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaDespidoEnfermedadInculpable(); ?></script>
         <?php elseif(strpos($ruta_blog, 'me-obligan-a-renunciar-despido-indirecto') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaMeObliganARenunciarDespidoIndirecto(); ?></script>
         <?php elseif(strpos($ruta_blog, 'despido-con-licencia-por-accidente') !== false): ?>
@@ -270,6 +274,8 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaComision('caba'); ?></script>
         <?php elseif(strpos($ruta_blog, 'comision-medica-la-plata') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaComision('la-plata'); ?></script>
+        <?php elseif(strpos($ruta_blog, 'comision-medica-cordoba-guia') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaComisionCordobaGuia(); ?></script>
         <?php elseif(strpos($ruta_blog, 'comision-medica-cordoba') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaComision('cordoba'); ?></script>
         <?php elseif(strpos($ruta_blog, 'comision-medica-rosario') !== false): ?>

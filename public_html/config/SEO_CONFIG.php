@@ -330,6 +330,18 @@ $SEO_PAGES = [
         'descripcion' => 'Si te presionan para renunciar, no firmes. Qué es el despido indirecto, cuándo corresponde y cómo reclamar sin perder la indemnización.',
         'keywords' => 'me obligan a renunciar, despido indirecto, renuncia forzada, presion para renunciar, como reclamar despido indirecto, indemnizacion despido indirecto, telegrama despido indirecto, art 242 lct, art 246 lct'
     ],
+
+    'blog-me-despidieron-en-periodo-de-prueba-puedo-reclamar' => [
+        'titulo' => 'Despido en período de prueba: qué podés reclamar',
+        'descripcion' => 'Te despidieron en período de prueba. Qué te tienen que pagar, cuánto dura y cuándo podés reclamar aunque no haya indemnización.',
+        'keywords' => 'despido periodo de prueba, me despidieron en periodo de prueba, liquidacion periodo de prueba, periodo de prueba art 92 bis lct, despido sin indemnizacion periodo de prueba'
+    ],
+
+    'blog-me-despidieron-estando-enfermo-enfermedad-inculpable-derechos' => [
+        'titulo' => 'Me despidieron estando enfermo: derechos 2026',
+        'descripcion' => 'Si te despidieron con licencia por enfermedad inculpable, la LCT prevé indemnizaciones y salarios. Qué hacer y cuándo reclamar.',
+        'keywords' => 'despido estando enfermo, enfermedad inculpable despido, art 208 lct, art 213 lct, licencia por enfermedad despido argentina, despido discriminatorio enfermedad'
+    ],
     'blog-despidos-en-negro' => [
         'titulo' => 'Despido en Negro: qué Indemnización Cobrás | 2026',
         'descripcion' => 'Te despidieron trabajando en negro: qué rubros podés reclamar, cálculo sobre tu salario real y telegrama laboral gratuito paso a paso.',
@@ -1599,8 +1611,28 @@ function GenerarSchemaArticuloBlog($Titulo, $Descripcion, $Canonical, $FechaPubl
         'nair-chemes' => [
             '@type' => 'Person',
             'name' => 'Dra. Nair Chemes',
+            'honorificPrefix' => 'Dra.',
             'jobTitle' => 'Experta en Accidentes y Enfermedades Profesionales',
-            'knowsAbout' => ['Derecho Laboral', 'Enfermedades Profesionales', 'Comisiones Médicas']
+            'url' => SITE_URL . 'quienes-somos',
+            'knowsAbout' => ['Derecho Laboral', 'Enfermedades Profesionales', 'Comisiones Médicas'],
+            'hasCredential' => [
+                [
+                    '@type' => 'EducationalOccupationalCredential',
+                    'credentialCategory' => 'Matrícula Profesional',
+                    'name' => 'Col. Ab. Rosario Libro 47 F° 365'
+                ],
+                [
+                    '@type' => 'EducationalOccupationalCredential',
+                    'credentialCategory' => 'Matrícula Profesional',
+                    'name' => 'Mat. Federal T° 404 F° 503'
+                ]
+            ],
+            'worksFor' => [
+                '@type' => 'Organization',
+                '@id' => SITE_URL . '#organization',
+                'name' => SITE_NAME,
+                'url' => SITE_URL
+            ]
         ],
         'maria-jose-zalazar' => [
             '@type' => 'Person',
@@ -3039,11 +3071,58 @@ function generateBlogFAQSchemaRechazo(): string {
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 }
 
-/**
- * FUNCTION: generateBlogFAQSchemaComision
- * FAQ SPECIFICO DE LOS POSTS DE COMISIONES MEDICAS LOCALES (NEUQUEN / CIPOLLETTI)
- * LAS RESPUESTAS COINCIDEN EXACTAMENTE CON EL FAQ VISIBLE DE CADA POST.
- */
+function generateBlogFAQSchemaPeriodoDePruebaDespido(): string {
+    $faq = [
+        ['q' => '¿Puedo reclamar si me despidieron en período de prueba?', 'a' => 'Sí. Aunque no corresponda la indemnización por antigüedad, podés reclamar días trabajados, SAC y vacaciones proporcionales. Si no estabas registrado desde el primer día, el período de prueba no vale y el despido se puede reclamar como despido sin causa (art. 92 bis, LCT).'],
+        ['q' => '¿Cuánto dura el período de prueba en Argentina?', 'a' => 'Seis meses en el contrato por tiempo indeterminado. Los convenios colectivos pueden ampliarlo hasta 8 meses en empresas de 6 a 100 trabajadores y hasta 1 año en empresas de hasta 5 trabajadores (art. 92 bis, LCT).'],
+        ['q' => '¿Me tienen que dar preaviso si me despiden en período de prueba?', 'a' => 'El art. 92 bis de la LCT permite extinguir la relación durante la prueba sin expresión de causa y sin indemnización con motivo de la extinción. Cómo se aplica en tu caso concreto también depende de tu convenio y de la documentación laboral, por eso conviene revisar la liquidación antes de firmar.'],
+        ['q' => '¿Pueden usarme el período de prueba más de una vez?', 'a' => 'No. El empleador no puede contratar a la misma persona más de una vez usando el período de prueba. Si lo hace, se considera que renunció a él (art. 92 bis, LCT).'],
+        ['q' => '¿Qué pasa si me despiden estando de baja por un accidente en período de prueba?', 'a' => 'La ART debe cubrirte igual desde el primer día. Un despido durante una licencia por accidente tiene consecuencias particulares, por eso conviene consultar antes de firmar o aceptar nada.'],
+    ];
+    $mainEntity = [];
+    foreach ($faq as $item) {
+        $mainEntity[] = [
+            '@type' => 'Question',
+            'name' => $item['q'],
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $item['a'],
+            ],
+        ];
+    }
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => $mainEntity,
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+}
+
+function generateBlogFAQSchemaDespidoEnfermedadInculpable(): string {
+    $faq = [
+        ['q' => '¿Pueden despedirme mientras estoy de licencia por enfermedad?', 'a' => 'Pueden hacerlo, pero tiene consecuencias. Si te despiden durante el plazo de licencia paga por enfermedad inculpable, el empleador debe pagar las indemnizaciones por despido sin causa y además los salarios que faltaban hasta el vencimiento de ese plazo o hasta tu alta médica, lo que ocurra primero (art. 213, LCT).'],
+        ['q' => '¿Cuánto tiempo me tienen que pagar si estoy enfermo?', 'a' => 'Depende de tu antigüedad y de tus cargas de familia: 3 meses si tenés menos de 5 años de antigüedad y 6 meses si tenés más de 5 años; con cargas de familia, 6 y 12 meses respectivamente (art. 208, LCT). Si tu antigüedad es justo de 5 años, conviene revisar el cómputo concreto.'],
+        ['q' => '¿Qué es la reserva del puesto?', 'a' => 'Es la obligación del empleador de conservarte el puesto durante un año después de vencido el plazo de licencia paga, sin pagarte sueldo (art. 211, LCT). Vencido ese año, la relación subsiste hasta que alguna de las partes notifique la rescisión.'],
+        ['q' => '¿Mi despido por enfermedad puede ser discriminatorio?', 'a' => 'Puede serlo si el motivo real fue tu enfermedad o una condición de salud vinculada a un motivo protegido. En ese caso se puede reclamar por discriminación (Ley 23.592 y, según el caso, art. 245 bis LCT). Hay que reunir pruebas y no hay un resultado automático.'],
+        ['q' => '¿Y si mi enfermedad se originó en el trabajo?', 'a' => 'Entonces aplica el régimen de riesgos del trabajo (ART), no el de enfermedad inculpable. Tenés derecho a cobertura médica y prestaciones según corresponda.'],
+    ];
+    $mainEntity = [];
+    foreach ($faq as $item) {
+        $mainEntity[] = [
+            '@type' => 'Question',
+            'name' => $item['q'],
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $item['a'],
+            ],
+        ];
+    }
+    return json_encode([
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => $mainEntity,
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+}
+
 function generateBlogFAQSchemaComision(string $sede = 'neuquen'): string {
     $datos = datosComisionesMedicasBlog();
     if (!isset($datos[$sede])) {
@@ -4208,6 +4287,54 @@ function generateBlogFAQSchemaIngresoBase(): string {
             ]
         ]
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+}
+
+/**
+ * FAQ SCHEMA PARA GUIA COMISION MEDICA CORDOBA (PREGUNTAS VISIBLES EN LA VISTA)
+ */
+function generateBlogFAQSchemaComisionCordobaGuia(): string {
+    $preguntas = [
+        [
+            'name' => '¿Cuántas Comisiones Médicas hay en Córdoba?',
+            'text' => 'Funcionan la CM N° 5 (Ciudad de Córdoba, con delegaciones en San Francisco y Villa Dolores), la CM N° 6 (Villa María, con delegaciones en Bell Ville y Río Tercero) y la CM N° 33 (segunda circunscripción judicial, con delegación en Laboulaye).'
+        ],
+        [
+            'name' => '¿Cuál es la Comisión Médica de Córdoba capital?',
+            'text' => 'La Comisión Médica N° 5, con asiento en la ciudad de Córdoba. Atiende en Rivadavia 765/767, de lunes a viernes de 8 a 15 h.'
+        ],
+        [
+            'name' => '¿Qué fuero revisa el dictamen en Córdoba?',
+            'text' => 'La Justicia laboral de la Provincia de Córdoba, no la Justicia federal. Por eso conviene actuar con asesoramiento apenas te notifican la resolución.'
+        ],
+        [
+            'name' => '¿Es obligatorio ir con abogado a la Comisión Médica?',
+            'text' => 'Sí. El patrocinio letrado es obligatorio (art. 1, Ley 27.348). Los honorarios se cobran sobre el resultado obtenido.'
+        ],
+        [
+            'name' => '¿Qué hago si no estoy de acuerdo con el porcentaje de incapacidad?',
+            'text' => 'Podés cuestionar el dictamen dentro de los plazos legales. Revisá el porcentaje y las secuelas con un abogado antes de firmar o dejar vencer el plazo.'
+        ]
+    ];
+
+    $mainEntity = array_map(function($p) {
+        return [
+            '@type' => 'Question',
+            'name' => $p['name'],
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $p['text']
+            ]
+        ];
+    }, $preguntas);
+
+    $schema = [
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => $mainEntity
+    ];
+
+    $json = json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+    return str_replace('</', '<\/', $json);
 }
 
 ?>

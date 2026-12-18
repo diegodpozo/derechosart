@@ -41,13 +41,13 @@ $FuentesNormativasBlog = 'Ley 23.789 (Telegrama Gratuito), Ley 20.744 de Contrat
                         <summary class="sidebar-titulo" id="que-es-guia">En esta guía</summary>
                         <nav class="sidebar-nav">
                             <ul>
-                                <li id="preg-1"><a href="#que-es-telegrama" class="active"><span class="nav-num">1</span> 📨 ¿Qué es el telegrama?</a></li>
-                                <li id="preg-2"><a href="#cuando-mandarlo"><span class="nav-num">2</span> ⏳ ¿Cuándo mandarlo?</a></li>
-                                <li id="preg-3"><a href="#modelos-accidente"><span class="nav-num">3</span> 🏥 Accidente y constancias</a></li>
-                                <li id="preg-4"><a href="#modelos-despido"><span class="nav-num">4</span> 📄 Despido y reincorporación</a></li>
-                                <li id="preg-5"><a href="#como-enviarlo"><span class="nav-num">5</span> ⚠️ Acusación de abandono</a></li>
-                                <li id="preg-6"><a href="#errores-fatales"><span class="nav-num">6</span> 🚫 Riesgos al comunicarte</a></li>
-                                <li id="preg-7"><a href="#preguntas-frecuentes"><span class="nav-num">7</span> ❓ Preguntas frecuentes</a></li>
+                                <li id="preg-1"><a href="#que-es-telegrama" class="active"><span class="nav-num">1</span> ¿Qué es el telegrama?</a></li>
+                                <li id="preg-2"><a href="#cuando-mandarlo"><span class="nav-num">2</span> ¿Cuándo mandarlo?</a></li>
+                                <li id="preg-3"><a href="#modelos-accidente"><span class="nav-num">3</span> Accidente y constancias</a></li>
+                                <li id="preg-4"><a href="#modelos-despido"><span class="nav-num">4</span> Despido y reincorporación</a></li>
+                                <li id="preg-5"><a href="#como-enviarlo"><span class="nav-num">5</span> Acusación de abandono</a></li>
+                                <li id="preg-6"><a href="#errores-fatales"><span class="nav-num">6</span> Riesgos al comunicarte</a></li>
+                                <li id="preg-7"><a href="#preguntas-frecuentes"><span class="nav-num">7</span> Preguntas frecuentes</a></li>
                             </ul>
                         </nav>
                     </details>
