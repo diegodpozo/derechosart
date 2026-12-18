@@ -255,6 +255,9 @@ class PaginasControlador {
     private function renderLandingEspecialCabaGba(string $tipoLanding): void {
         $contenidoZonas = cargarZonasContenido();
         $slugPuro = 'caba-y-gba';
+        if ($tipoLanding !== 'despidos' && !defined('ZONA_H1_ESPECIAL')) {
+            define('ZONA_H1_ESPECIAL', 'Abogados de ART en CABA y GBA especialistas en accidentes de trabajo');
+        }
         $seoSlug = ($tipoLanding === 'despidos') ? 'abogados-despidos-caba-y-gba' : 'abogados-art-caba-y-gba';
 
         if (!defined("ZONA_TIPO")) define("ZONA_TIPO", $tipoLanding);

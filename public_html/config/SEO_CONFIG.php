@@ -246,8 +246,8 @@ $SEO_PAGES = [
     ],
     'abogados-art-caba-y-gba' => [
         'titulo' => 'Abogados de ART en CABA y GBA | Sedes y Reclamos SRT',
-        'descripcion' => 'Estudio jurídico especialista en accidentes de trabajo y ART en CABA y GBA (Ayacucho 283). Defendemos tu reclamo ante CM 10 y delegaciones GBA. Consulta gratis.',
-        'keywords' => 'abogados art caba y gba, abogado accidente de trabajo caba, comision medica 10 caba, abogados laborales gba, reclamo art caba'
+        'descripcion' => 'Abogados de ART en CABA (Ayacucho 283) y GBA. Reclamos ante CM 10, CM 10L y Justicia Nacional del Trabajo. Cobramos solo si ganás. Consulta gratis.',
+        'keywords' => 'abogados art caba, abogados art caba y gba, abogado accidente de trabajo caba, comision medica 10 caba, abogados laborales caba, reclamo art caba'
     ],
     'abogados-despidos-caba-y-gba' => [
         'titulo' => 'Abogados de Despidos en CABA y GBA | Liquidación 2026',
