@@ -571,6 +571,7 @@
 
             <!-- CABA -->
             <h3 class="region-header mt-40" id="caba"><a href="#top">Buenos Aires (CABA)</a></h3>
+            <p class="mb-20 txt-gris">Para conocer en detalle cómo elegir sede, documentación y pasos previos en la Ciudad de Buenos Aires, consultá nuestra <a href="<?= BASE_URL ?>blog/comision-medica-caba-guia" class="link-underline">Guía completa de la Comisión Médica 10 de CABA</a>.</p>
             <section class="sedes-grid">
                 <article class="sede-card">
                     <h3>COMISIÓN MÉDICA CABA — SEDE CENTRAL</h3>

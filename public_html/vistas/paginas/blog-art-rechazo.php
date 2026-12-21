@@ -17,7 +17,7 @@
                 <span class="tag-categoria bg-amarillo mb-15">RECHAZO ART</span>
                 <h1 class="articulo-titulo">La ART rechazó mi accidente laboral: qué hacer paso a paso</h1>
 
-                <p class="articulo-lead">Recibiste una carta documento o un llamado diciéndote que la ART no reconoce tu accidente. Es el momento más angustiante del proceso — y también el momento donde más gente comete errores que les cuestan la indemnización. Acá te explicamos exactamente qué pasa, qué podés hacer y por qué el caso todavía no está perdido. <span class="subrayado-amarillo">Sin palabras difíciles.</span></p>
+                <p class="articulo-lead">¿La ART rechazó tu accidente laboral? Recibir una carta documento o un llamado diciendo que no te cubren es angustiante, pero el caso no está perdido. Acá te explicamos <strong>qué hacer si la ART rechaza el accidente</strong>, cuáles son los plazos para impugnar y cómo defender tu indemnización. <span class="subrayado-amarillo">Sin palabras difíciles.</span></p>
 
                 <div class="grid-caracteristicas-articulo mt-40">
                     <div class="char-item">

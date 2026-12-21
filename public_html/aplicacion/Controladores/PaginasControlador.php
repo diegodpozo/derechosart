@@ -281,11 +281,13 @@ class PaginasControlador {
     }
 
     public function LandingEspecialDespidos() {
-        $this->renderLandingEspecialCabaGba('despidos');
+        header("Location: " . BASE_URL . "abogados-despidos-caba-y-gba", true, 301);
+        exit();
     }
 
     public function LandingEspecialAccidentes() {
-        $this->renderLandingEspecialCabaGba('accidentes');
+        header("Location: " . BASE_URL . "abogados-art-caba-y-gba", true, 301);
+        exit();
     }
 
     public function LandingZona($slug) {
@@ -333,6 +335,10 @@ class PaginasControlador {
         if ($tipo_landing === 'despidos' && $slug_puro !== 'caba-y-gba' && $slug_puro !== 'caba-o-gba') {
             header("Location: " . BASE_URL . "abogados-art-" . $slug_puro, true, 301);
             exit();
+        }
+
+        if ($tipo_landing !== 'despidos' && $slug_puro === 'caba-y-gba' && !defined('ZONA_H1_ESPECIAL')) {
+            define('ZONA_H1_ESPECIAL', 'Abogados de ART Especialistas en Accidentes de Trabajo en CABA y GBA');
         }
 
         // --- NOINDEX: NO APLICA PORQUE LAS 6 ZONAS PRINCIPALES SIEMPRE INDEXAN ---
@@ -1729,6 +1735,7 @@ No dejes pasar el tiempo. Muchos trámites tienen plazos legales, y actuar a tie
 
         <h3 class="mt-30">Documentación que conviene tener a mano</h3>
         <p class="txt-gris">DNI, historia clínica y estudios médicos, descripción de cómo ocurrió el hecho, datos del empleador y la ART, y la notificación del rechazo.</p>
+        <p class="mt-20"><a href="' . BASE_URL . 'blog/art-rechazo-accidente-laboral" class="link-underline">Ver guía completa paso a paso si la ART rechazó tu accidente</a>.</p>
     </section>
 </section>'
             ],

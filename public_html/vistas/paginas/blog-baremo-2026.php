@@ -15,9 +15,9 @@
                 </nav>
 
                 <span class="tag-categoria bg-amarillo mb-15">BAREMO 2026</span>
-                <h1 class="articulo-titulo">Baremo Laboral 2026: los porcentajes reales del Decreto 549/2025 y cómo defender tu incapacidad</h1>
+                <h1 class="articulo-titulo">Cómo funciona el Baremo Laboral del Decreto 549/2025 y cómo defender tu incapacidad</h1>
 
-                <p class="articulo-lead">Si tuviste un accidente de trabajo o una enfermedad profesional, hay un número que define todo: el porcentaje de incapacidad que te asignen. De ahí sale el monto de tu indemnización. Desde febrero de 2026 ese número se calcula con una tabla nueva, el Baremo Laboral del Decreto 549/2025, que reemplazó a la que se usaba desde 1996. Repasamos el texto oficial completo y te mostramos, con los porcentajes reales de la norma, cómo se calcula tu caso y qué mirar para que no te liquiden de menos.</p>
+                <p class="articulo-lead">Si tuviste un accidente de trabajo o una enfermedad profesional, hay un número que define todo: el porcentaje de incapacidad que te asignen. Desde febrero de 2026 se aplica el Decreto 549/2025, que reemplazó al listado de 1996. Acá te explicamos cómo se calcula paso a paso con ejemplos reales; si buscás consultar directamente los valores por lesión, entrá a nuestra <a href="<?= BASE_URL ?>tabla-incapacidad" class="link-underline">tabla oficial de incapacidades laborales 2026</a>.</p>
 
                 <div class="grid-caracteristicas-articulo mt-40">
                     <div class="char-item">

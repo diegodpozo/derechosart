@@ -25,7 +25,11 @@
             }
             ?>
             <?php $esDespidosZona = (defined('ZONA_TIPO') && ZONA_TIPO === 'despidos'); $zona_tipo_h1 = $esDespidosZona ? 'Despidos' : 'Accidentes de Trabajo'; ?>
+            <?php if (defined('ZONA_H1_ESPECIAL')): ?>
+            <h1 class="titulo-hero"><?= htmlspecialchars(ZONA_H1_ESPECIAL, ENT_QUOTES, 'UTF-8') ?></h1>
+            <?php else: ?>
             <h1 class="titulo-hero">Abogados Especialistas en <?= $zona_tipo_h1 ?> <span class="subrayado-amarillo">en <?= defined('ZONA_NOMBRE_SEO') ? ZONA_NOMBRE_SEO : '' ?></span></h1>
+            <?php endif; ?>
             <p><strong>Estudio Jurídico Laboral en Argentina</strong><br><?= defined('ZONA_CONTENIDO_UNICO') ? ZONA_CONTENIDO_UNICO : '' ?></p>
 
             <a href="https://wa.me/5491124786144" target="_blank" class="btn btn-amarillo">

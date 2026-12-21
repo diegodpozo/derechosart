@@ -25,7 +25,7 @@
                 <!-- SECCION 1 -->
                 <div id="que-es-accidente" class="seccion-bloque">
                     <h2 class="titulo-seccion-blog"><a href="#preg-1"><span class="num-sec">1</span> Qué es un accidente laboral</a></h2>
-                    <p>Un <a href="<?= BASE_URL ?>accidentes-de-trabajo" style="color:inherit;text-decoration:none;">accidente laboral</a> es cualquier cosa que te pase de forma repentina mientras estás trabajando o haciendo algo que tu trabajo te pidió hacer, y que te cause una lesión.</p>
+                    <p>Un <a href="<?= BASE_URL ?>accidentes-de-trabajo" class="link-underline">accidente de trabajo</a> es cualquier cosa que te pase de forma repentina mientras estás trabajando o haciendo algo que tu trabajo te pidió hacer, y que te cause una lesión. Si necesitás representación ante la ART, conocé cómo trabajamos en nuestra página de <a href="<?= BASE_URL ?>accidentes-de-trabajo" class="link-underline">reclamos por accidentes laborales</a>.</p>
                     <p>No hace falta que sea algo espectacular. Puede ser una caída, un golpe, una quemadura o un sobreesfuerzo. Si pasó mientras trabajabas, puede estar cubierto por la ART de tu empleador.</p>
                     
                     <h4 class="mt-40 mb-0" style="font-size: 2.6em;">👇 Ejemplos frecuentes:</h4>

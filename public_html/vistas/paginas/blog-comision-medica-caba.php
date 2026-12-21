@@ -153,7 +153,7 @@
 
                     <p>Con la <strong>Ley 27.348</strong>, antes de ir a la Justicia tenés que pasar por la Comisión Médica Jurisdiccional. La opción se ejerce al iniciar el trámite y se puede tomar por dos caminos: el <strong>domicilio real del trabajador</strong> o el <strong>lugar donde presta tareas</strong>. En CABA eso simplifica todo, porque no hay que comparar entre comisiones: la CM 10 cubre toda la Ciudad.</p>
 
-                    <p class="mt-20">El punto que sí conviene pensar es el cruce con la Provincia. Si vivís en la Provincia de Buenos Aires pero trabajás en CABA, o al revés, tenés dos jurisdicciones posibles y la decisión que tomes al inicio del expediente es la que queda. No es un detalle menor: cambia la comisión que evalúa la incapacidad y el fuero que después revisa el caso.</p>
+                    <p class="mt-20">El punto que sí conviene pensar es el cruce con la Provincia. Si vivís en la Provincia de Buenos Aires pero trabajás en CABA, o al revés, tenés dos jurisdicciones posibles y la decisión que tomes al inicio del expediente es la que queda. No es un detalle menor: cambia la comisión que evalúa la incapacidad y el fuero que después revisa el caso. Podés consultar con nuestro equipo de <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y Capital Federal</a> antes de definir la sede.</p>
 
                     <div class="tip-blog mt-30 p-20 bg-gris border-radius-15 flex-start gap-20">
                         <div style="font-size: 2.6em;">ℹ️</div>

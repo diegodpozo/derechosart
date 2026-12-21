@@ -245,9 +245,9 @@ $SEO_PAGES = [
         'keywords' => 'abogados art caba, abogados art gba, accidente laboral caba, abogado de art, reclamos art caba, estudio jurídico art, comisión médica abogado'
     ],
     'abogados-art-caba-y-gba' => [
-        'titulo' => 'Abogados de ART en CABA y GBA | Sedes y Reclamos SRT',
-        'descripcion' => 'Abogados de ART en CABA (Ayacucho 283) y GBA. Reclamos ante CM 10, CM 10L y Justicia Nacional del Trabajo. Cobramos solo si ganás. Consulta gratis.',
-        'keywords' => 'abogados art caba, abogados art caba y gba, abogado accidente de trabajo caba, comision medica 10 caba, abogados laborales caba, reclamo art caba'
+        'titulo' => 'Abogados de ART en CABA y Capital Federal | Reclamos SRT',
+        'descripcion' => 'Abogados de ART en CABA y Capital Federal (Ayacucho 283) y GBA. Reclamos ante CM 10, CM 10L y Justicia Nacional del Trabajo. Consulta gratis.',
+        'keywords' => 'abogados art caba, abogados art capital federal, abogados especialistas en accidentes de trabajo capital federal, abogado accidente de trabajo caba, comision medica 10 caba'
     ],
     'abogados-despidos-caba-y-gba' => [
         'titulo' => 'Abogados de Despidos en CABA y GBA | Liquidación 2026',
@@ -275,9 +275,9 @@ $SEO_PAGES = [
         'keywords' => 'accidente laboral qué hacer, accidente in itinere indemnización, ART, riesgos del trabajo, SRT, Comisión Médica, incapacidad laboral'
     ],
     'blog-art-rechazo' => [
-        'titulo' => 'La ART rechazó mi accidente laboral: qué hacer | DerechosART',
-        'descripcion' => 'Si la ART rechazó tu accidente laboral, el caso no está perdido. Conocé los pasos para impugnar el rechazo, plazos y cómo reclamar tu indemnización.',
-        'keywords' => 'ART rechazó accidente laboral, rechazo ART qué hacer, impugnar rechazo ART, accidente de trabajo rechazado, Comisión Médica rechazo, reclamo ART Argentina 2026'
+        'titulo' => 'La ART rechazó mi accidente: qué hacer paso a paso',
+        'descripcion' => '¿La ART rechazó tu accidente laboral? Conocé qué hacer si la ART rechaza el accidente, los plazos para impugnar en la SRT y cómo reclamar.',
+        'keywords' => 'la art rechazo mi accidente, la ART rechazó mi accidente laboral, qué hacer si la ART rechaza el accidente, impugnar rechazo ART, rechazo siniestro ART'
     ],
     'blog-examen-comision-medica' => [
         'titulo' => 'Examen en Comisión Médica: Qué Preguntan y Guía',
@@ -290,9 +290,9 @@ $SEO_PAGES = [
         'keywords' => 'alta de la art con dolor, divergencia en el alta, alta medica art, impugnar alta art, comision medica alta art, reclamo art alta'
     ],
     'blog-baremo-2026' => [
-        'titulo' => 'Baremo Laboral 2026: porcentajes del Decreto 549/2025',
-        'descripcion' => 'El Baremo Laboral 2026 (Decreto 549/2025) cambió cómo se mide tu incapacidad. Conocé con porcentajes reales cómo se calcula tu indemnización.',
-        'keywords' => 'baremo laboral 2026, decreto 549/2025, tabla de incapacidades, porcentaje incapacidad ART, baremo accidente de trabajo, calculo indemnizacion ART'
+        'titulo' => 'Cómo funciona el Baremo 2026 (Decreto 549/2025) | Guía',
+        'descripcion' => 'Cómo se aplica el Baremo Laboral del Decreto 549/2025 en tu indemnización: fórmula, factores de ponderación y ejemplos reales de cálculo.',
+        'keywords' => 'como funciona baremo laboral, decreto 549/2025 explicado, calculo incapacidad ART, factores de ponderacion baremo, ejemplos baremo 2026'
     ],
     'blog-amputacion-dedo' => [
         'titulo' => '¿Cuánto Vale Cada Dedo de la Mano? Tabla y Montos ART 2026',

@@ -19,7 +19,7 @@
                 }
             ?>
             <h1 class="titulo-hero"><?php echo $h1_texto; ?> <span class="subrayado-amarillo">DerechosART</span></h1>
-            <p><strong>Abogadas Especialistas en ART y Derecho Laboral</strong><br>Más de 8 años de trayectoria defendiendo a trabajadores ante las <strong>Comisiones Médicas de la SRT</strong> y en reclamos por <a href="<?= BASE_URL ?>accidentes-de-trabajo" style="color:inherit;text-decoration:none;">accidentes laborales</a> y <a href="<?= BASE_URL ?>despidos" style="color:inherit;text-decoration:none;">despidos</a>. Atendemos en <?= enumerarZonasAtencion() ?> y en todo el país, de forma presencial o virtual.</p>
+            <p><strong>Abogadas Especialistas en ART y Derecho Laboral</strong><br>Más de 8 años de trayectoria defendiendo a trabajadores ante las <strong>Comisiones Médicas de la SRT</strong> y en reclamos por <a href="<?= BASE_URL ?>accidentes-de-trabajo" style="color:inherit;text-decoration:none;">accidentes laborales</a> y <a href="<?= BASE_URL ?>despidos" style="color:inherit;text-decoration:none;">despidos</a>. Atendemos con <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" style="color:inherit;text-decoration:underline;">abogados de ART en CABA y Capital Federal</a>, en <?= enumerarZonasAtencion() ?> y en todo el país, de forma presencial o virtual.</p>
             <a href="https://wa.me/5491124786144" target="_blank" class="btn btn-amarillo">
                 <?= render_icon('whatsapp', '', 'transform: scale(2.0);') ?> Contáctanos
             </a>
