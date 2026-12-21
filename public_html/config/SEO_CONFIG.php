@@ -337,6 +337,11 @@ $SEO_PAGES = [
         'keywords' => 'despido periodo de prueba, me despidieron en periodo de prueba, liquidacion periodo de prueba, periodo de prueba art 92 bis lct, despido sin indemnizacion periodo de prueba'
     ],
 
+    'blog-cuanto-paga-art-rotura-manguito-rotador' => [
+        'titulo' => 'Cuánto paga la ART por rotura de manguito rotador | 2027',
+        'descripcion' => 'Porcentajes orientativos del Baremo por rotura de manguito rotador, cómo se calcula tu indemnización y qué hacer si la ART da el alta con 0%.',
+        'keywords' => 'cuanto paga la art por rotura de manguito rotador, indemnizacion manguito rotador art, porcentaje incapacidad hombro baremo, rotura manguito rotador accidente laboral'
+    ],
     'blog-me-despidieron-estando-enfermo-enfermedad-inculpable-derechos' => [
         'titulo' => 'Me despidieron estando enfermo: derechos 2026',
         'descripcion' => 'Si te despidieron con licencia por enfermedad inculpable, la LCT prevé indemnizaciones y salarios. Qué hacer y cuándo reclamar.',
@@ -4313,6 +4318,46 @@ function generateBlogFAQSchemaComisionCordobaGuia(): string {
         [
             'name' => '¿Qué hago si no estoy de acuerdo con el porcentaje de incapacidad?',
             'text' => 'Podés cuestionar el dictamen dentro de los plazos legales. Revisá el porcentaje y las secuelas con un abogado antes de firmar o dejar vencer el plazo.'
+        ]
+    ];
+
+    $mainEntity = array_map(function($p) {
+        return [
+            '@type' => 'Question',
+            'name' => $p['name'],
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $p['text']
+            ]
+        ];
+    }, $preguntas);
+
+    $schema = [
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => $mainEntity
+    ];
+
+    $json = json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+    return str_replace('</', '<\/', $json);
+}
+
+/**
+ * FAQ SCHEMA PARA ROTURA DE MANGUITO ROTADOR
+ */
+function generateBlogFAQSchemaManguitoRotador(): string {
+    $preguntas = [
+        [
+            'name' => '¿La rotura de manguito rotador siempre da incapacidad?',
+            'text' => 'Da incapacidad cuando deja limitación funcional medible en la movilidad del hombro o secuelas dolorosas objetivables tras el alta.'
+        ],
+        [
+            'name' => '¿Qué pasa si me operaron y quedé con dolor?',
+            'text' => 'La cirugía no elimina el derecho a indemnización: la Comisión Médica debe medir el rango de movilidad residual después de la rehabilitación.'
+        ],
+        [
+            'name' => '¿Suma porcentaje si es mi brazo hábil?',
+            'text' => 'Sí, cuando la lesión afecta el miembro superior hábil corresponde aplicar el factor de miembro hábil previsto en el baremo.'
         ]
     ];
 

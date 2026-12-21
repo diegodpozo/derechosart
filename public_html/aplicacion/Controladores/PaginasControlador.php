@@ -797,6 +797,15 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'cuanto-paga-art-rotura-manguito-rotador',
+                'vista' => 'blog-cuanto-paga-art-rotura-manguito-rotador',
+                'seo_slug' => 'blog-cuanto-paga-art-rotura-manguito-rotador',
+                'categoria' => 'Cuánto paga la ART',
+                'fecha_publicacion' => '2026-12-21T18:00:00-03:00',
+                'fecha_modificacion' => '2026-12-21T18:00:00-03:00',
+                'autor' => 'romina-koniuch',
+            ],
+            [
                 'slug' => 'me-despidieron-estando-enfermo-enfermedad-inculpable-derechos',
                 'vista' => 'blog-me-despidieron-estando-enfermo-enfermedad-inculpable-derechos',
                 'seo_slug' => 'blog-me-despidieron-estando-enfermo-enfermedad-inculpable-derechos',

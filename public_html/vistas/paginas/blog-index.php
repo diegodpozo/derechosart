@@ -20,6 +20,25 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - ROTURA DE MANGUITO ROTADOR -->
+            <article class="blog-card blog-card-accidentes">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">&#129657;</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Cuánto paga la ART') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/cuanto-paga-art-rotura-manguito-rotador">Cuánto paga la ART por rotura de manguito rotador: porcentajes 2027</a>
+                    </h2>
+                    <p class="blog-card-excerpt">Cómo evalúa la Comisión Médica el hombro según el Baremo vigente, porcentajes orientativos y qué hacer si la ART te da el alta con 0%.</p>
+                    <section class="blog-card-meta" aria-label="Datos del art&iacute;culo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Enero 2027</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 6 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer art&iacute;culo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - DESPIDO ESTANDO ENFERMO (ENFERMEDAD INCULPABLE) -->
             <article class="blog-card blog-card-despidos">
                 <figure class="blog-card-img" aria-hidden="true">

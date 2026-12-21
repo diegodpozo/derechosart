@@ -296,6 +296,8 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaILT(); ?></script>
         <?php elseif(strpos($ruta_blog, 'accidente-in-itinere-como-denunciar') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaInItinere(); ?></script>
+        <?php elseif(strpos($ruta_blog, 'cuanto-paga-art-rotura-manguito-rotador') !== false): ?>
+        <script type="application/ld+json"><?php echo generateBlogFAQSchemaManguitoRotador(); ?></script>
         <?php elseif(strpos($ruta_blog, 'tendinitis-de-hombro') !== false): ?>
         <script type="application/ld+json"><?php echo generateBlogFAQSchemaTendinitisHombro(); ?></script>
         <?php elseif(strpos($ruta_blog, 'art-no-autoriza-tratamiento-ni-estudios') !== false): ?>
