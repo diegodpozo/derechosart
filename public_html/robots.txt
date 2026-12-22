@@ -2,28 +2,14 @@
 Sitemap: https://derechosart.com.ar/sitemap.xml
 
 # PERMISOS ESPECIFICOS PARA BOTS DE BUSQUEDA E INTELIGENCIA ARTIFICIAL
+# AGRUPADOS CON LOS MISMOS DISALLOW PRIVADOS (RFC 9309: UN BLOQUE PROPIO NO HEREDA DE *)
 User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
 User-agent: Applebot-Extended
-Allow: /
-
-# REGLAS GENERALES DE RASTREO
 User-agent: *
 Allow: /
 

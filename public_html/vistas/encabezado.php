@@ -57,7 +57,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
 
     <!-- OPEN GRAPH (FACEBOOK, WHATSAPP, ETC) -->
     <meta property="og:locale" content="es_AR">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="<?php echo (isset($FechaPublicacionBlog) && $FechaPublicacionBlog) ? 'article' : 'website'; ?>">
     <meta property="og:title" content="<?php echo isset($MetaTitulo) ? $MetaTitulo : 'Abogados especialistas en accidentes de trabajo y despidos - DerechosART'; ?>">
     <meta property="og:description" content="<?php echo isset($MetaDescripcion) ? $MetaDescripcion : 'Estudio Jurídico especializado en accidentes laborales, despidos y enfermedades profesionales. Expertos en reclamos a la ART y trámites en SRT.'; ?>">
     <meta property="og:url" content="<?php echo $canonicoFinal; ?>">
@@ -122,7 +122,7 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         echo '<script type="application/ld+json">' . generateServiceSchemaPorArea($areaSchemaLanding) . '</script>';
     } elseif (isset($MetaCanonical)) {
         $areaSchemaPagina = 'accidentes';
-        if (strpos($MetaCanonical, 'despidos') !== false || strpos($MetaCanonical, 'indemnizacion') !== false) {
+        if (strpos($MetaCanonical, 'despido') !== false || strpos($MetaCanonical, 'renunciar') !== false) {
             $areaSchemaPagina = 'despidos';
         }
         echo '<script type="application/ld+json">' . generateServiceSchemaPorArea($areaSchemaPagina) . '</script>';
@@ -216,8 +216,6 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateHowToSchema('accidentes'); ?></script>
         <!-- FAQPage Schema (Calculadora Accidentes) -->
         <script type="application/ld+json"><?php echo generateCalculadoraAccidentesFAQSchema(); ?></script>
-        <!-- Rating Schema (Calculadora Accidentes - Estrellas Google) -->
-        <script type="application/ld+json"><?php echo generateCalculadoraRatingSchema('accidentes'); ?></script>
     <?php elseif(isset($MetaCanonical) && (strpos($MetaCanonical, 'calculadora-despidos') !== false)): ?>
         <!-- WebApplication Schema (Calculator) -->
         <script type="application/ld+json"><?php echo generateWebApplicationSchema('despidos'); ?></script>
@@ -225,8 +223,6 @@ require_once __DIR__ . '/../src/helpers_icons.php';
         <script type="application/ld+json"><?php echo generateHowToSchema('despidos'); ?></script>
         <!-- FAQPage Schema (Calculadora Despidos) -->
         <script type="application/ld+json"><?php echo generateCalculadoraDespidosFAQSchema(); ?></script>
-        <!-- Rating Schema (Calculadora Despidos - Estrellas Google) -->
-        <script type="application/ld+json"><?php echo generateCalculadoraRatingSchema('despidos'); ?></script>
     <?php endif; ?>
 
     <?php if(strpos($_SERVER['REQUEST_URI'], 'blog/') !== false): ?>
