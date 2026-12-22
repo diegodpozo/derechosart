@@ -236,7 +236,7 @@ return array (
     'categoria' => 'ART y Cobertura',
     'pregunta' => '¿Qué es el Alta Médica de la ART?',
     'respuesta_corta' => 'Es la decisión con la que la ART da por terminado tu tratamiento médico.',
-    'respuesta_completa' => '<p>El alta médica significa que, según la ART, alcanzaste la estabilidad médica y ya no</p><p>necesitás seguir el tratamiento. Eso no siempre significa que estés totalmente recuperado, y</p><p>por eso la ley te da una vía para cuestionarla.</p><p>⚖️ ¿Qué dice la ley? La Ley 24.557 y la Resolución SRT N° 5/2026 regulan el</p><p>procedimiento para impugnar el alta médica cuando el trabajador no está de acuerdo.</p><p>📌 Antes de aceptar el alta:</p><p>● 🏥 Verificá que realmente estés recuperado.</p><p>● 📄 Pedí copia de todos tus estudios e informes médicos.</p><p>● ♿ Confirmá si corresponde evaluar una incapacidad permanente.</p><p>📄 Si no estás de acuerdo:</p><p>● Podés impugnar el alta ante la Comisión Médica dentro de los plazos legales.</p><p>● Conservá toda la documentación médica que respalde tu situación.</p><p>📝 Consejo práctico: No aceptes un alta si todavía sentís dolor, tenés limitaciones o</p><p>seguís necesitando tratamiento. Antes de firmar cualquier documento, buscá asesoramiento</p><p>para proteger tu reclamo.</p>',
+    'respuesta_completa' => '<p>El alta médica significa que, según la ART, alcanzaste la estabilidad médica y ya no</p><p>necesitás seguir el tratamiento. Eso no siempre significa que estés totalmente recuperado, y</p><p>por eso la ley te da una vía para cuestionarla.</p><p>⚖️ ¿Qué dice la ley? La Ley 24.557 y la Resolución SRT N° 5/2026 regulan el</p><p>procedimiento para impugnar el alta médica cuando el trabajador no está de acuerdo.</p><p>📌 Antes de aceptar el alta:</p><p>● 🏥 Verificá que realmente estés recuperado.</p><p>● 📄 Pedí copia de todos tus estudios e informes médicos.</p><p>● ♿ Confirmá si corresponde evaluar una incapacidad permanente.</p><p>📄 Si no estás de acuerdo:</p><p>● Podés impugnar el alta ante la Comisión Médica dentro de los plazos legales.</p><p>● Conservá toda la documentación médica que respalde tu situación.</p><p>📝 Consejo práctico: No aceptes un alta si todavía sentís dolor, tenés limitaciones o</p><p>seguís necesitando tratamiento. Antes de firmar cualquier documento, buscá asesoramiento</p><p>para proteger tu reclamo y leé nuestra guía sobre <a href="https://derechosart.com.ar/blog/me-dieron-el-alta-de-la-art-pero-sigo-con-dolor-que-hacer" class="txt-amarillo">qué hacer si te dieron el alta de la ART con dolor</a>.</p>',
     'definiciones_relacionadas' => 
     array (
     ),
@@ -627,23 +627,6 @@ return array (
     array (
     ),
   ),
-  36 => 
-  array (
-    'id' => 'art-041',
-    'categoria' => 'ART y Cobertura',
-    'pregunta' => '¿Cómo calcula la ART la indemnización por incapacidad?',
-    'respuesta_corta' => 'La indemnización se calcula con una fórmula legal que considera, entre otros factores, el',
-    'respuesta_completa' => '<p>porcentaje de incapacidad, la edad y el ingreso base del trabajador.</p><p>La ART no fija la indemnización a su criterio. El monto surge de la fórmula que establece la</p><p>Ley de Riesgos del Trabajo, teniendo en cuenta el porcentaje de incapacidad determinado</p><p>por la Comisión Médica según el Baremo 2026, tu edad y tu ingreso base.</p><p>⚖️ ¿Qué dice la ley? Los arts. 12 a 15 de la Ley 24.557 regulan las prestaciones</p><p>dinerarias y la forma de calcular las indemnizaciones, con los pisos mínimos que fija</p><p>periódicamente la SRT.</p><p>📌 Para el cálculo se considera:</p><p>● El porcentaje de incapacidad.</p><p>● Tu edad al momento del accidente.</p><p>● El ingreso base previsto por la ley.</p><p>📄 Qué conviene hacer:</p><p>● Verificar que la ART haya tomado correctamente tu salario.</p><p>● Revisar el porcentaje de incapacidad asignado.</p><p>● Reclamar si detectás errores en la liquidación.</p><p>📝 Consejo práctico: Un porcentaje de incapacidad mal calculado puede reducir de forma</p><p>significativa la indemnización. Siempre conviene revisar la liquidación con detalle antes de</p><p>aceptarla.</p>',
-    'definiciones_relacionadas' => 
-    array (
-    ),
-    'lesiones_relacionadas' => 
-    array (
-    ),
-    'artículos_relacionados' => 
-    array (
-    ),
-  ),
   37 => 
   array (
     'id' => 'art-042',
@@ -752,7 +735,7 @@ return array (
     'categoria' => 'ART y Cobertura',
     'pregunta' => '¿Cómo se calcula la indemnización de la ART?',
     'respuesta_corta' => 'La indemnización se calcula según el porcentaje de incapacidad, tu ingreso base y otros',
-    'respuesta_completa' => '<p>factores previstos por la ley.</p><p>Cuando te queda una incapacidad permanente, la ART tiene que calcular la indemnización</p><p>aplicando la fórmula de la Ley de Riesgos del Trabajo, tomando en cuenta el porcentaje de</p><p>incapacidad que determina el Baremo 2026, tu ingreso base y otros factores legales, como</p><p>tu edad.</p><p>⚖️ ¿Qué dice la ley? Los arts. 13 a 16 de la Ley 24.557 regulan las prestaciones</p><p>económicas derivadas de las incapacidades laborales, y la Resolución SRT N° 39/2026 fija</p><p>los pisos mínimos vigentes de esas prestaciones.</p><p>📌 Para calcular la indemnización se considera:</p><p>● El porcentaje de incapacidad.</p><p>● Tu ingreso base.</p><p>● Tu edad al momento del accidente.</p><p>● La normativa vigente aplicable.</p><p>📄 Qué conviene hacer:</p><p>● Solicitar copia del dictamen médico.</p><p>● Verificar el porcentaje de incapacidad asignado.</p><p>● Revisar que el ingreso base utilizado sea correcto.</p><p>● Consultar si tenés dudas sobre el cálculo.</p><p>📝 Consejo práctico: Si considerás que el porcentaje de incapacidad o el monto de la</p><p>indemnización están mal calculados, podés impugnarlos y pedir una revisión ante la</p><p>Comisión Médica.</p>',
+    'respuesta_completa' => '<p>factores previstos por la ley.</p><p>Cuando te queda una incapacidad permanente, la ART tiene que calcular la indemnización</p><p>aplicando la fórmula de la Ley de Riesgos del Trabajo, tomando en cuenta el porcentaje de</p><p>incapacidad que determina el Baremo 2026, tu ingreso base y otros factores legales, como</p><p>tu edad.</p><p>⚖️ ¿Qué dice la ley? Los arts. 13 a 16 de la Ley 24.557 regulan las prestaciones</p><p>económicas derivadas de las incapacidades laborales, y la Resolución SRT N° 39/2026 fija</p><p>los pisos mínimos vigentes de esas prestaciones.</p><p>📌 Para calcular la indemnización se considera:</p><p>● El porcentaje de incapacidad.</p><p>● Tu ingreso base.</p><p>● Tu edad al momento del accidente.</p><p>● La normativa vigente aplicable.</p><p>📄 Qué conviene hacer:</p><p>● Solicitar copia del dictamen médico.</p><p>● Verificar el porcentaje de incapacidad asignado.</p><p>● Revisar que el ingreso base utilizado sea correcto.</p><p>● Consultar si tenés dudas sobre el cálculo.</p><p>📝 Consejo práctico: Si considerás que el porcentaje de incapacidad o el monto de la</p><p>indemnización están mal calculados, podés impugnarlos y pedir una revisión ante la</p><p>Comisión Médica. Para estimar tu monto al instante, usá nuestra <a href="https://derechosart.com.ar/calculadora-accidentes" class="txt-amarillo">calculadora de indemnización ART</a>.</p>',
     'definiciones_relacionadas' => 
     array (
     ),

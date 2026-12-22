@@ -658,7 +658,7 @@ return array (
 <p>📌 Rechazo o disconformidad: La ART rechazó tu reclamo, te dio un porcentaje de incapacidad que considerás injusto, o no te brindó el tratamiento que necesitás.</p>
 <p>📌 Plazo de prescripción: Tenés un plazo de 2 años para iniciar las acciones legales (art. 44, LRT). Consultá con tu abogado cuándo empieza a correr en tu caso concreto.</p>
 <p>📌 Competencia: El juzgado ante el que corresponde presentar la demanda depende de tu jurisdicción. En las provincias adheridas a la Ley 27.348 se recurre a la justicia laboral de esa provincia; en las jurisdicciones donde corresponde, a la justicia nacional del trabajo. Un abogado laboralista te va a indicar el juzgado correcto para tu caso.</p>
-<p>📌 Consejo práctico: Si la ART incumplió sus obligaciones de darte asistencia médica o pagarte el subsidio, consultá con un abogado: en algunos casos eso puede reclamarse sin agotar la Comisión Médica. No dejes pasar el tiempo, porque el plazo corre.</p>',
+<p>📌 Consejo práctico: Si la ART incumplió sus obligaciones de darte asistencia médica o pagarte el subsidio, consultá con un abogado: en algunos casos eso puede reclamarse sin agotar la Comisión Médica. No dejes pasar el tiempo, porque el plazo corre. Conocé cómo defendemos tu caso en nuestra página de <a href="https://derechosart.com.ar/accidentes-de-trabajo" class="txt-amarillo">reclamos por accidentes de trabajo</a>.</p>',
     'definiciones_relacionadas' => 
     array (
     ),

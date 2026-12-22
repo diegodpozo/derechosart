@@ -58,6 +58,11 @@
 
             <h3 class="mt-40"><strong>TE PUEDE INTERESAR:</strong></h3>
             <p class="txt-gris al-izq" style="line-height:2">
+                <a href="<?= BASE_URL ?>comisiones-medicas" class="link-underline">📍 Directorio completo de Comisiones Médicas SRT (direcciones y horarios)</a><br>
+                <a href="<?= BASE_URL ?>blog/comision-medica-caba-guia" class="link-underline">📖 Guía Comisión Médica CABA (CM 10)</a> ·
+                <a href="<?= BASE_URL ?>blog/comision-medica-cordoba-guia" class="link-underline">Córdoba (CM 5)</a> ·
+                <a href="<?= BASE_URL ?>blog/comision-medica-rosario-guia" class="link-underline">Rosario (CM 7)</a> ·
+                <a href="<?= BASE_URL ?>blog/comision-medica-neuquen-guia" class="link-underline">Neuquén (CM 9)</a><br>
                 <a href="<?= BASE_URL ?>blog/art-rechazo-accidente-laboral" style="color:inherit;text-decoration:none;">🔗 Qué hacer si rechazaron mi trámite</a><br>
                 <a href="<?= BASE_URL ?>blog/accidente-laboral-guia-2026" style="color:inherit;text-decoration:none;">🔗 Cuáles son mis derechos ante un accidente</a>
             </p>

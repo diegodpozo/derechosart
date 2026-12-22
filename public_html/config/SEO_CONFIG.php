@@ -230,9 +230,9 @@ $SEO_PAGES = [
         'keywords' => 'contacto abogados ART, consulta gratuita, contactar estudio jurídico'
     ],
     'zonas-atencion' => [
-        'titulo' => 'Abogados ART en CABA, GBA y Provincias | DerechosART',
-        'descripcion' => 'Brindamos asesoramiento en Buenos Aires, Rosario, Neuquén, Córdoba, Mendoza y Salta. Encontrá nuestra oficina de DerechosART más cercana.',
-        'keywords' => 'zonas atención, cobertura servicios, abogados por provincia'
+        'titulo' => 'Oficinas y Sedes en Argentina | DerechosART',
+        'descripcion' => 'Conocé nuestras sedes de atención en CABA, GBA, Rosario, Neuquén, Córdoba, Mendoza y Salta. Atención presencial y virtual en todo el país.',
+        'keywords' => 'oficinas derechosart, sedes estudio juridico laboral, zonas de atencion, abogados por provincia'
     ],
     'abogados-art-despidos' => [
         'titulo' => 'Abogados de Despidos en CABA y GBA | DerechosART',

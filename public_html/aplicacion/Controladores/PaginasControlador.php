@@ -655,9 +655,13 @@ class PaginasControlador {
     }
 
     public function PreguntaFaq($catSlug, $preguntaSlug) {
-        // REDIRECCION 301 DESDE SLUG LEGACY -2 TRAS ELIMINAR PREGUNTA HOMONIMA DUPLICADA
+        // REDIRECCION 301 DESDE SLUGS LEGACY TRAS ELIMINAR PREGUNTAS HOMONIMAS DUPLICADAS
         if ($catSlug === 'art-y-cobertura' && $preguntaSlug === 'la-art-me-puede-rechazar-la-denuncia-del-accidente-2') {
             header("Location: " . $this->baseUrl . "preguntas-frecuentes/art-y-cobertura/la-art-me-puede-rechazar-la-denuncia-del-accidente", true, 301);
+            exit;
+        }
+        if ($catSlug === 'art-y-cobertura' && $preguntaSlug === 'como-calcula-la-art-la-indemnizacion-por-incapacidad') {
+            header("Location: " . $this->baseUrl . "preguntas-frecuentes/art-y-cobertura/como-se-calcula-la-indemnizacion-de-la-art", true, 301);
             exit;
         }
 
