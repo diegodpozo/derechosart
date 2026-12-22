@@ -801,6 +801,15 @@ class PaginasControlador {
     private function getBlogPosts() {
         return [
             [
+                'slug' => 'cuanto-paga-art-puntos-sutura-cicatrices',
+                'vista' => 'blog-cuanto-paga-art-puntos-sutura-cicatrices',
+                'seo_slug' => 'blog-cuanto-paga-art-puntos-sutura-cicatrices',
+                'categoria' => 'Cuánto paga la ART',
+                'fecha_publicacion' => '2026-12-22T16:45:00-03:00',
+                'fecha_modificacion' => '2026-12-22T16:45:00-03:00',
+                'autor' => 'romina-koniuch',
+            ],
+            [
                 'slug' => 'cuanto-paga-art-rotura-manguito-rotador',
                 'vista' => 'blog-cuanto-paga-art-rotura-manguito-rotador',
                 'seo_slug' => 'blog-cuanto-paga-art-rotura-manguito-rotador',

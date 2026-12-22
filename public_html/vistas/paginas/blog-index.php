@@ -20,6 +20,25 @@ require_once __DIR__ . '/../../helpers/blog_tags.php';
 
         <!-- GRILLETA DE ARTICULOS -->
         <div class="blog-index-grid">
+            <!-- ARTICULO - PUNTOS DE SUTURA Y CICATRICES -->
+            <article class="blog-card blog-card-accidentes">
+                <figure class="blog-card-img" aria-hidden="true">
+                    <span class="blog-card-icon">&#129657;</span>
+                </figure>
+                <section class="blog-card-body">
+                    <?= renderTagBlog('Cuánto paga la ART') ?>
+                    <h2 class="blog-card-titulo">
+                        <a href="<?= BASE_URL ?>blog/cuanto-paga-art-puntos-sutura-cicatrices">Cuánto paga la ART por puntos de sutura y cicatrices (2027)</a>
+                    </h2>
+                    <p class="blog-card-excerpt">La ART no paga por punto de sutura, sino por secuelas estéticas en rostro/cuello o funcionales según el Baremo del Decreto 549/2025.</p>
+                    <section class="blog-card-meta" aria-label="Datos del art&iacute;culo">
+                        <span><?= render_icon('calendar-day-solid', 'mr-5') ?> Enero 2027</span>
+                        <span><?= render_icon('clock-solid', 'mr-5') ?> 5 min</span>
+                    </section>
+                    <span class="blog-card-link" aria-hidden="true">Leer art&iacute;culo <?= render_icon('chevron-right', 'ml-5') ?></span>
+                </section>
+            </article>
+
             <!-- ARTICULO - ROTURA DE MANGUITO ROTADOR -->
             <article class="blog-card blog-card-accidentes">
                 <figure class="blog-card-img" aria-hidden="true">
