@@ -327,6 +327,8 @@
                     <a href="#que-es-guia" class="link-volver-indice mt-30"><?= render_icon('arrow-up') ?> Volver al índice</a>
                 </div>
 
+                <p class="mt-20">¿Tramitás en Ciudad de Buenos Aires o Conurbano? Consultá con nuestro equipo de <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y Capital Federal</a>.</p>
+
                 <div class="articulo-footer-meta mt-50 flex-between fs-08 txt-gris-medio">
                     <span><span style="font-size: 2em;">✅</span> Solo cobramos si vos cobrás.</span>
                     <span class="italic"><span style="font-size: 2em;">⚖️</span> DerechosART · Estudio Jurídico Laboral · derechosart.com.ar · Guía 2026</span>

@@ -279,7 +279,7 @@
 
                     <div class="alerta-importante mt-40 p-25 bg-amarillo-opaco border-radius-15 flex-start gap-20">
                         <div class="alerta-icon" style="font-size: 2.6em;">⚠️</div>
-                        <p class="m-0 fs-09"><span class="subrayado-amarillo">Piso mínimo garantizado:</span> ninguna indemnización puede ser inferior al piso que fija periódicamente la SRT. Si el resultado de la fórmula es menor que el piso, se aplica el piso. Si es mayor, se aplica la fórmula. <strong>Siempre se cobra el valor más alto de los dos.</strong></p>
+                        <p class="m-0 fs-09"><span class="subrayado-amarillo">Piso mínimo garantizado:</span> ninguna indemnización puede ser inferior al piso que fija periódicamente la SRT (actualizado por Res. SRT 39/2026). Si el resultado de la fórmula es menor que el piso, se aplica el piso. Si es mayor, se aplica la fórmula. <strong>Siempre se cobra el valor más alto de los dos.</strong></p>
                     </div>
 
                     <div class="tip-blog mt-30 p-20 bg-gris border-radius-15 flex-start gap-20">
@@ -425,6 +425,7 @@
                             include __DIR__ . '/../componentes/cta-whatsapp.php';
                         ?>
                     </div>
+                    <p class="mt-20">Si tuviste el accidente en Ciudad de Buenos Aires o Conurbano, consultá con nuestros <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y GBA</a>.</p>
 
                     <a href="#que-es-guia" class="link-volver-indice mt-30"><?= render_icon('arrow-up') ?> Volver al índice</a>
                 </div>

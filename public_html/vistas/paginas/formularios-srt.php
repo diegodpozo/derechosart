@@ -124,6 +124,7 @@
                 <p>Completar mal un formulario puede demorar tu reclamo meses. Nosotros nos encargamos de toda la gestión documental sin costo inicial para vos: en los trámites ante Comisión Médica con empleador asegurado (Ley 27.348, art. 1), los honorarios están a cargo de la ART.</p>
                 <br>
                 <a href="<?= BASE_URL ?>contacto" class="btn btn-amarillo">DEJANOS TU CONSULTA</a>
+                <p class="mt-20 fs-09 txt-gris">Si tramitás ante CM 10 o delegaciones del Conurbano, conocé nuestro equipo de <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y GBA</a>.</p>
             </aside>
         </section>
     </section>

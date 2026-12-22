@@ -401,6 +401,7 @@
                 $descripcion = 'Consultá gratis con nuestras abogadas especialistas. Te explicamos qué porcentaje te corresponde y cuánto debería pagarte la ART.';
                 require __DIR__ . '/../componentes/cta-whatsapp.php';
             ?>
+            <p class="mt-20 centro fs-09 txt-gris">También podés escribirnos desde el <a href="<?= BASE_URL ?>contacto" class="link-underline">formulario de contacto</a> o consultar con <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y Capital Federal</a>.</p>
         </section>
     </section>
 </main>

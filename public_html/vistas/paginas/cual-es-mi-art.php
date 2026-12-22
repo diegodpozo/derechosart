@@ -221,6 +221,7 @@
             <a href="https://wa.me/5491124786144" target="_blank" class="btn btn-amarillo">
                 <?= render_icon('whatsapp', '', 'transform: scale(2.0);') ?> CONSULTANOS POR WHATSAPP
             </a>
+            <p class="mt-20 fs-09 txt-gris">¿Preferís dejar tus datos por formulario o buscás atención local? <a href="<?= BASE_URL ?>contacto" class="link-underline">Contactanos online</a> o consultá con <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y GBA</a>.</p>
         </section>
     </section>
 </main>

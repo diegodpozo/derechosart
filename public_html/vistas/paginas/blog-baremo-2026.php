@@ -435,6 +435,7 @@
                             include __DIR__ . '/../componentes/cta-whatsapp.php';
                         ?>
                     </div>
+                    <p class="mt-20">Conocé cómo defendemos tu reclamo en nuestra guía de <a href="<?= BASE_URL ?>accidentes-de-trabajo" class="link-underline">reclamos por accidentes de trabajo</a> o con nuestros <a href="<?= BASE_URL ?>abogados-art-caba-y-gba" class="link-underline">abogados de ART en CABA y Capital Federal</a>.</p>
 
                     <a href="#que-es-guia" class="link-volver-indice mt-30"><?= render_icon('arrow-up') ?> Volver al índice</a>
                 </div>

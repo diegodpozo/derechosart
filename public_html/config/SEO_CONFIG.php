@@ -150,18 +150,18 @@ $SEO_PAGES = [
         'keywords' => 'enfermedades profesionales, enfermedades ocupacionales, reclamo enfermedad del trabajo'
     ],
     'calculadora-accidentes' => [
-        'titulo' => 'Calculadora ART 2026 | Calculá tu Indemnización Online',
-        'descripcion' => 'Calculá online tu indemnización ART 2026 según tu sueldo, edad y % de incapacidad (fórmula Ley 24.557 + 20% y pisos mínimos SRT). Estimación gratis.',
+        'titulo' => 'Calculadora Indemnización ART 2026 | Cuánto Te Corresponde',
+        'descripcion' => 'Calculá gratis cuánto te paga la ART según tu sueldo, edad y % de incapacidad. Fórmula Ley 24.557 + 20% y pisos mínimos SRT vigentes.',
         'keywords' => 'calculadora indemnización ART, calculadora art 2026, cálculo incapacidad laboral, baremo SRT, cuanto paga la art por punto de incapacidad'
     ],
     'calculadora-despidos' => [
-        'titulo' => 'Calculadora de Despidos 2026 | Calculá tu Liquidación Final',
-        'descripcion' => 'Calculá en 1 minuto tu indemnización por despido sin causa, preaviso, integración y vacaciones no gozadas según la Ley 20.744. 100% online y gratis.',
+        'titulo' => 'Calculadora de Despidos 2026 | Liquidación Final Online',
+        'descripcion' => 'Calculá gratis en 1 minuto tu indemnización por despido sin causa, preaviso, integración y vacaciones según la LCT. Sin registro ni demoras.',
         'keywords' => 'calculadora despido, cálculo indemnización despido, liquidación despido'
     ],
     'comisiones-medicas' => [
-        'titulo' => 'Comisiones Médicas SRT: Sedes y Direcciones 2026',
-        'descripcion' => 'Direcciones, horarios y ubicación en Maps de las Comisiones Médicas SRT: Moreno 401 (CABA), GBA, La Plata, Rosario, Neuquén y más. Asesoría.',
+        'titulo' => 'Comisiones Médicas SRT 2026: Sedes, Turnos y Direcciones',
+        'descripcion' => 'Encontrá la Comisión Médica SRT de tu zona: CABA (Moreno 401), GBA, Rosario, Córdoba, Neuquén, Salta y Mendoza. Direcciones y horarios.',
         'keywords' => 'comisiones médicas, SRT, moreno 401 caba, comision medica lomas de zamora, comision medica quilmes, comision medica pilar, sedes comisiones medicas, que comision medica me corresponde'
     ],
     'abogados-art-rosario' => [
@@ -195,8 +195,8 @@ $SEO_PAGES = [
         'keywords' => 'que hacer ante un accidente laboral, que hacer ante accidente laboral, que hacer accidente laboral, que hago con un accidente laboral, que hago si sufro un accidente laboral, accidente laboral que hacer, que hacer ante un accidente de trabajo, que hacer accidente trabajo, denuncia ART, procedimiento accidente laboral, pasos accidente laboral'
     ],
     'cual-es-mi-art' => [
-        'titulo' => '¿Cuál es mi ART? Consultá tu Aseguradora con DNI o CUIL',
-        'descripcion' => 'Consultá gratis en el padrón oficial SRT qué ART tenés con tu CUIL o CUIT de la empresa (y cómo sacar tu CUIL con DNI). Teléfonos 0800 de denuncia 2026.',
+        'titulo' => '¿Cuál es mi ART? Consultá Gratis con DNI o CUIL (SRT)',
+        'descripcion' => 'Averiguá al instante qué ART tenés con tu DNI, CUIL o CUIT de la empresa en el padrón oficial SRT. Teléfonos 0800 para denunciar tu accidente.',
         'keywords' => 'cual es mi art, que art tengo, mi art, consultar ART por CUIL, consultar ART por DNI, consultar ART por CUIT, aseguradoras de riesgos del trabajo'
     ],
     'tabla-incapacidad' => [
@@ -220,8 +220,8 @@ $SEO_PAGES = [
         'keywords' => 'trámites SRT, reclamos ART, comisiones médicas, iniciar trámite SRT, que trámite hacer en la SRT'
     ],
     'buscador-comisiones' => [
-        'titulo' => 'Buscador de Comisiones Médicas SRT: Sedes y Domicilio 2026',
-        'descripcion' => 'Buscador oficial de sedes de Comisión Médica SRT en todo el país. Ingresá tu localidad o domicilio para conocer la delegación que te corresponde.',
+        'titulo' => 'Buscador de Comisiones Médicas SRT por Localidad (2026)',
+        'descripcion' => 'Ingresá tu localidad o domicilio y sabé qué Comisión Médica SRT te corresponde en CABA, GBA y todo el país. Gratis y actualizado.',
         'keywords' => 'buscador comisiones medicas, comisiones médicas, buscador SRT, sedes SRT argentina, dónde está la comisión médica, comisión médica cerca, que comision medica me corresponde'
     ],
     'contacto' => [
@@ -295,13 +295,13 @@ $SEO_PAGES = [
         'keywords' => 'como funciona baremo laboral, decreto 549/2025 explicado, calculo incapacidad ART, factores de ponderacion baremo, ejemplos baremo 2026'
     ],
     'blog-amputacion-dedo' => [
-        'titulo' => '¿Cuánto Vale Cada Dedo de la Mano? Tabla y Montos ART 2026',
-        'descripcion' => '¿Cuál es el dedo más caro y cuánto paga la ART por corte o pérdida? Tabla oficial del Baremo 2026, valor de cada dedo en % y ejemplos de indemnización.',
+        'titulo' => '¿Cuánto Paga la ART por Dedo de la Mano? Tabla y Montos',
+        'descripcion' => 'Tabla oficial de cuánto paga la ART por cada dedo de la mano (amputación o fractura), porcentajes del Baremo 2026 y pisos mínimos SRT vigentes.',
         'keywords' => 'cuanto vale cada dedo de la mano, cual es el dedo mas caro, valor de cada dedo de la mano, que dedo de la mano vale mas, cuanto paga la art por corte de dedo, amputacion dedo ART, porcentaje incapacidad dedo'
     ],
     'blog-examen-preocupacional' => [
-        'titulo' => 'Examen preocupacional y lesión preexistente: qué hacer',
-        'descripcion' => 'Qué es el examen preocupacional, qué detecta y qué pasa si aparece una lesión preexistente. Tus derechos y cómo pelear un rechazo de la ART.',
+        'titulo' => 'Examen Preocupacional: Qué Detecta y Si Te Pueden Rechazar',
+        'descripcion' => 'Qué detecta el examen preocupacional, si te pueden rechazar por lesión preexistente y cómo defenderte si la ART desconoce tu accidente.',
         'keywords' => 'examen preocupacional, examen preocupacional qué es, lesión preexistente ART, examen de ingreso, preocupacional rechazo ART, derechos examen preocupacional, examen preocupacional obligatorio'
     ],
     'blog-alta-medica-vuelta-al-trabajo-empleador-no-reincorpora' => [
@@ -320,8 +320,8 @@ $SEO_PAGES = [
         'keywords' => 'enfermedad profesional ART, no figura en el listado, nexo causal, rechazo enfermedad profesional, nexo laboral, decreto 658 96'
     ],
     'blog-que-cubre-la-art' => [
-        'titulo' => '¿Qué cubre la ART y qué no? | Prestaciones 2026',
-        'descripcion' => 'Lo que la ART debe cubrir por ley (atención médica, rehabilitación, prótesis, remedios e indemnización) y lo que NO cubre. Guía 2026 con plazos.',
+        'titulo' => '¿Qué Cubre la ART y Qué No? Lista Completa y Reclamos',
+        'descripcion' => 'Conocé todo lo que la ART está obligada a cubrir por ley (médicos, remedios, traslados, sueldo e indemnización) y qué hacer si te niegan atención.',
         'keywords' => 'que cubre la art, que no cubre la art, art cobertura, prestaciones art, indemnizacion art, accidente in itinere cubierto, ley 24557, prestaciones en especie art, rechazo cobertura art'
     ],
 
