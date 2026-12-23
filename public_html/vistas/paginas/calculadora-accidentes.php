@@ -156,15 +156,15 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
                                 </div>
                             <?php endif; ?>
                             <p class="mt-20 fs-09 txt-gris"><i>* Este cálculo es una liquidación orientativa basada en los valores ingresados. No garantiza el cobro efectivo de dicho monto, ya que depende de la pericia médica y legal.</i></p>
-                            
-                            <article class="mt-40 p-30 border-radius-20 bg-gris">
-                                <h4 class="mb-15">¿Querés cobrar este monto?</h4>
-                                <p class="fs-09 mb-20">Analizamos tu caso sin costo para asegurarnos de que la ART te pague lo que corresponde por ley.</p>
-                                <a href="https://wa.me/5491124786144" target="_blank" class="btn btn-outline w-100">
-                                   <?= render_icon('whatsapp', '', 'transform: scale(2.0);') ?> CONSULTANOS GRATIS
-                                </a>
-                            </article>
                             <?php endif; ?>
+
+                            <?php
+                                $titulo = '¿Querés verificar cuánto te corresponde realmente?';
+                                $descripcion = 'Revisamos tu sueldo (IBM), el porcentaje del Baremo y los pisos mínimos vigentes sin costo inicial. Respondemos en el día.';
+                                $ancho = '100%';
+                                $margen_top = '1.5';
+                                include __DIR__ . '/../componentes/cta-whatsapp.php';
+                            ?>
                         </article>
                     <?php else: ?>
                         <article class="info-bloque b-none">
@@ -178,6 +178,13 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST") {
                                 <li><?= render_icon('check', 'mr-10') ?> <b>Piso Mínimo Garantizado (Res. SRT 39/2026):</b> Del 01/09/2026 al 28/02/2027, ningún reclamo puede liquidarse por debajo de <b>$114.354.110 por cada punto de incapacidad</b> ($1.143.541 por cada 1%), <a href="<?= BASE_URL ?>baremo/pisos-minimos-indemnizacion">ver detalle de pisos mínimos</a>.</li>
                             </ul>
 
+                            <?php
+                                $titulo = '¿Preferís que hagamos el cálculo exacto por vos?';
+                                $descripcion = 'Mandanos tu lesión y tu sueldo aproximado por WhatsApp: te respondemos en el día y solo cobramos si vos cobrás.';
+                                $ancho = '100%';
+                                $margen_top = '1.5';
+                                include __DIR__ . '/../componentes/cta-whatsapp.php';
+                            ?>
                         </article>
                     <?php endif; ?>
                 </article>

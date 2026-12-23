@@ -42,6 +42,16 @@
                     <p class="txt-gris fs-09 mt-15">Están obligadas a brindar asistencia médica, farmacéutica, prótesis, rehabilitación y traslados de forma inmediata tras la denuncia.</p>
                 </article>
             </section>
+
+            <div class="mt-40">
+                <?php
+                    $titulo = '¿Tuviste un accidente o no sabés cómo denunciar ante tu ART?';
+                    $descripcion = 'Escribinos por WhatsApp y te guiamos gratis paso a paso para hacer la denuncia o reclamar tu cobertura. Respondemos en el día.';
+                    $ancho = '100%';
+                    $margen_top = '1.5';
+                    include __DIR__ . '/../componentes/cta-whatsapp.php';
+                ?>
+            </div>
         </section>
     </section>
 
@@ -81,6 +91,15 @@
                 <a href="https://www.srt.gob.ar/arg/art_busqueda_art-08.php" target="_blank" rel="noopener" class="btn btn-amarillo">
                     <?= render_icon('magnifying-glass', 'mr-10') ?> CONSULTAR EN EL BUSCADOR SRT
                 </a>
+            </div>
+            <div class="mt-40">
+                <?php
+                    $titulo = '¿Ya encontraste tu ART o no figurás en el padrón?';
+                    $descripcion = 'Si tuviste un accidente, la ART no te responde o no aparece cobertura activa, escribinos por WhatsApp. Te orientamos gratis en el día.';
+                    $ancho = '100%';
+                    $margen_top = '1.5';
+                    include __DIR__ . '/../componentes/cta-whatsapp.php';
+                ?>
             </div>
         </section>
     </section>

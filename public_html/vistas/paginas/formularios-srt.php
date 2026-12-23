@@ -85,6 +85,16 @@
                     <a href="<?= BASE_URL ?>publico/pdf/anexo_incapacidad.pdf" target="_blank" rel="noopener" class="txt-amarillo fw-700">Descargar PDF →</a>
                 </article>
             </section>
+
+            <div class="mt-40">
+                <?php
+                    $titulo = '¿Necesitás presentar estos formularios en la SRT?';
+                    $descripcion = 'Preparamos tu Carta Poder, Designación de Patrocinio y el inicio ante Comisión Médica sin costo inicial. Consultanos ahora por WhatsApp.';
+                    $ancho = '100%';
+                    $margen_top = '1.5';
+                    include __DIR__ . '/../componentes/cta-whatsapp.php';
+                ?>
+            </div>
         </section>
     </section>
 
